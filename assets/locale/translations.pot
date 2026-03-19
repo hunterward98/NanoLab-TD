@@ -1,0 +1,338 @@
+# NanoLab TD Translation Template
+# Copyright (C) 2026
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: NanoLab TD\n"
+"POT-Creation-Date: 2026-03-17\n"
+"PO-Revision-Date: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Damage category names
+msgid "DMG_HEAT"
+msgstr ""
+
+msgid "DMG_CHEMICAL"
+msgstr ""
+
+msgid "DMG_COLD"
+msgstr ""
+
+msgid "DMG_LIGHT"
+msgstr ""
+
+msgid "DMG_PHYSICAL"
+msgstr ""
+
+msgid "DMG_BIO"
+msgstr ""
+
+msgid "DMG_NONE"
+msgstr ""
+
+#. HUD labels
+msgid "UI_GOLD"
+msgstr ""
+
+msgid "UI_LIVES"
+msgstr ""
+
+msgid "UI_WAVE"
+msgstr ""
+
+msgid "UI_PREP_PHASE"
+msgstr ""
+
+msgid "UI_PREP_TIMER"
+msgstr ""
+
+msgid "UI_VICTORY"
+msgstr ""
+
+msgid "UI_DEFEATED"
+msgstr ""
+
+msgid "UI_PAUSE"
+msgstr ""
+
+msgid "UI_PAUSED"
+msgstr ""
+
+msgid "UI_RESUME"
+msgstr ""
+
+msgid "UI_RESTART_LEVEL"
+msgstr ""
+
+msgid "UI_MAIN_MENU"
+msgstr ""
+
+msgid "UI_BACK"
+msgstr ""
+
+msgid "UI_SPEED"
+msgstr ""
+
+msgid "UI_LV"
+msgstr ""
+
+msgid "UI_BATTERY"
+msgstr ""
+
+msgid "UI_WAVE_INCOMING"
+msgstr ""
+
+msgid "UI_DEFEAT"
+msgstr ""
+
+msgid "UI_CLICK_CONTINUE"
+msgstr ""
+
+#. Tower panel
+msgid "UI_TOWERS"
+msgstr ""
+
+msgid "UI_BUILD_TOWER"
+msgstr ""
+
+msgid "UI_LOCKED"
+msgstr ""
+
+msgid "UI_GOLD_COST"
+msgstr ""
+
+msgid "UI_SELL"
+msgstr ""
+
+msgid "UI_SELL_GOLD"
+msgstr ""
+
+msgid "UI_SELL_REFUND"
+msgstr ""
+
+msgid "UI_UPGRADE"
+msgstr ""
+
+msgid "UI_RESEARCH_NEEDED"
+msgstr ""
+
+msgid "UI_INACTIVE"
+msgstr ""
+
+msgid "UI_CONTINUOUS"
+msgstr ""
+
+msgid "UI_NEXT_WAVE"
+msgstr ""
+
+#. Tower info (BBCode)
+msgid "UI_COST_GOLD"
+msgstr ""
+
+msgid "UI_DAMAGE_INFO"
+msgstr ""
+
+msgid "UI_RANGE_INFO"
+msgstr ""
+
+msgid "UI_RATE_INFO"
+msgstr ""
+
+msgid "UI_BATTERY_DRAIN"
+msgstr ""
+
+msgid "UI_BATTERY_GEN"
+msgstr ""
+
+msgid "UI_DMG_SHORT"
+msgstr ""
+
+msgid "UI_DRAIN_SHORT"
+msgstr ""
+
+msgid "UI_GEN_SHORT"
+msgstr ""
+
+#. Tower panel (hud.gd)
+msgid "UI_STAT_DAMAGE"
+msgstr ""
+
+msgid "UI_STAT_RANGE"
+msgstr ""
+
+msgid "UI_STAT_RATE"
+msgstr ""
+
+msgid "UI_STAT_BATTERY"
+msgstr ""
+
+msgid "UI_NAME_LOCKED"
+msgstr ""
+
+#. Main menu
+msgid "UI_NANOLAB_TD"
+msgstr ""
+
+msgid "UI_SUBTITLE"
+msgstr ""
+
+msgid "UI_PLAY"
+msgstr ""
+
+msgid "UI_RESEARCH_LAB"
+msgstr ""
+
+msgid "UI_SETTINGS"
+msgstr ""
+
+msgid "UI_QUIT"
+msgstr ""
+
+msgid "UI_RESEARCH_POINTS"
+msgstr ""
+
+msgid "UI_STARS"
+msgstr ""
+
+#. Level select
+msgid "UI_SELECT_LEVEL"
+msgstr ""
+
+msgid "UI_RP"
+msgstr ""
+
+msgid "UI_CHAPTER"
+msgstr ""
+
+#. Results screen
+msgid "UI_LEVEL_COMPLETE"
+msgstr ""
+
+msgid "UI_LEVEL_FAILED"
+msgstr ""
+
+msgid "UI_LEVEL"
+msgstr ""
+
+msgid "UI_LIVES_STAT"
+msgstr ""
+
+msgid "UI_ENEMIES_KILLED"
+msgstr ""
+
+msgid "UI_GOLD_EARNED"
+msgstr ""
+
+msgid "UI_RP_EARNED"
+msgstr ""
+
+msgid "UI_TOTAL_RP"
+msgstr ""
+
+msgid "UI_NEXT_LEVEL"
+msgstr ""
+
+msgid "UI_LEVEL_SELECT"
+msgstr ""
+
+#. Research screen
+msgid "UI_RD_LABORATORY"
+msgstr ""
+
+msgid "UI_TOWER_UNLOCKS"
+msgstr ""
+
+msgid "UI_TOWER_UPGRADES"
+msgstr ""
+
+msgid "UI_GLOBAL_BONUSES"
+msgstr ""
+
+msgid "UI_PURCHASED"
+msgstr ""
+
+msgid "UI_COST_RP"
+msgstr ""
+
+msgid "UI_REQUIRES"
+msgstr ""
+
+msgid "UI_SCROLL_HINT"
+msgstr ""
+
+#. Settings
+msgid "SETTINGS_TITLE"
+msgstr ""
+
+msgid "SETTINGS_MASTER_VOLUME"
+msgstr ""
+
+msgid "SETTINGS_MUSIC_VOLUME"
+msgstr ""
+
+msgid "SETTINGS_SFX_VOLUME"
+msgstr ""
+
+#. Tutorial messages
+msgid "TUTORIAL_WELCOME"
+msgstr ""
+
+msgid "TUTORIAL_SELECT_TOWER"
+msgstr ""
+
+msgid "TUTORIAL_PLACE_TOWER"
+msgstr ""
+
+msgid "TUTORIAL_TOWER_PLACED"
+msgstr ""
+
+msgid "TUTORIAL_WAIT_ENEMIES"
+msgstr ""
+
+msgid "TUTORIAL_COMBAT"
+msgstr ""
+
+msgid "TUTORIAL_ENEMY_TRAITS"
+msgstr ""
+
+msgid "TUTORIAL_TRY_SECOND"
+msgstr ""
+
+msgid "TUTORIAL_INSPECT"
+msgstr ""
+
+msgid "TUTORIAL_UPGRADE"
+msgstr ""
+
+msgid "TUTORIAL_UPGRADE_DONE"
+msgstr ""
+
+msgid "TUTORIAL_SELL_PROMPT"
+msgstr ""
+
+msgid "TUTORIAL_SELL_DONE"
+msgstr ""
+
+msgid "TUTORIAL_FREE_PLAY"
+msgstr ""
+
+msgid "TUTORIAL_RESULTS_STARS"
+msgstr ""
+
+msgid "TUTORIAL_RESULTS_RP"
+msgstr ""
+
+msgid "TUTORIAL_LEVEL_SELECT"
+msgstr ""
+
+msgid "TUTORIAL_RESEARCH_INTRO"
+msgstr ""
+
+msgid "TUTORIAL_PROMPT"
+msgstr ""
+
+msgid "UI_SKIP"
+msgstr ""

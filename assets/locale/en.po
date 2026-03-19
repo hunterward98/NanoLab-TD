@@ -1,0 +1,1125 @@
+# NanoLab TD — English Translations
+# Copyright (C) 2026
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: NanoLab TD\n"
+"POT-Creation-Date: 2026-03-17\n"
+"PO-Revision-Date: 2026-03-17\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Damage category names
+msgid "DMG_HEAT"
+msgstr "Heat"
+
+msgid "DMG_CHEMICAL"
+msgstr "Chemical"
+
+msgid "DMG_COLD"
+msgstr "Cold"
+
+msgid "DMG_LIGHT"
+msgstr "Light"
+
+msgid "DMG_PHYSICAL"
+msgstr "Physical"
+
+msgid "DMG_BIO"
+msgstr "Bio"
+
+msgid "DMG_NONE"
+msgstr "None"
+
+#. HUD labels
+msgid "UI_GOLD"
+msgstr "Gold: %d"
+
+msgid "UI_LIVES"
+msgstr "Lives: %d/%d"
+
+msgid "UI_WAVE"
+msgstr "Wave: %d / %d"
+
+msgid "UI_PREP_PHASE"
+msgstr "Prep Phase"
+
+msgid "UI_PREP_TIMER"
+msgstr "Prep (%.0fs)"
+
+msgid "UI_VICTORY"
+msgstr "Victory!"
+
+msgid "UI_DEFEATED"
+msgstr "Defeated!"
+
+msgid "UI_PAUSE"
+msgstr "Pause"
+
+msgid "UI_PAUSED"
+msgstr "PAUSED"
+
+msgid "UI_RESUME"
+msgstr "Resume"
+
+msgid "UI_RESTART_LEVEL"
+msgstr "Restart Level"
+
+msgid "UI_MAIN_MENU"
+msgstr "Main Menu"
+
+msgid "UI_BACK"
+msgstr "< BACK"
+
+msgid "UI_SPEED"
+msgstr "%dx"
+
+msgid "UI_LV"
+msgstr "Lv.%d"
+
+msgid "UI_BATTERY"
+msgstr "%d / %d"
+
+msgid "UI_WAVE_INCOMING"
+msgstr "Wave %d incoming!"
+
+msgid "UI_DEFEAT"
+msgstr "DEFEAT"
+
+msgid "UI_CLICK_CONTINUE"
+msgstr "Click to continue"
+
+#. Tower panel
+msgid "UI_TOWERS"
+msgstr "TOWERS"
+
+msgid "UI_BUILD_TOWER"
+msgstr "BUILD TOWER"
+
+msgid "UI_LOCKED"
+msgstr "LOCKED"
+
+msgid "UI_GOLD_COST"
+msgstr "%d g"
+
+msgid "UI_SELL"
+msgstr "SELL"
+
+msgid "UI_SELL_GOLD"
+msgstr "SELL (%dg)"
+
+msgid "UI_SELL_REFUND"
+msgstr "Sell (+%d g)"
+
+msgid "UI_UPGRADE"
+msgstr "Upgrade: %s"
+
+msgid "UI_RESEARCH_NEEDED"
+msgstr "Research Needed"
+
+msgid "UI_INACTIVE"
+msgstr "(INACTIVE)"
+
+msgid "UI_CONTINUOUS"
+msgstr "Continuous"
+
+msgid "UI_NEXT_WAVE"
+msgstr "Next Wave:"
+
+#. Tower info (BBCode format strings)
+msgid "UI_COST_GOLD"
+msgstr "Cost: [color=#ffdc50]%d gold[/color]"
+
+msgid "UI_DAMAGE_INFO"
+msgstr "Damage: %.0f [color=#%s]%s[/color]"
+
+msgid "UI_RANGE_INFO"
+msgstr "Range: %.0f"
+
+msgid "UI_RATE_INFO"
+msgstr "Rate: %.1fs"
+
+msgid "UI_BATTERY_DRAIN"
+msgstr "Battery: -%.1f/s"
+
+msgid "UI_BATTERY_GEN"
+msgstr "Battery: [color=#64c8ff]+%.1f/s[/color]"
+
+msgid "UI_DMG_SHORT"
+msgstr "DMG: %.0f [color=#%s]%s[/color]"
+
+msgid "UI_DRAIN_SHORT"
+msgstr "Drain: %.1f/s"
+
+msgid "UI_GEN_SHORT"
+msgstr "Gen: [color=#64c8ff]+%.1f/s[/color]"
+
+#. Tower panel (hud.gd) stat lines
+msgid "UI_STAT_DAMAGE"
+msgstr "Damage: %.0f"
+
+msgid "UI_STAT_RANGE"
+msgstr "Range: %.0f"
+
+msgid "UI_STAT_RATE"
+msgstr "Rate: %.1f"
+
+msgid "UI_STAT_BATTERY"
+msgstr "Battery: %.1f/s"
+
+msgid "UI_NAME_LOCKED"
+msgstr "%s (LOCKED)"
+
+#. Main menu
+msgid "UI_NANOLAB_TD"
+msgstr "NANOLAB TD"
+
+msgid "UI_SUBTITLE"
+msgstr "Nanobot Tower Defense"
+
+msgid "UI_PLAY"
+msgstr "PLAY"
+
+msgid "UI_RESEARCH_LAB"
+msgstr "RESEARCH LAB"
+
+msgid "UI_SETTINGS"
+msgstr "SETTINGS"
+
+msgid "UI_QUIT"
+msgstr "QUIT"
+
+msgid "UI_RESEARCH_POINTS"
+msgstr "Research Points: %d"
+
+msgid "UI_STARS"
+msgstr "Stars: %d / %d"
+
+#. Level select
+msgid "UI_SELECT_LEVEL"
+msgstr "SELECT LEVEL"
+
+msgid "UI_RP"
+msgstr "RP: %d"
+
+msgid "UI_CHAPTER"
+msgstr "Ch.%d: %s"
+
+#. Results screen
+msgid "UI_LEVEL_COMPLETE"
+msgstr "LEVEL COMPLETE!"
+
+msgid "UI_LEVEL_FAILED"
+msgstr "LEVEL FAILED"
+
+msgid "UI_LEVEL"
+msgstr "Level %d"
+
+msgid "UI_LIVES_STAT"
+msgstr "Lives: %d / %d"
+
+msgid "UI_ENEMIES_KILLED"
+msgstr "Enemies Killed: %d"
+
+msgid "UI_GOLD_EARNED"
+msgstr "Gold Earned: %d"
+
+msgid "UI_RP_EARNED"
+msgstr "RP Earned: +%d"
+
+msgid "UI_TOTAL_RP"
+msgstr "Total RP: %d"
+
+msgid "UI_NEXT_LEVEL"
+msgstr "Next Level"
+
+msgid "UI_LEVEL_SELECT"
+msgstr "Level Select"
+
+#. Research screen
+msgid "UI_RD_LABORATORY"
+msgstr "R&D LABORATORY"
+
+msgid "UI_TOWER_UNLOCKS"
+msgstr "Tower Unlocks"
+
+msgid "UI_TOWER_UPGRADES"
+msgstr "Tower Upgrades"
+
+msgid "UI_GLOBAL_BONUSES"
+msgstr "Global Bonuses"
+
+msgid "UI_PURCHASED"
+msgstr "PURCHASED"
+
+msgid "UI_COST_RP"
+msgstr "%d RP"
+
+msgid "UI_REQUIRES"
+msgstr "Requires: %s"
+
+msgid "UI_SCROLL_HINT"
+msgstr "Scroll or arrow keys"
+
+#. Settings — tab names
+msgid "SETTINGS_TITLE"
+msgstr "SETTINGS"
+
+msgid "SETTINGS_AUDIO"
+msgstr "Audio"
+
+msgid "SETTINGS_DISPLAY"
+msgstr "Display"
+
+msgid "SETTINGS_GAMEPLAY"
+msgstr "Gameplay"
+
+msgid "SETTINGS_LANGUAGE"
+msgstr "Language"
+
+#. Settings — audio
+msgid "SETTINGS_MASTER_VOLUME"
+msgstr "Master Volume"
+
+msgid "SETTINGS_MUSIC_VOLUME"
+msgstr "Music Volume"
+
+msgid "SETTINGS_SFX_VOLUME"
+msgstr "SFX Volume"
+
+msgid "SETTINGS_AMBIENT_VOLUME"
+msgstr "Ambient Volume"
+
+#. Settings — display
+msgid "SETTINGS_TEXT_SCALE"
+msgstr "Text Scale"
+
+msgid "SETTINGS_SCREEN_SHAKE"
+msgstr "Screen Shake"
+
+msgid "SETTINGS_SHOW_FPS"
+msgstr "Show FPS"
+
+#. Settings — gameplay
+msgid "SETTINGS_GAME_SPEED"
+msgstr "Default Game Speed"
+
+msgid "SETTINGS_AUTO_WAVES"
+msgstr "Auto-Start Waves"
+
+msgid "SETTINGS_CAM_SENSITIVITY"
+msgstr "Camera Pan Sensitivity"
+
+msgid "SETTINGS_CAM_ZOOM_SENSITIVITY"
+msgstr "Camera Zoom Sensitivity"
+
+msgid "SETTINGS_CAM_EDGE_PAN"
+msgstr "Camera Edge Pan"
+
+#. Settings — language
+msgid "SETTINGS_LANGUAGE_LABEL"
+msgstr "Language"
+
+msgid "SETTINGS_LANGUAGE_EN"
+msgstr "English"
+
+msgid "SETTINGS_LANGUAGE_ES"
+msgstr "Espanol"
+
+#. Tutorial messages
+msgid "TUTORIAL_WELCOME"
+msgstr "Welcome to NanoLab TD!\nLet's learn the basics."
+
+msgid "TUTORIAL_SELECT_TOWER"
+msgstr "Select a tower from the panel to begin."
+
+msgid "TUTORIAL_PLACE_TOWER"
+msgstr "Click a green cell near the path\nto place your tower."
+
+msgid "TUTORIAL_TOWER_PLACED"
+msgstr "Your tower will attack enemies\nwithin range automatically."
+
+msgid "TUTORIAL_WAIT_ENEMIES"
+msgstr "Enemies arrive in waves.\nThe first wave is approaching!"
+
+msgid "TUTORIAL_COMBAT"
+msgstr "Watch your tower attack!\nEnemy health bars show remaining HP."
+
+msgid "TUTORIAL_ENEMY_TRAITS"
+msgstr "Rhinoviruses are weak to Chemical damage.\nMatch tower types to enemy weaknesses!"
+
+msgid "TUTORIAL_TRY_SECOND"
+msgstr "Try placing a Disinfectant Sprayer.\nIt deals Chemical damage, effective\nagainst these enemies."
+
+msgid "TUTORIAL_INSPECT"
+msgstr "Click a placed tower to inspect its stats."
+
+msgid "TUTORIAL_UPGRADE"
+msgstr "Click the upgrade button\nto power up your tower!"
+
+msgid "TUTORIAL_UPGRADE_DONE"
+msgstr "Upgraded! Research more upgrades\nin the R&D Lab after the level."
+
+msgid "TUTORIAL_SELL_PROMPT"
+msgstr "Right-click a tower to sell it\nfor 50% of its cost. Try it now!"
+
+msgid "TUTORIAL_SELL_DONE"
+msgstr "Gold refunded!\nUse it to build new towers."
+
+msgid "TUTORIAL_FREE_PLAY"
+msgstr "Great! Complete the level to earn\nstars and Research Points. Good luck!"
+
+msgid "TUTORIAL_RESULTS_STARS"
+msgstr "Stars are based on remaining lives.\nMore stars = more Research Points!"
+
+msgid "TUTORIAL_RESULTS_RP"
+msgstr "Spend RP in the R&D Lab to unlock\nnew towers and upgrades."
+
+msgid "TUTORIAL_LEVEL_SELECT"
+msgstr "Level 2 is unlocked! Visit the Research\nLab to power up before your next mission."
+
+msgid "TUTORIAL_RESEARCH_INTRO"
+msgstr "Spend RP to unlock new towers and\nupgrade paths. Upgrades make your\ntowers stronger in battle!"
+
+msgid "TUTORIAL_PROMPT"
+msgstr "Click to continue"
+
+msgid "UI_SKIP"
+msgstr "Skip"
+
+#. Player abilities
+msgid "ABILITY_ISO_ALCOHOL_WASH"
+msgstr "Iso Alcohol Wash"
+
+msgid "ABILITY_DESC_ISO_ALCOHOL_WASH"
+msgstr "Deploy a chemical zone that deals damage and slows enemies."
+
+msgid "ABILITY_EMERGENCY_FREEZE"
+msgstr "Emergency Freeze"
+
+msgid "ABILITY_DESC_EMERGENCY_FREEZE"
+msgstr "Freeze all enemies in the target area."
+
+msgid "ABILITY_UV_FLASH"
+msgstr "UV Flash"
+
+msgid "ABILITY_DESC_UV_FLASH"
+msgstr "Blast enemies with UV light, dealing damage and sterilizing them."
+
+msgid "ABILITY_QUARANTINE_BARRIER"
+msgstr "Quarantine Barrier"
+
+msgid "ABILITY_DESC_QUARANTINE_BARRIER"
+msgstr "Block path cells temporarily, forcing enemies to reroute."
+
+msgid "ABILITY_ADRENALINE_SURGE"
+msgstr "Adrenaline Surge"
+
+msgid "ABILITY_DESC_ADRENALINE_SURGE"
+msgstr "Boost all towers with +30% fire rate."
+
+msgid "ABILITY_EMERGENCY_POWER"
+msgstr "Emergency Power"
+
+msgid "ABILITY_DESC_EMERGENCY_POWER"
+msgstr "Fully recharge battery and grant towers +10% damage."
+
+msgid "UI_ABILITY_READY"
+msgstr "READY"
+
+msgid "UI_ABILITY_COOLDOWN"
+msgstr "%.0fs"
+
+msgid "UI_ABILITY_LOCKED"
+msgstr "LOCKED"
+
+#. New tower names (13-20)
+msgid "TOWER_UV_C_STERILIZER"
+msgstr "UV-C Sterilizer"
+
+msgid "TOWER_DESC_UV_C_STERILIZER"
+msgstr "Emits germicidal UV-C light that damages and sterilizes nearby enemies."
+
+msgid "TOWER_PHAGE_DEPLOYER"
+msgstr "Phage Deployer"
+
+msgid "TOWER_DESC_PHAGE_DEPLOYER"
+msgstr "Launches swarms of bacteriophages that seek out and attack enemies."
+
+msgid "TOWER_SONIC_DISRUPTOR"
+msgstr "Sonic Disruptor"
+
+msgid "TOWER_DESC_SONIC_DISRUPTOR"
+msgstr "Releases powerful sound waves that deal burst damage to all nearby enemies."
+
+msgid "TOWER_CRYO_JET"
+msgstr "Cryo Jet"
+
+msgid "TOWER_DESC_CRYO_JET"
+msgstr "Fires precision cryo darts that slow and mark targets."
+
+msgid "TOWER_PHOTOCATALYTIC_OXIDIZER"
+msgstr "Photocatalytic Oxidizer"
+
+msgid "TOWER_DESC_PHOTOCATALYTIC_OXIDIZER"
+msgstr "Projects a directional beam of oxidizing light that burns through pathogens."
+
+msgid "TOWER_ENZYME_SPRAYER"
+msgstr "Enzyme Sprayer"
+
+msgid "TOWER_DESC_ENZYME_SPRAYER"
+msgstr "Sprays digestive enzymes in a cone, breaking down biological threats."
+
+msgid "TOWER_ELECTROPORATION_ARRAY"
+msgstr "Electroporation Array"
+
+msgid "TOWER_DESC_ELECTROPORATION_ARRAY"
+msgstr "Fires chain lightning that jumps between enemies, weakening with each hop."
+
+msgid "TOWER_CONTAINMENT_DRONE"
+msgstr "Containment Drone"
+
+msgid "TOWER_DESC_CONTAINMENT_DRONE"
+msgstr "Links with another drone to form a tether beam that slows and damages crossing enemies."
+
+#. New enemy names
+msgid "ENEMY_RINGWORM"
+msgstr "Ringworm"
+
+msgid "ENEMY_AMOEBA"
+msgstr "Amoeba"
+
+msgid "ENEMY_TAPEWORM"
+msgstr "Tapeworm"
+
+msgid "ENEMY_TOXOPLASMA"
+msgstr "Toxoplasma"
+
+msgid "ENEMY_BOTULINUM"
+msgstr "Botulinum"
+
+msgid "ENEMY_CORDYCEPS"
+msgstr "Cordyceps"
+
+msgid "ENEMY_NAEGLERIA"
+msgstr "Naegleria"
+
+msgid "ENEMY_PRION_SPRINTER"
+msgstr "Prion Sprinter"
+
+msgid "ENEMY_CORDYCEPS_SPORELING"
+msgstr "Cordyceps Sporeling"
+
+#. Boss enemy names
+msgid "BOSS_MEGA_RHINOVIRUS"
+msgstr "MEGA-RHINOVIRUS"
+
+msgid "BOSS_ULTRA_SALMONELLA"
+msgstr "ULTRA-SALMONELLA REX"
+
+msgid "BOSS_OMEGA_TUBERCULOSIS"
+msgstr "OMEGA TUBERCULOSIS"
+
+msgid "BOSS_PRION_PRIME"
+msgstr "PRION PRIME"
+
+msgid "BOSS_SUPERBUG_SUPREME"
+msgstr "THE SUPERBUG SUPREME"
+
+msgid "BOSS_PANDEMIC_OMEGA"
+msgstr "PANDEMIC OMEGA PRIME"
+
+msgid "BOSS_CORDYCEPS_COLOSSUS"
+msgstr "CORDYCEPS COLOSSUS"
+
+msgid "BOSS_NAEGLERIA_DEVOURER"
+msgstr "NAEGLERIA THE DEVOURER"
+
+msgid "BOSS_BIOFILM_LEVIATHAN"
+msgstr "BIOFILM LEVIATHAN"
+
+msgid "BOSS_PATIENT_ZERO"
+msgstr "PATIENT ZERO"
+
+#. Boss warning
+msgid "BOSS_WARNING"
+msgstr "WARNING: BOSS APPROACHING!"
+
+#. Boss flavor text
+msgid "BOSS_MEGA_RHINOVIRUS_FLAVOR"
+msgstr "The common cold made uncommon."
+
+msgid "BOSS_ULTRA_SALMONELLA_FLAVOR"
+msgstr "King of food poisoning."
+
+msgid "BOSS_OMEGA_TUBERCULOSIS_FLAVOR"
+msgstr "An impenetrable fortress of disease."
+
+msgid "BOSS_PRION_PRIME_FLAVOR"
+msgstr "Cannot be destroyed. Only endured."
+
+msgid "BOSS_SUPERBUG_SUPREME_FLAVOR"
+msgstr "Resistant to everything. Almost."
+
+msgid "BOSS_PANDEMIC_OMEGA_FLAVOR"
+msgstr "The end of all containment."
+
+msgid "BOSS_CORDYCEPS_COLOSSUS_FLAVOR"
+msgstr "It does not kill. It controls."
+
+msgid "BOSS_NAEGLERIA_DEVOURER_FLAVOR"
+msgstr "The brain-eating nightmare."
+
+msgid "BOSS_BIOFILM_LEVIATHAN_FLAVOR"
+msgstr "A living shield that never stops growing."
+
+msgid "BOSS_PATIENT_ZERO_FLAVOR"
+msgstr "Where it all began. Where it all ends."
+
+#. Ability research — unlocks
+msgid "RESEARCH_ABILITY_ISO_ALCOHOL_WASH"
+msgstr "Iso Alcohol Wash"
+
+msgid "RESEARCH_ABILITY_DESC_ISO_ALCOHOL_WASH"
+msgstr "Unlock the Iso Alcohol Wash ability."
+
+msgid "RESEARCH_ABILITY_EMERGENCY_FREEZE"
+msgstr "Emergency Freeze"
+
+msgid "RESEARCH_ABILITY_DESC_EMERGENCY_FREEZE"
+msgstr "Unlock the Emergency Freeze ability."
+
+msgid "RESEARCH_ABILITY_UV_FLASH"
+msgstr "UV Flash"
+
+msgid "RESEARCH_ABILITY_DESC_UV_FLASH"
+msgstr "Unlock the UV Flash ability."
+
+msgid "RESEARCH_ABILITY_QUARANTINE_BARRIER"
+msgstr "Quarantine Barrier"
+
+msgid "RESEARCH_ABILITY_DESC_QUARANTINE_BARRIER"
+msgstr "Unlock the Quarantine Barrier ability."
+
+msgid "RESEARCH_ABILITY_ADRENALINE_SURGE"
+msgstr "Adrenaline Surge"
+
+msgid "RESEARCH_ABILITY_DESC_ADRENALINE_SURGE"
+msgstr "Unlock the Adrenaline Surge ability."
+
+msgid "RESEARCH_ABILITY_EMERGENCY_POWER"
+msgstr "Emergency Power"
+
+msgid "RESEARCH_ABILITY_DESC_EMERGENCY_POWER"
+msgstr "Unlock the Emergency Power ability."
+
+#. Ability research — upgrade categories
+msgid "UI_ABILITY_UNLOCKS"
+msgstr "Ability Unlocks"
+
+msgid "UI_ABILITY_UPGRADES"
+msgstr "Ability Upgrades"
+
+#. Ability upgrade aspect labels
+msgid "RESEARCH_UPGRADE_DAMAGE"
+msgstr "Damage +"
+
+msgid "RESEARCH_UPGRADE_RANGE"
+msgstr "Range +"
+
+msgid "RESEARCH_UPGRADE_DURATION"
+msgstr "Duration +"
+
+msgid "RESEARCH_UPGRADE_COOLDOWN"
+msgstr "Cooldown -"
+
+msgid "RESEARCH_UPGRADE_STERILIZE"
+msgstr "Sterilize +"
+
+msgid "RESEARCH_UPGRADE_WIDTH"
+msgstr "Width +"
+
+msgid "RESEARCH_UPGRADE_FIRE_RATE"
+msgstr "Fire Rate +"
+
+msgid "RESEARCH_UPGRADE_DAMAGE_BONUS"
+msgstr "Damage Bonus"
+
+msgid "RESEARCH_UPGRADE_BONUS_DURATION"
+msgstr "Bonus Duration +"
+
+msgid "RESEARCH_UPGRADE_SHIELD"
+msgstr "Damage Shield"
+
+#. Pathogen Database (Bestiary)
+msgid "UI_PATHOGEN_DATABASE"
+msgstr "PATHOGEN DATABASE"
+
+msgid "UI_UNKNOWN_PATHOGEN"
+msgstr "??? UNKNOWN ???"
+
+msgid "UI_BOSS_DEFEATED"
+msgstr "DEFEATED"
+
+msgid "UI_BOSS_NOT_DEFEATED"
+msgstr "NOT DEFEATED"
+
+msgid "UI_TIMES_DEFEATED"
+msgstr "Times Defeated: %d"
+
+msgid "UI_WEAKNESS"
+msgstr "Weakness"
+
+msgid "UI_RESISTANCE"
+msgstr "Resistance"
+
+msgid "UI_ABILITIES"
+msgstr "Abilities"
+
+msgid "UI_FILTER_ALL"
+msgstr "All"
+
+msgid "UI_FILTER_BOSSES"
+msgstr "Bosses"
+
+#. Enemy ability names (for bestiary)
+msgid "ABILITY_SPLIT_ON_DEATH"
+msgstr "Split on Death"
+
+msgid "ABILITY_RANGE_DEBUFF"
+msgstr "Range Debuff"
+
+msgid "ABILITY_MUTATE_AT_HALF"
+msgstr "Mutate at Half HP"
+
+msgid "ABILITY_TOXIN_TRAIL"
+msgstr "Toxin Trail"
+
+msgid "ABILITY_CHAIN_LINK"
+msgstr "Chain Link"
+
+msgid "ABILITY_SPAWN_ON_DEATH"
+msgstr "Spawn on Death"
+
+msgid "ABILITY_SPEED_BUFF"
+msgstr "Speed Buff"
+
+msgid "ABILITY_PERIODIC_SHIELD"
+msgstr "Periodic Shield"
+
+msgid "ABILITY_REGENERATION"
+msgstr "Regeneration"
+
+msgid "ABILITY_CHEMICAL_HEALS"
+msgstr "Chemical Heals"
+
+msgid "ABILITY_DISABLE_TOWER"
+msgstr "Disable Tower"
+
+msgid "ABILITY_ENRAGE_AURA"
+msgstr "Enrage Aura"
+
+msgid "ABILITY_TOXIC_DEATH"
+msgstr "Toxic Death"
+
+msgid "ABILITY_UNKILLABLE"
+msgstr "Unkillable"
+
+msgid "ABILITY_HEMORRHAGE"
+msgstr "Hemorrhage"
+
+msgid "ABILITY_INFECT_TOWER"
+msgstr "Infect Tower"
+
+msgid "ABILITY_CREATE_NODES"
+msgstr "Create Nodes"
+
+msgid "ABILITY_SHIELD_AURA"
+msgstr "Shield Aura"
+
+msgid "ABILITY_REQUIRE_DEBUFF"
+msgstr "Require Debuff"
+
+msgid "ABILITY_PHASE_SHIFT"
+msgstr "Phase Shift"
+
+msgid "ABILITY_POWER_SCALING"
+msgstr "Power Scaling"
+
+#. Achievement system UI
+msgid "UI_ACHIEVEMENTS"
+msgstr "ACHIEVEMENTS"
+
+msgid "UI_ACH_PROGRESS"
+msgstr "%d / %d Unlocked"
+
+msgid "UI_ACH_PROGRESSION"
+msgstr "Progression"
+
+msgid "UI_ACH_RESEARCH"
+msgstr "Research"
+
+msgid "UI_ACH_GAMEPLAY"
+msgstr "Gameplay"
+
+msgid "UI_ACH_COLLECTION"
+msgstr "Collection"
+
+msgid "UI_ACH_BONUS"
+msgstr "Bonus"
+
+msgid "UI_ACH_INCREMENTAL"
+msgstr "Incremental"
+
+#. Progression achievements
+msgid "ACH_FIRST_BLOOD_TITLE"
+msgstr "First Blood"
+
+msgid "ACH_FIRST_BLOOD_DESC"
+msgstr "Complete your first level."
+
+msgid "ACH_CH1_CLEAR_TITLE"
+msgstr "Chapter 1 Complete"
+
+msgid "ACH_CH1_CLEAR_DESC"
+msgstr "Complete all levels in Chapter 1."
+
+msgid "ACH_CH2_CLEAR_TITLE"
+msgstr "Chapter 2 Complete"
+
+msgid "ACH_CH2_CLEAR_DESC"
+msgstr "Complete all levels in Chapter 2."
+
+msgid "ACH_CH3_CLEAR_TITLE"
+msgstr "Chapter 3 Complete"
+
+msgid "ACH_CH3_CLEAR_DESC"
+msgstr "Complete all levels in Chapter 3."
+
+msgid "ACH_CH4_CLEAR_TITLE"
+msgstr "Chapter 4 Complete"
+
+msgid "ACH_CH4_CLEAR_DESC"
+msgstr "Complete all levels in Chapter 4."
+
+msgid "ACH_CH5_CLEAR_TITLE"
+msgstr "Chapter 5 Complete"
+
+msgid "ACH_CH5_CLEAR_DESC"
+msgstr "Complete all levels in Chapter 5."
+
+msgid "ACH_CH6_CLEAR_TITLE"
+msgstr "Chapter 6 Complete"
+
+msgid "ACH_CH6_CLEAR_DESC"
+msgstr "Complete all levels in Chapter 6."
+
+msgid "ACH_CH7_CLEAR_TITLE"
+msgstr "Chapter 7 Complete"
+
+msgid "ACH_CH7_CLEAR_DESC"
+msgstr "Complete all levels in Chapter 7."
+
+msgid "ACH_CH8_CLEAR_TITLE"
+msgstr "Chapter 8 Complete"
+
+msgid "ACH_CH8_CLEAR_DESC"
+msgstr "Complete all levels in Chapter 8."
+
+msgid "ACH_CH9_CLEAR_TITLE"
+msgstr "Chapter 9 Complete"
+
+msgid "ACH_CH9_CLEAR_DESC"
+msgstr "Complete all levels in Chapter 9."
+
+msgid "ACH_CH10_CLEAR_TITLE"
+msgstr "Chapter 10 Complete"
+
+msgid "ACH_CH10_CLEAR_DESC"
+msgstr "Complete all levels in Chapter 10."
+
+msgid "ACH_CH1_ALL_STARS_TITLE"
+msgstr "Ch.1 Perfection"
+
+msgid "ACH_CH1_ALL_STARS_DESC"
+msgstr "Earn 3 stars on all Chapter 1 levels."
+
+msgid "ACH_CH2_ALL_STARS_TITLE"
+msgstr "Ch.2 Perfection"
+
+msgid "ACH_CH2_ALL_STARS_DESC"
+msgstr "Earn 3 stars on all Chapter 2 levels."
+
+msgid "ACH_CH3_ALL_STARS_TITLE"
+msgstr "Ch.3 Perfection"
+
+msgid "ACH_CH3_ALL_STARS_DESC"
+msgstr "Earn 3 stars on all Chapter 3 levels."
+
+msgid "ACH_CH4_ALL_STARS_TITLE"
+msgstr "Ch.4 Perfection"
+
+msgid "ACH_CH4_ALL_STARS_DESC"
+msgstr "Earn 3 stars on all Chapter 4 levels."
+
+msgid "ACH_CH5_ALL_STARS_TITLE"
+msgstr "Ch.5 Perfection"
+
+msgid "ACH_CH5_ALL_STARS_DESC"
+msgstr "Earn 3 stars on all Chapter 5 levels."
+
+msgid "ACH_CH6_ALL_STARS_TITLE"
+msgstr "Ch.6 Perfection"
+
+msgid "ACH_CH6_ALL_STARS_DESC"
+msgstr "Earn 3 stars on all Chapter 6 levels."
+
+msgid "ACH_CH7_ALL_STARS_TITLE"
+msgstr "Ch.7 Perfection"
+
+msgid "ACH_CH7_ALL_STARS_DESC"
+msgstr "Earn 3 stars on all Chapter 7 levels."
+
+msgid "ACH_CH8_ALL_STARS_TITLE"
+msgstr "Ch.8 Perfection"
+
+msgid "ACH_CH8_ALL_STARS_DESC"
+msgstr "Earn 3 stars on all Chapter 8 levels."
+
+msgid "ACH_CH9_ALL_STARS_TITLE"
+msgstr "Ch.9 Perfection"
+
+msgid "ACH_CH9_ALL_STARS_DESC"
+msgstr "Earn 3 stars on all Chapter 9 levels."
+
+msgid "ACH_CH10_ALL_STARS_TITLE"
+msgstr "Ch.10 Perfection"
+
+msgid "ACH_CH10_ALL_STARS_DESC"
+msgstr "Earn 3 stars on all Chapter 10 levels."
+
+msgid "ACH_THE_END_TITLE"
+msgstr "The End"
+
+msgid "ACH_THE_END_DESC"
+msgstr "Complete Level 100."
+
+#. Research achievements
+msgid "ACH_TOWER_SCHOLAR_TITLE"
+msgstr "Tower Scholar"
+
+msgid "ACH_TOWER_SCHOLAR_DESC"
+msgstr "Unlock every tower type."
+
+msgid "ACH_ABILITY_MASTER_TITLE"
+msgstr "Ability Master"
+
+msgid "ACH_ABILITY_MASTER_DESC"
+msgstr "Unlock every ability."
+
+msgid "ACH_FULL_RESEARCH_TITLE"
+msgstr "Full Research"
+
+msgid "ACH_FULL_RESEARCH_DESC"
+msgstr "Unlock every research node."
+
+#. Gameplay achievements
+msgid "ACH_SPEED_DEMON_TITLE"
+msgstr "Speed Demon"
+
+msgid "ACH_SPEED_DEMON_DESC"
+msgstr "Complete any level on 3x speed."
+
+msgid "ACH_NO_ABILITIES_TITLE"
+msgstr "No Abilities"
+
+msgid "ACH_NO_ABILITIES_DESC"
+msgstr "Complete a Chapter 5+ level without using abilities."
+
+msgid "ACH_TOWER_MINIMALIST_TITLE"
+msgstr "Tower Minimalist"
+
+msgid "ACH_TOWER_MINIMALIST_DESC"
+msgstr "Complete a level using 5 or fewer towers."
+
+msgid "ACH_UNTOUCHABLE_TITLE"
+msgstr "Untouchable"
+
+msgid "ACH_UNTOUCHABLE_DESC"
+msgstr "Complete a level without losing any lives."
+
+msgid "ACH_COMBO_MASTER_TITLE"
+msgstr "Combo Master"
+
+msgid "ACH_COMBO_MASTER_DESC"
+msgstr "Trigger every ability-tower interaction."
+
+#. Collection achievements
+msgid "ACH_PATHOGEN_EXPERT_TITLE"
+msgstr "Pathogen Expert"
+
+msgid "ACH_PATHOGEN_EXPERT_DESC"
+msgstr "Discover all enemies in the Bestiary."
+
+msgid "ACH_ALL_BOSSES_TITLE"
+msgstr "All Bosses Slain"
+
+msgid "ACH_ALL_BOSSES_DESC"
+msgstr "Defeat all 10 chapter bosses."
+
+#. Bonus achievements
+msgid "ACH_OVERKILL_TITLE"
+msgstr "Overkill"
+
+msgid "ACH_OVERKILL_DESC"
+msgstr "Deal 10,000+ damage to a single enemy."
+
+msgid "ACH_PYROMANIAC_TITLE"
+msgstr "Pyromaniac"
+
+msgid "ACH_PYROMANIAC_DESC"
+msgstr "Have 10+ heat-based towers on one level."
+
+msgid "ACH_BLACKOUT_TITLE"
+msgstr "Blackout"
+
+msgid "ACH_BLACKOUT_DESC"
+msgstr "Run out of battery during a boss fight."
+
+#. Incremental achievements
+msgid "ACH_EXTERMINATOR_1_TITLE"
+msgstr "Exterminator I"
+
+msgid "ACH_EXTERMINATOR_1_DESC"
+msgstr "Defeat 500 enemies."
+
+msgid "ACH_EXTERMINATOR_2_TITLE"
+msgstr "Exterminator II"
+
+msgid "ACH_EXTERMINATOR_2_DESC"
+msgstr "Defeat 2,500 enemies."
+
+msgid "ACH_EXTERMINATOR_3_TITLE"
+msgstr "Exterminator III"
+
+msgid "ACH_EXTERMINATOR_3_DESC"
+msgstr "Defeat 10,000 enemies."
+
+msgid "ACH_STAR_COLLECTOR_1_TITLE"
+msgstr "Star Collector I"
+
+msgid "ACH_STAR_COLLECTOR_1_DESC"
+msgstr "Earn 50 stars."
+
+msgid "ACH_STAR_COLLECTOR_2_TITLE"
+msgstr "Star Collector II"
+
+msgid "ACH_STAR_COLLECTOR_2_DESC"
+msgstr "Earn 150 stars."
+
+msgid "ACH_STAR_COLLECTOR_3_TITLE"
+msgstr "Star Collector III"
+
+msgid "ACH_STAR_COLLECTOR_3_DESC"
+msgstr "Earn 250 stars."
+
+msgid "ACH_GOLD_HOARDER_TITLE"
+msgstr "Gold Hoarder"
+
+msgid "ACH_GOLD_HOARDER_DESC"
+msgstr "Earn 50,000 total gold across all levels."
+
+msgid "ACH_RESEARCH_PIONEER_TITLE"
+msgstr "Research Pioneer"
+
+msgid "ACH_RESEARCH_PIONEER_DESC"
+msgstr "Unlock 25 research nodes."
+
+msgid "ACH_RESEARCH_VETERAN_TITLE"
+msgstr "Research Veteran"
+
+msgid "ACH_RESEARCH_VETERAN_DESC"
+msgstr "Unlock 75 research nodes."
+
+#. Privacy & consent
+msgid "UI_ANALYTICS_CONSENT"
+msgstr "Analytics & Data Collection"
+
+msgid "UI_ANALYTICS_CONSENT_DESC"
+msgstr "NanoLab TD can collect anonymous gameplay data to help us improve game balance and fix bugs. No personal information is ever collected."
+
+msgid "UI_CONSENT_ITEM_LEVELS"
+msgstr "Level completion and star ratings"
+
+msgid "UI_CONSENT_ITEM_TOWERS"
+msgstr "Tower and ability usage statistics"
+
+msgid "UI_CONSENT_ITEM_SESSION"
+msgstr "Session duration and frequency"
+
+msgid "UI_CONSENT_ITEM_DEVICE"
+msgstr "Device type and OS version"
+
+msgid "UI_CONSENT_ITEM_CRASHES"
+msgstr "Crash reports for bug fixing"
+
+msgid "UI_CONSENT_NO_PERSONAL"
+msgstr "We never collect your name, email, location, or any personal information."
+
+msgid "UI_VIEW_PRIVACY_POLICY"
+msgstr "View Privacy Policy"
+
+msgid "UI_ACCEPT"
+msgstr "Accept"
+
+msgid "UI_DECLINE"
+msgstr "Decline"
+
+#. Store / monetization
+msgid "UI_UNLOCK_FULL_GAME"
+msgstr "Unlock Full Game"
+
+msgid "UI_RESTORE_PURCHASES"
+msgstr "Restore Purchases"
+
+msgid "UI_PREMIUM_UNLOCKED"
+msgstr "Full Game Unlocked!"
+
+msgid "STORE_PURCHASE_FAILED"
+msgstr "Purchase failed. Please try again."
+
+msgid "STORE_PURCHASE_SUCCESS"
+msgstr "Thank you! Full game unlocked."
+
+#. Level Editor
+msgid "UI_EDITOR_WAVES"
+msgstr "Waves"
+
+msgid "UI_EDITOR_ADD_WAVE"
+msgstr "Add Wave"
+
+msgid "UI_EDITOR_ADD_GROUP"
+msgstr "Add Group"
+
+msgid "UI_EDITOR_LEVEL_NAME"
+msgstr "Level Name"
+
+msgid "UI_EDITOR_CHAPTER"
+msgstr "Chapter:"
+
+msgid "UI_EDITOR_VALIDATE"
+msgstr "Validate"
+
+msgid "UI_EDITOR_SAVE"
+msgstr "Save"
+
+msgid "UI_EDITOR_LOAD"
+msgstr "Load"
+
+msgid "UI_EDITOR_PLAY"
+msgstr "Play Test"
+
+msgid "UI_EDITOR_BACK"
+msgstr "Back"

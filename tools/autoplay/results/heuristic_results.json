@@ -1,0 +1,4123 @@
+{
+  "mode": "heuristic",
+  "results": [
+    {
+      "bugs": [],
+      "enemies_killed": 13,
+      "frames": 1683,
+      "gold_left": 31,
+      "level": 1,
+      "lives_left": 20,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          900,
+          900,
+          900
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          62,
+          62
+        ],
+        "enemies_killed": 13,
+        "enemy_kills_by_type": {
+          "7": 13
+        },
+        "final_gold": 31,
+        "final_lives": 20,
+        "gold_curve": [
+          500,
+          20,
+          55
+        ],
+        "lives_curve": [
+          20,
+          20,
+          20
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 1683,
+        "tower_placements": [
+          {
+            "gx": 5,
+            "gy": 4,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 17,
+            "gy": 9,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 8,
+            "gy": 7,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 20,
+            "gy": 12,
+            "type": 1,
+            "wave": 1
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          7.33333333333333,
+          9.66666666666667
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 19,
+      "frames": 3385,
+      "gold_left": 55,
+      "level": 2,
+      "lives_left": 20,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          900,
+          900,
+          900,
+          900
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          62,
+          62,
+          74
+        ],
+        "enemies_killed": 19,
+        "enemy_kills_by_type": {
+          "5": 9,
+          "7": 10
+        },
+        "final_gold": 55,
+        "final_lives": 20,
+        "gold_curve": [
+          500,
+          20,
+          62,
+          7
+        ],
+        "lives_curve": [
+          20,
+          20,
+          20,
+          20
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 3385,
+        "tower_placements": [
+          {
+            "gx": 8,
+            "gy": 4,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 17,
+            "gy": 4,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 5,
+            "gy": 7,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 20,
+            "gy": 7,
+            "type": 1,
+            "wave": 1
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          12.2666666666667,
+          13.8666666666667,
+          14.2166666666667
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 28,
+      "frames": 3131,
+      "gold_left": 64,
+      "level": 3,
+      "lives_left": 20,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          900,
+          900,
+          900,
+          900
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          62,
+          62,
+          74
+        ],
+        "enemies_killed": 28,
+        "enemy_kills_by_type": {
+          "4": 24,
+          "7": 4
+        },
+        "final_gold": 64,
+        "final_lives": 20,
+        "gold_curve": [
+          500,
+          20,
+          52,
+          24
+        ],
+        "lives_curve": [
+          20,
+          20,
+          20,
+          20
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 3131,
+        "tower_placements": [
+          {
+            "gx": 18,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 9,
+            "gy": 9,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 15,
+            "gy": 7,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 6,
+            "gy": 13,
+            "type": 1,
+            "wave": 1
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          11.95,
+          14.2166666666667,
+          11.95
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 28,
+      "frames": 2968,
+      "gold_left": 78,
+      "level": 4,
+      "lives_left": 20,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          900,
+          849.833333333379,
+          709.833333333506,
+          514.333333333684
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          0,
+          0,
+          12
+        ],
+        "enemies_killed": 28,
+        "enemy_kills_by_type": {
+          "2": 8,
+          "5": 11,
+          "7": 5,
+          "8": 4
+        },
+        "final_gold": 78,
+        "final_lives": 20,
+        "gold_curve": [
+          520,
+          20,
+          50,
+          18
+        ],
+        "lives_curve": [
+          20,
+          20,
+          20,
+          20
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 2968,
+        "tower_placements": [
+          {
+            "gx": 11,
+            "gy": 3,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 13,
+            "gy": 13,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 1,
+            "gy": 1,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 4,
+            "gy": 1,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 7,
+            "gy": 1,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 11,
+            "gy": 7,
+            "type": 1,
+            "wave": 1
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [],
+        "wave_clear_times": [
+          8.98333333333333,
+          13.5333333333333,
+          10.8833333333333
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 24,
+      "frames": 2677,
+      "gold_left": 72,
+      "level": 5,
+      "lives_left": 20,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          900,
+          900,
+          900,
+          900
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          50,
+          50,
+          62
+        ],
+        "enemies_killed": 24,
+        "enemy_kills_by_type": {
+          "4": 8,
+          "5": 11,
+          "7": 5
+        },
+        "final_gold": 72,
+        "final_lives": 20,
+        "gold_curve": [
+          520,
+          30,
+          60,
+          12
+        ],
+        "lives_curve": [
+          20,
+          20,
+          20,
+          20
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 2677,
+        "tower_placements": [
+          {
+            "gx": 7,
+            "gy": 4,
+            "type": 15,
+            "wave": 0
+          },
+          {
+            "gx": 22,
+            "gy": 10,
+            "type": 15,
+            "wave": 0
+          },
+          {
+            "gx": 15,
+            "gy": 12,
+            "type": 15,
+            "wave": 0
+          },
+          {
+            "gx": 11,
+            "gy": 4,
+            "type": 15,
+            "wave": 0
+          },
+          {
+            "gx": 3,
+            "gy": 7,
+            "type": 1,
+            "wave": 1
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 15,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          9.28333333333333,
+          9.68333333333333,
+          11.5833333333333
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 22,
+      "frames": 3592,
+      "gold_left": 42,
+      "level": 6,
+      "lives_left": 20,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          900,
+          900,
+          900,
+          900
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          62,
+          74,
+          74
+        ],
+        "enemies_killed": 22,
+        "enemy_kills_by_type": {
+          "5": 6,
+          "7": 16
+        },
+        "final_gold": 42,
+        "final_lives": 20,
+        "gold_curve": [
+          540,
+          60,
+          15,
+          66
+        ],
+        "lives_curve": [
+          20,
+          20,
+          20,
+          20
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 3592,
+        "tower_placements": [
+          {
+            "gx": 7,
+            "gy": 6,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 18,
+            "gy": 6,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 5,
+            "gy": 11,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 20,
+            "gy": 11,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 12,
+            "gy": 4,
+            "type": 1,
+            "wave": 2
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          13.9833333333333,
+          16.3,
+          15.5166666666667
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 57,
+      "frames": 6490,
+      "gold_left": 24,
+      "level": 7,
+      "lives_left": 20,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          900,
+          900,
+          900,
+          900,
+          900
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          50,
+          50,
+          62,
+          74
+        ],
+        "enemies_killed": 57,
+        "enemy_kills_by_type": {
+          "2": 22,
+          "4": 6,
+          "5": 14,
+          "7": 4,
+          "8": 11
+        },
+        "final_gold": 24,
+        "final_lives": 20,
+        "gold_curve": [
+          540,
+          10,
+          50,
+          30,
+          4
+        ],
+        "lives_curve": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 6490,
+        "tower_placements": [
+          {
+            "gx": 8,
+            "gy": 3,
+            "type": 15,
+            "wave": 0
+          },
+          {
+            "gx": 5,
+            "gy": 10,
+            "type": 15,
+            "wave": 0
+          },
+          {
+            "gx": 5,
+            "gy": 13,
+            "type": 15,
+            "wave": 0
+          },
+          {
+            "gx": 9,
+            "gy": 7,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 2,
+            "gy": 0,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 10,
+            "gy": 14,
+            "type": 1,
+            "wave": 3
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 15,
+            "wave": 0
+          },
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 15,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          9.68333333333333,
+          38.4333333333333,
+          13.6833333333333,
+          26.2833333333333
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 56,
+      "frames": 4793,
+      "gold_left": 59,
+      "level": 8,
+      "lives_left": 20,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          900,
+          900,
+          900,
+          900,
+          900
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          134,
+          134,
+          146,
+          158
+        ],
+        "enemies_killed": 56,
+        "enemy_kills_by_type": {
+          "2": 10,
+          "4": 6,
+          "5": 15,
+          "7": 20,
+          "8": 5
+        },
+        "final_gold": 59,
+        "final_lives": 20,
+        "gold_curve": [
+          560,
+          0,
+          62,
+          48,
+          53
+        ],
+        "lives_curve": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 4793,
+        "tower_placements": [
+          {
+            "gx": 5,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 11,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 21,
+            "gy": 9,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 13,
+            "gy": 13,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 18,
+            "gy": 13,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 2,
+            "gy": 7,
+            "type": 1,
+            "wave": 3
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 1,
+            "to_tier": 2,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          14.7166666666667,
+          12.5666666666667,
+          17.8333333333333,
+          14.6833333333333
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 51,
+      "frames": 3839,
+      "gold_left": 46,
+      "level": 9,
+      "lives_left": 20,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          900,
+          900,
+          900,
+          900,
+          900
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          134,
+          134,
+          146,
+          158
+        ],
+        "enemies_killed": 51,
+        "enemy_kills_by_type": {
+          "2": 6,
+          "4": 12,
+          "5": 14,
+          "7": 16,
+          "8": 3
+        },
+        "final_gold": 46,
+        "final_lives": 20,
+        "gold_curve": [
+          580,
+          20,
+          60,
+          58,
+          26
+        ],
+        "lives_curve": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 3839,
+        "tower_placements": [
+          {
+            "gx": 7,
+            "gy": 5,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 18,
+            "gy": 5,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 9,
+            "gy": 11,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 16,
+            "gy": 11,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 23,
+            "gy": 3,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 2,
+            "gy": 3,
+            "type": 1,
+            "wave": 3
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 1,
+            "to_tier": 2,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          9.71666666666667,
+          14.55,
+          8.08333333333333,
+          13.55
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 96,
+      "frames": 6730,
+      "gold_left": 45,
+      "level": 10,
+      "lives_left": 20,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          900,
+          900,
+          900,
+          900,
+          900,
+          900
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          134,
+          146,
+          158,
+          162,
+          174
+        ],
+        "enemies_killed": 96,
+        "enemy_kills_by_type": {
+          "2": 22,
+          "4": 10,
+          "5": 24,
+          "7": 29,
+          "8": 11
+        },
+        "final_gold": 45,
+        "final_lives": 20,
+        "gold_curve": [
+          600,
+          40,
+          0,
+          16,
+          40,
+          40
+        ],
+        "lives_curve": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 6730,
+        "tower_placements": [
+          {
+            "gx": 7,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 12,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 21,
+            "gy": 7,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 14,
+            "gy": 13,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 19,
+            "gy": 13,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 4,
+            "gy": 7,
+            "type": 5,
+            "wave": 2
+          },
+          {
+            "gx": 12,
+            "gy": 8,
+            "type": 1,
+            "wave": 3
+          },
+          {
+            "gx": 22,
+            "gy": 7,
+            "type": 1,
+            "wave": 4
+          },
+          {
+            "gx": 21,
+            "gy": 8,
+            "type": 1,
+            "wave": 4
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 1,
+            "to_tier": 2,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          9.78333333333333,
+          18.5833333333333,
+          22.7833333333333,
+          17.1833333333333,
+          22.7333333333333
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 32,
+      "frames": 6204,
+      "gold_left": 34,
+      "level": 11,
+      "lives_left": 20,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          900,
+          900,
+          900,
+          900,
+          900
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          62,
+          74,
+          86,
+          98
+        ],
+        "enemies_killed": 32,
+        "enemy_kills_by_type": {
+          "5": 6,
+          "7": 8,
+          "11": 18
+        },
+        "final_gold": 34,
+        "final_lives": 20,
+        "gold_curve": [
+          550,
+          70,
+          34,
+          43,
+          29
+        ],
+        "lives_curve": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 6204,
+        "tower_placements": [
+          {
+            "gx": 4,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 11,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 17,
+            "gy": 13,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 15,
+            "gy": 4,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 7,
+            "gy": 7,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 22,
+            "gy": 13,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 9,
+            "gy": 7,
+            "type": 1,
+            "wave": 3
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          20.5666666666667,
+          22.2166666666667,
+          21.5166666666667,
+          19.0166666666667
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 34,
+      "frames": 6716,
+      "gold_left": 44,
+      "level": 12,
+      "lives_left": 20,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          920,
+          883.850000000033,
+          679.850000000218,
+          427.25000000032,
+          195.200000000219
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          0,
+          0,
+          12,
+          12
+        ],
+        "enemies_killed": 34,
+        "enemy_kills_by_type": {
+          "5": 8,
+          "7": 4,
+          "9": 18,
+          "11": 4
+        },
+        "final_gold": 44,
+        "final_lives": 20,
+        "gold_curve": [
+          560,
+          10,
+          46,
+          33,
+          35
+        ],
+        "lives_curve": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 6716,
+        "tower_placements": [
+          {
+            "gx": 15,
+            "gy": 3,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 20,
+            "gy": 3,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 13,
+            "gy": 7,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 8,
+            "gy": 9,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 6,
+            "gy": 13,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 12,
+            "gy": 7,
+            "type": 11,
+            "wave": 2
+          },
+          {
+            "gx": 22,
+            "gy": 13,
+            "type": 1,
+            "wave": 3
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 0,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          17.65,
+          23.05,
+          24.1666666666667,
+          27.9833333333333
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 53,
+      "frames": 4860,
+      "gold_left": 93,
+      "level": 13,
+      "lives_left": 20,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          920,
+          920,
+          920,
+          920,
+          920,
+          920
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          74,
+          74,
+          86,
+          98,
+          110
+        ],
+        "enemies_killed": 53,
+        "enemy_kills_by_type": {
+          "5": 5,
+          "7": 6,
+          "8": 42
+        },
+        "final_gold": 93,
+        "final_lives": 20,
+        "gold_curve": [
+          570,
+          10,
+          58,
+          42,
+          52,
+          77
+        ],
+        "lives_curve": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 4860,
+        "tower_placements": [
+          {
+            "gx": 5,
+            "gy": 4,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 17,
+            "gy": 4,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 23,
+            "gy": 7,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 11,
+            "gy": 12,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 9,
+            "gy": 5,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 15,
+            "gy": 11,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 2,
+            "gy": 7,
+            "type": 1,
+            "wave": 3
+          },
+          {
+            "gx": 21,
+            "gy": 4,
+            "type": 1,
+            "wave": 4
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          9.6,
+          10.2166666666667,
+          12.2833333333333,
+          14.7666666666667,
+          9.03333333333333
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 120,
+      "frames": 6386,
+      "gold_left": 36,
+      "level": 14,
+      "lives_left": 19,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          940,
+          903.850000000033,
+          739.300000000183,
+          524.800000000378,
+          340.750000000285,
+          177.000000000237
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          0,
+          0,
+          24,
+          36,
+          36
+        ],
+        "enemies_killed": 120,
+        "enemy_kills_by_type": {
+          "1": 63,
+          "2": 18,
+          "5": 6,
+          "8": 9,
+          "11": 3,
+          "12": 21
+        },
+        "final_gold": 36,
+        "final_lives": 19,
+        "gold_curve": [
+          580,
+          30,
+          75,
+          20,
+          45,
+          73
+        ],
+        "lives_curve": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          19
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 6386,
+        "tower_placements": [
+          {
+            "gx": 7,
+            "gy": 5,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 17,
+            "gy": 5,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 9,
+            "gy": 11,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 15,
+            "gy": 11,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 2,
+            "gy": 3,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 21,
+            "gy": 3,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 17,
+            "gy": 6,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 13,
+            "gy": 6,
+            "type": 11,
+            "wave": 3
+          },
+          {
+            "gx": 9,
+            "gy": 10,
+            "type": 1,
+            "wave": 4
+          },
+          {
+            "gx": 10,
+            "gy": 11,
+            "type": 1,
+            "wave": 4
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 0,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          13.2666666666667,
+          18.8166666666667,
+          15.4333333333333,
+          15.7833333333333,
+          18.0333333333333
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 55,
+      "frames": 6380,
+      "gold_left": 83,
+      "level": 15,
+      "lives_left": 19,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          940,
+          940,
+          940,
+          940,
+          940,
+          940
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          74,
+          74,
+          86,
+          110,
+          122
+        ],
+        "enemies_killed": 55,
+        "enemy_kills_by_type": {
+          "4": 8,
+          "7": 8,
+          "8": 4,
+          "9": 31,
+          "11": 4
+        },
+        "final_gold": 83,
+        "final_lives": 19,
+        "gold_curve": [
+          600,
+          40,
+          76,
+          73,
+          23,
+          55
+        ],
+        "lives_curve": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          19
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 6380,
+        "tower_placements": [
+          {
+            "gx": 4,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 16,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 22,
+            "gy": 7,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 14,
+            "gy": 13,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 8,
+            "gy": 4,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 10,
+            "gy": 12,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 2,
+            "gy": 7,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 20,
+            "gy": 3,
+            "type": 1,
+            "wave": 3
+          },
+          {
+            "gx": 14,
+            "gy": 8,
+            "type": 1,
+            "wave": 4
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          11.1166666666667,
+          15.1166666666667,
+          17.5166666666667,
+          19.1166666666667,
+          18.3666666666667
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 53,
+      "frames": 12880,
+      "gold_left": 55,
+      "level": 16,
+      "lives_left": 19,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          960,
+          960,
+          960,
+          960,
+          960,
+          960,
+          960
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          134,
+          146,
+          158,
+          170,
+          182,
+          206
+        ],
+        "enemies_killed": 53,
+        "enemy_kills_by_type": {
+          "5": 6,
+          "7": 14,
+          "9": 4,
+          "11": 5,
+          "14": 24
+        },
+        "final_gold": 55,
+        "final_lives": 19,
+        "gold_curve": [
+          620,
+          60,
+          22,
+          26,
+          32,
+          58,
+          9
+        ],
+        "lives_curve": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 12880,
+        "tower_placements": [
+          {
+            "gx": 13,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 19,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 7,
+            "gy": 9,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 21,
+            "gy": 13,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 4,
+            "gy": 13,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 19,
+            "gy": 8,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 11,
+            "gy": 7,
+            "type": 1,
+            "wave": 3
+          },
+          {
+            "gx": 22,
+            "gy": 13,
+            "type": 1,
+            "wave": 4
+          },
+          {
+            "gx": 2,
+            "gy": 13,
+            "type": 1,
+            "wave": 5
+          },
+          {
+            "gx": 5,
+            "gy": 12,
+            "type": 1,
+            "wave": 5
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 1,
+            "to_tier": 2,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          29.5833333333333,
+          34.5833333333333,
+          30.7333333333333,
+          30.95,
+          29.2166666666667,
+          30.4833333333333
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 70,
+      "frames": 10351,
+      "gold_left": 59,
+      "level": 17,
+      "lives_left": 18,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          960,
+          919.83333333337,
+          729.00000000021,
+          499.000000000397,
+          153.950000000217,
+          0.05,
+          0.05
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          12,
+          24,
+          36,
+          36,
+          48,
+          72
+        ],
+        "enemies_killed": 70,
+        "enemy_kills_by_type": {
+          "1": 12,
+          "8": 10,
+          "9": 37,
+          "11": 4,
+          "12": 4,
+          "14": 3
+        },
+        "final_gold": 59,
+        "final_lives": 18,
+        "gold_curve": [
+          640,
+          60,
+          25,
+          17,
+          35,
+          71,
+          25
+        ],
+        "lives_curve": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 10351,
+        "tower_placements": [
+          {
+            "gx": 6,
+            "gy": 3,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 15,
+            "gy": 3,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 20,
+            "gy": 3,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 8,
+            "gy": 9,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 13,
+            "gy": 9,
+            "type": 0,
+            "wave": 0
+          },
+          {
+            "gx": 22,
+            "gy": 13,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 2,
+            "gy": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 20,
+            "gy": 7,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 13,
+            "gy": 5,
+            "type": 11,
+            "wave": 2
+          },
+          {
+            "gx": 16,
+            "gy": 3,
+            "type": 1,
+            "wave": 3
+          },
+          {
+            "gx": 6,
+            "gy": 4,
+            "type": 1,
+            "wave": 4
+          },
+          {
+            "gx": 15,
+            "gy": 4,
+            "type": 1,
+            "wave": 4
+          },
+          {
+            "gx": 9,
+            "gy": 9,
+            "type": 1,
+            "wave": 5
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [],
+        "wave_clear_times": [
+          15.0666666666667,
+          17.9833333333333,
+          32.2833333333333,
+          17.4833333333333,
+          26.7,
+          33.8833333333333
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 100,
+      "frames": 8673,
+      "gold_left": 60,
+      "level": 18,
+      "lives_left": 18,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          980,
+          980,
+          980,
+          980,
+          980,
+          980,
+          980
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          146,
+          158,
+          162,
+          174,
+          198,
+          210
+        ],
+        "enemies_killed": 100,
+        "enemy_kills_by_type": {
+          "1": 24,
+          "2": 8,
+          "8": 22,
+          "9": 16,
+          "11": 18,
+          "12": 8,
+          "14": 4
+        },
+        "final_gold": 60,
+        "final_lives": 18,
+        "gold_curve": [
+          660,
+          20,
+          6,
+          21,
+          69,
+          42,
+          78
+        ],
+        "lives_curve": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 8673,
+        "tower_placements": [
+          {
+            "gx": 5,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 19,
+            "gy": 5,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 11,
+            "gy": 13,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 17,
+            "gy": 13,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 9,
+            "gy": 4,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 2,
+            "gy": 7,
+            "type": 5,
+            "wave": 1
+          },
+          {
+            "gx": 23,
+            "gy": 3,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 9,
+            "gy": 8,
+            "type": 1,
+            "wave": 3
+          },
+          {
+            "gx": 17,
+            "gy": 8,
+            "type": 1,
+            "wave": 3
+          },
+          {
+            "gx": 12,
+            "gy": 13,
+            "type": 1,
+            "wave": 4
+          },
+          {
+            "gx": 8,
+            "gy": 3,
+            "type": 5,
+            "wave": 5
+          },
+          {
+            "gx": 3,
+            "gy": 6,
+            "type": 5,
+            "wave": 5
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 1,
+            "to_tier": 2,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          13.6,
+          25.95,
+          16.6166666666667,
+          22.8166666666667,
+          22.3666666666667,
+          17.0833333333333
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 132,
+      "frames": 9454,
+      "gold_left": 66,
+      "level": 19,
+      "lives_left": 18,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          980,
+          980,
+          980,
+          980,
+          980,
+          980,
+          980,
+          980
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          146,
+          158,
+          182,
+          206,
+          218,
+          242,
+          254
+        ],
+        "enemies_killed": 132,
+        "enemy_kills_by_type": {
+          "1": 27,
+          "2": 12,
+          "4": 10,
+          "7": 10,
+          "8": 14,
+          "9": 21,
+          "11": 20,
+          "12": 9,
+          "14": 9
+        },
+        "final_gold": 66,
+        "final_lives": 18,
+        "gold_curve": [
+          680,
+          40,
+          70,
+          21,
+          8,
+          46,
+          8,
+          78
+        ],
+        "lives_curve": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 9454,
+        "tower_placements": [
+          {
+            "gx": 4,
+            "gy": 5,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 12,
+            "gy": 5,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 23,
+            "gy": 5,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 6,
+            "gy": 11,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 18,
+            "gy": 11,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 16,
+            "gy": 6,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 10,
+            "gy": 10,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 21,
+            "gy": 10,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 15,
+            "gy": 5,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 9,
+            "gy": 11,
+            "type": 1,
+            "wave": 3
+          },
+          {
+            "gx": 20,
+            "gy": 11,
+            "type": 1,
+            "wave": 4
+          },
+          {
+            "gx": 3,
+            "gy": 5,
+            "type": 1,
+            "wave": 5
+          },
+          {
+            "gx": 13,
+            "gy": 5,
+            "type": 1,
+            "wave": 5
+          },
+          {
+            "gx": 4,
+            "gy": 6,
+            "type": 5,
+            "wave": 6
+          },
+          {
+            "gx": 12,
+            "gy": 6,
+            "type": 1,
+            "wave": 6
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 1,
+            "to_tier": 2,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          12.2166666666667,
+          16.75,
+          24.4,
+          12.7166666666667,
+          18.0333333333333,
+          22.8833333333333,
+          18.4333333333333
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 176,
+      "frames": 12051,
+      "gold_left": 80,
+      "level": 20,
+      "lives_left": 18,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000
+        ],
+        "breach_timeline": [],
+        "dps_curve": [
+          0,
+          146,
+          158,
+          182,
+          194,
+          202.8,
+          226.8,
+          243.6,
+          259.6
+        ],
+        "enemies_killed": 176,
+        "enemy_kills_by_type": {
+          "1": 33,
+          "2": 16,
+          "4": 15,
+          "5": 8,
+          "8": 28,
+          "9": 29,
+          "11": 22,
+          "12": 11,
+          "14": 14
+        },
+        "final_gold": 80,
+        "final_lives": 18,
+        "gold_curve": [
+          700,
+          60,
+          40,
+          8,
+          78,
+          8,
+          0,
+          4,
+          34
+        ],
+        "lives_curve": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "slow_frames": 0,
+        "stars": 3,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 12051,
+        "tower_placements": [
+          {
+            "gx": 4,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 15,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 9,
+            "gy": 13,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 21,
+            "gy": 13,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 19,
+            "gy": 4,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 13,
+            "gy": 12,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 2,
+            "gy": 7,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 7,
+            "gy": 7,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 13,
+            "gy": 7,
+            "type": 5,
+            "wave": 3
+          },
+          {
+            "gx": 19,
+            "gy": 8,
+            "type": 10,
+            "wave": 4
+          },
+          {
+            "gx": 9,
+            "gy": 12,
+            "type": 1,
+            "wave": 4
+          },
+          {
+            "gx": 22,
+            "gy": 13,
+            "type": 1,
+            "wave": 5
+          },
+          {
+            "gx": 7,
+            "gy": 3,
+            "type": 1,
+            "wave": 5
+          },
+          {
+            "gx": 18,
+            "gy": 3,
+            "type": 10,
+            "wave": 6
+          },
+          {
+            "gx": 12,
+            "gy": 13,
+            "type": 5,
+            "wave": 6
+          },
+          {
+            "gx": 5,
+            "gy": 3,
+            "type": 1,
+            "wave": 6
+          },
+          {
+            "gx": 16,
+            "gy": 3,
+            "type": 5,
+            "wave": 7
+          },
+          {
+            "gx": 4,
+            "gy": 4,
+            "type": 5,
+            "wave": 7
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 1,
+            "to_tier": 2,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          9.21666666666667,
+          23.7333333333333,
+          17.0333333333333,
+          20.5,
+          18.7166666666667,
+          19.55,
+          29.9166666666667,
+          26.0333333333333
+        ],
+        "won": true
+      },
+      "stars": 3,
+      "won": true
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 20,
+      "frames": 9416,
+      "gold_left": 37,
+      "level": 21,
+      "lives_left": 0,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          1000,
+          1000,
+          863.600000000124,
+          725.05000000025,
+          549.55000000041
+        ],
+        "breach_timeline": [
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 0
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          }
+        ],
+        "dps_curve": [
+          0,
+          0,
+          0,
+          12,
+          24
+        ],
+        "enemies_killed": 20,
+        "enemy_kills_by_type": {
+          "7": 8,
+          "11": 1,
+          "14": 3,
+          "21": 8
+        },
+        "final_gold": 37,
+        "final_lives": 0,
+        "gold_curve": [
+          600,
+          0,
+          42,
+          60,
+          33
+        ],
+        "lives_curve": [
+          20,
+          20,
+          17,
+          17,
+          3
+        ],
+        "slow_frames": 0,
+        "stars": 0,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 9416,
+        "tower_placements": [
+          {
+            "gx": 5,
+            "gy": 5,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 4,
+            "gy": 5,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 5,
+            "gy": 6,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 3,
+            "gy": 5,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 5,
+            "gy": 7,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 4,
+            "gy": 6,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 3,
+            "gy": 6,
+            "type": 1,
+            "wave": 3
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [],
+        "wave_clear_times": [
+          40.5,
+          16.8,
+          41.3166666666667
+        ],
+        "won": false
+      },
+      "stars": 0,
+      "won": false
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 62,
+      "frames": 14135,
+      "gold_left": 7,
+      "level": 22,
+      "lives_left": 0,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000
+        ],
+        "breach_timeline": [
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 3
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 3
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 3
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 5
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 5
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 5
+          }
+        ],
+        "dps_curve": [
+          0,
+          60,
+          60,
+          84,
+          108,
+          120,
+          145
+        ],
+        "enemies_killed": 62,
+        "enemy_kills_by_type": {
+          "8": 8,
+          "9": 5,
+          "11": 6,
+          "14": 43
+        },
+        "final_gold": 7,
+        "final_lives": 0,
+        "gold_curve": [
+          620,
+          0,
+          70,
+          39,
+          55,
+          59,
+          37
+        ],
+        "lives_curve": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          10,
+          10
+        ],
+        "slow_frames": 0,
+        "stars": 0,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 14135,
+        "tower_placements": [
+          {
+            "gx": 7,
+            "gy": 4,
+            "type": 15,
+            "wave": 0
+          },
+          {
+            "gx": 22,
+            "gy": 10,
+            "type": 15,
+            "wave": 0
+          },
+          {
+            "gx": 15,
+            "gy": 12,
+            "type": 15,
+            "wave": 0
+          },
+          {
+            "gx": 11,
+            "gy": 4,
+            "type": 15,
+            "wave": 0
+          },
+          {
+            "gx": 3,
+            "gy": 7,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 19,
+            "gy": 13,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 12,
+            "gy": 7,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 6,
+            "gy": 3,
+            "type": 1,
+            "wave": 2
+          },
+          {
+            "gx": 12,
+            "gy": 3,
+            "type": 1,
+            "wave": 3
+          },
+          {
+            "gx": 21,
+            "gy": 9,
+            "type": 1,
+            "wave": 4
+          },
+          {
+            "gx": 18,
+            "gy": 12,
+            "type": 15,
+            "wave": 5
+          },
+          {
+            "gx": 14,
+            "gy": 13,
+            "type": 1,
+            "wave": 5
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 15,
+            "wave": 0
+          },
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 15,
+            "wave": 0
+          },
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 4
+          }
+        ],
+        "wave_clear_times": [
+          17.05,
+          31.45,
+          30.6,
+          51.2333333333333,
+          22.9666666666667
+        ],
+        "won": false
+      },
+      "stars": 0,
+      "won": false
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 7,
+      "frames": 14014,
+      "gold_left": 68,
+      "level": 23,
+      "lives_left": 0,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          1020,
+          1020,
+          881.150000000126,
+          779.800000000218
+        ],
+        "breach_timeline": [
+          {
+            "enemy_type": 0,
+            "lives_lost": 4,
+            "wave": 0
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 1
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          }
+        ],
+        "dps_curve": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "enemies_killed": 7,
+        "enemy_kills_by_type": {
+          "14": 3,
+          "21": 1,
+          "35": 3
+        },
+        "final_gold": 68,
+        "final_lives": 0,
+        "gold_curve": [
+          640,
+          0,
+          35,
+          12
+        ],
+        "lives_curve": [
+          19,
+          19,
+          15,
+          13
+        ],
+        "slow_frames": 0,
+        "stars": 0,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 14014,
+        "tower_placements": [
+          {
+            "gx": 9,
+            "gy": 3,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 8,
+            "gy": 3,
+            "type": 7,
+            "wave": 0
+          },
+          {
+            "gx": 9,
+            "gy": 4,
+            "type": 2,
+            "wave": 0
+          },
+          {
+            "gx": 7,
+            "gy": 3,
+            "type": 9,
+            "wave": 0
+          },
+          {
+            "gx": 9,
+            "gy": 5,
+            "type": 7,
+            "wave": 1
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 7,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          78.4666666666667,
+          58.6833333333333
+        ],
+        "won": false
+      },
+      "stars": 0,
+      "won": false
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 54,
+      "frames": 9012,
+      "gold_left": 18,
+      "level": 24,
+      "lives_left": 0,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          1020,
+          1020,
+          1020,
+          1020,
+          1020,
+          1020
+        ],
+        "breach_timeline": [
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 1,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 1,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 1,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 4
+          }
+        ],
+        "dps_curve": [
+          0,
+          146,
+          158,
+          180,
+          180,
+          196
+        ],
+        "enemies_killed": 54,
+        "enemy_kills_by_type": {
+          "1": 9,
+          "8": 10,
+          "9": 11,
+          "11": 6,
+          "12": 4,
+          "14": 14
+        },
+        "final_gold": 18,
+        "final_lives": 0,
+        "gold_curve": [
+          660,
+          20,
+          60,
+          5,
+          62,
+          14
+        ],
+        "lives_curve": [
+          18,
+          18,
+          18,
+          18,
+          6,
+          6
+        ],
+        "slow_frames": 0,
+        "stars": 0,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 9012,
+        "tower_placements": [
+          {
+            "gx": 9,
+            "gy": 7,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 15,
+            "gy": 7,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 6,
+            "gy": 11,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 18,
+            "gy": 11,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 18,
+            "gy": 5,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 2,
+            "gy": 3,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 23,
+            "gy": 3,
+            "type": 15,
+            "wave": 2
+          },
+          {
+            "gx": 23,
+            "gy": 11,
+            "type": 5,
+            "wave": 3
+          },
+          {
+            "gx": 2,
+            "gy": 11,
+            "type": 1,
+            "wave": 3
+          },
+          {
+            "gx": 7,
+            "gy": 5,
+            "type": 1,
+            "wave": 4
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 1,
+            "to_tier": 2,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          20.9666666666667,
+          14.3333333333333,
+          39.4333333333333,
+          17.8333333333333
+        ],
+        "won": false
+      },
+      "stars": 0,
+      "won": false
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 12,
+      "frames": 5940,
+      "gold_left": 2,
+      "level": 25,
+      "lives_left": 0,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          1040,
+          1040,
+          1040,
+          1040
+        ],
+        "breach_timeline": [
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          }
+        ],
+        "dps_curve": [
+          0,
+          147,
+          159,
+          171
+        ],
+        "enemies_killed": 12,
+        "enemy_kills_by_type": {
+          "21": 12
+        },
+        "final_gold": 2,
+        "final_lives": 0,
+        "gold_curve": [
+          680,
+          0,
+          4,
+          50
+        ],
+        "lives_curve": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "slow_frames": 0,
+        "stars": 0,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 5940,
+        "tower_placements": [
+          {
+            "gx": 5,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 11,
+            "gy": 3,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 21,
+            "gy": 9,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "gx": 13,
+            "gy": 13,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 18,
+            "gy": 13,
+            "type": 1,
+            "wave": 1
+          },
+          {
+            "gx": 2,
+            "gy": 6,
+            "type": 15,
+            "wave": 2
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 1,
+            "to_tier": 2,
+            "type": 1,
+            "wave": 0
+          },
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 1,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          12.9333333333333,
+          20.6
+        ],
+        "won": false
+      },
+      "stars": 0,
+      "won": false
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 19,
+      "frames": 10693,
+      "gold_left": 81,
+      "level": 26,
+      "lives_left": 0,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          1040,
+          1040,
+          933.866666666698,
+          844.966666666714,
+          703.500000000076
+        ],
+        "breach_timeline": [
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 1
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 1
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          }
+        ],
+        "dps_curve": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "enemies_killed": 19,
+        "enemy_kills_by_type": {
+          "9": 3,
+          "16": 12,
+          "21": 2,
+          "35": 2
+        },
+        "final_gold": 81,
+        "final_lives": 0,
+        "gold_curve": [
+          700,
+          50,
+          30,
+          21,
+          11
+        ],
+        "lives_curve": [
+          17,
+          17,
+          17,
+          13,
+          1
+        ],
+        "slow_frames": 0,
+        "stars": 0,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 10693,
+        "tower_placements": [
+          {
+            "gx": 5,
+            "gy": 4,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 4,
+            "gy": 4,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 5,
+            "gy": 5,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 3,
+            "gy": 4,
+            "type": 7,
+            "wave": 0
+          },
+          {
+            "gx": 5,
+            "gy": 6,
+            "type": 7,
+            "wave": 1
+          },
+          {
+            "gx": 2,
+            "gy": 4,
+            "type": 7,
+            "wave": 2
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 3,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          13.4833333333333,
+          41.3,
+          53.9333333333333
+        ],
+        "won": false
+      },
+      "stars": 0,
+      "won": false
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 0,
+      "frames": 4318,
+      "gold_left": 10,
+      "level": 27,
+      "lives_left": 0,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          1060,
+          1060,
+          1060
+        ],
+        "breach_timeline": [
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 0
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 0
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 0
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 0
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 0
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 0
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 0
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 0
+          }
+        ],
+        "dps_curve": [
+          0,
+          0,
+          0
+        ],
+        "enemies_killed": 0,
+        "enemy_kills_by_type": {
+
+        },
+        "final_gold": 10,
+        "final_lives": 0,
+        "gold_curve": [
+          720,
+          10,
+          10
+        ],
+        "lives_curve": [
+          17,
+          17,
+          1
+        ],
+        "slow_frames": 0,
+        "stars": 0,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 4318,
+        "tower_placements": [
+          {
+            "gx": 11,
+            "gy": 7,
+            "type": 7,
+            "wave": 0
+          },
+          {
+            "gx": 21,
+            "gy": 4,
+            "type": 2,
+            "wave": 0
+          },
+          {
+            "gx": 19,
+            "gy": 9,
+            "type": 9,
+            "wave": 0
+          },
+          {
+            "gx": 9,
+            "gy": 12,
+            "type": 7,
+            "wave": 0
+          },
+          {
+            "gx": 9,
+            "gy": 4,
+            "type": 2,
+            "wave": 0
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 7,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          39.1333333333333
+        ],
+        "won": false
+      },
+      "stars": 0,
+      "won": false
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 22,
+      "frames": 9606,
+      "gold_left": 24,
+      "level": 28,
+      "lives_left": 0,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          1060,
+          1060,
+          934.833333333387,
+          778.900000000081,
+          629.633333333449
+        ],
+        "breach_timeline": [
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          }
+        ],
+        "dps_curve": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "enemies_killed": 22,
+        "enemy_kills_by_type": {
+          "14": 4,
+          "21": 18
+        },
+        "final_gold": 24,
+        "final_lives": 0,
+        "gold_curve": [
+          740,
+          90,
+          95,
+          35,
+          19
+        ],
+        "lives_curve": [
+          16,
+          16,
+          16,
+          16,
+          1
+        ],
+        "slow_frames": 0,
+        "stars": 0,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 9606,
+        "tower_placements": [
+          {
+            "gx": 6,
+            "gy": 3,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 8,
+            "gy": 3,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 7,
+            "gy": 3,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 6,
+            "gy": 4,
+            "type": 7,
+            "wave": 0
+          },
+          {
+            "gx": 9,
+            "gy": 3,
+            "type": 7,
+            "wave": 1
+          },
+          {
+            "gx": 6,
+            "gy": 5,
+            "type": 7,
+            "wave": 1
+          },
+          {
+            "gx": 7,
+            "gy": 4,
+            "type": 7,
+            "wave": 2
+          },
+          {
+            "gx": 18,
+            "gy": 7,
+            "type": 7,
+            "wave": 3
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 3,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          21,
+          24.0333333333333,
+          53.1666666666667
+        ],
+        "won": false
+      },
+      "stars": 0,
+      "won": false
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 15,
+      "frames": 4304,
+      "gold_left": 4,
+      "level": 29,
+      "lives_left": 0,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          1080,
+          1080,
+          944.766666666725
+        ],
+        "breach_timeline": [
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 0
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 1
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 1
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 1
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 1
+          }
+        ],
+        "dps_curve": [
+          0,
+          0,
+          0
+        ],
+        "enemies_killed": 15,
+        "enemy_kills_by_type": {
+          "9": 6,
+          "14": 7,
+          "21": 2
+        },
+        "final_gold": 4,
+        "final_lives": 0,
+        "gold_curve": [
+          760,
+          10,
+          62
+        ],
+        "lives_curve": [
+          16,
+          16,
+          14
+        ],
+        "slow_frames": 0,
+        "stars": 0,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 4304,
+        "tower_placements": [
+          {
+            "gx": 8,
+            "gy": 7,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 17,
+            "gy": 7,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 4,
+            "gy": 13,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 19,
+            "gy": 13,
+            "type": 7,
+            "wave": 0
+          },
+          {
+            "gx": 5,
+            "gy": 3,
+            "type": 7,
+            "wave": 0
+          },
+          {
+            "gx": 6,
+            "gy": 4,
+            "type": 7,
+            "wave": 1
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 3,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          27.6
+        ],
+        "won": false
+      },
+      "stars": 0,
+      "won": false
+    },
+    {
+      "bugs": [],
+      "enemies_killed": 45,
+      "frames": 11194,
+      "gold_left": 57,
+      "level": 30,
+      "lives_left": 0,
+      "metrics": {
+        "ability_uses": [],
+        "battery_curve": [
+          1100,
+          1100,
+          1066.45000000003,
+          860.616666666769,
+          513.916666666782
+        ],
+        "breach_timeline": [
+          {
+            "enemy_type": 0,
+            "lives_lost": 2,
+            "wave": 1
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 2
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 3
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 3
+          },
+          {
+            "enemy_type": 0,
+            "lives_lost": 3,
+            "wave": 3
+          }
+        ],
+        "dps_curve": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "enemies_killed": 45,
+        "enemy_kills_by_type": {
+          "4": 20,
+          "14": 5,
+          "16": 5,
+          "21": 12,
+          "35": 3
+        },
+        "final_gold": 57,
+        "final_lives": 0,
+        "gold_curve": [
+          800,
+          50,
+          30,
+          5,
+          94
+        ],
+        "lives_curve": [
+          15,
+          15,
+          15,
+          13,
+          10
+        ],
+        "slow_frames": 0,
+        "stars": 0,
+        "total_damage_by_type": {
+
+        },
+        "total_frames": 11194,
+        "tower_placements": [
+          {
+            "gx": 7,
+            "gy": 5,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 7,
+            "gy": 11,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 19,
+            "gy": 5,
+            "type": 3,
+            "wave": 0
+          },
+          {
+            "gx": 15,
+            "gy": 11,
+            "type": 7,
+            "wave": 0
+          },
+          {
+            "gx": 21,
+            "gy": 11,
+            "type": 7,
+            "wave": 0
+          },
+          {
+            "gx": 18,
+            "gy": 11,
+            "type": 7,
+            "wave": 1
+          },
+          {
+            "gx": 18,
+            "gy": 13,
+            "type": 7,
+            "wave": 2
+          },
+          {
+            "gx": 17,
+            "gy": 11,
+            "type": 7,
+            "wave": 2
+          },
+          {
+            "gx": 17,
+            "gy": 10,
+            "type": 7,
+            "wave": 3
+          },
+          {
+            "gx": 15,
+            "gy": 10,
+            "type": 11,
+            "wave": 3
+          }
+        ],
+        "tower_sells": [],
+        "tower_upgrades": [
+          {
+            "from_tier": 0,
+            "to_tier": 1,
+            "type": 3,
+            "wave": 0
+          }
+        ],
+        "wave_clear_times": [
+          12.5333333333333,
+          44.9166666666667,
+          56.3666666666667
+        ],
+        "won": false
+      },
+      "stars": 0,
+      "won": false
+    }
+  ],
+  "timestamp": "2026-03-19T05:30:38"
+}

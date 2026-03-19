@@ -1,0 +1,8 @@
+{
+    "level": 1,
+    "towers": [
+        {"type": "HalogenLamp", "gx": 7, "gy": 5, "place_before_wave": 0},
+        {"type": "DisinfectantSprayer", "gx": 5, "gy": 7, "place_before_wave": 0},
+        {"type": "HalogenLamp", "gx": 17, "gy": 7, "place_before_wave": 1}
+    ]
+}

@@ -1,0 +1,2580 @@
+{
+  "height": 512,
+  "sprites": {
+    "anthrax_spore_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 91
+    },
+    "anthrax_spore_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 91
+    },
+    "anthrax_spore_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 91
+    },
+    "anthrax_spore_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 91
+    },
+    "anthrax_spore_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 73
+    },
+    "anthrax_spore_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 91
+    },
+    "anthrax_spore_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 91
+    },
+    "anthrax_spore_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 91
+    },
+    "anthrax_spore_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 73
+    },
+    "anthrax_spore_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 73
+    },
+    "anthrax_spore_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 73
+    },
+    "anthrax_spore_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 91
+    },
+    "anthrax_spore_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 91
+    },
+    "aspergillus_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 235
+    },
+    "aspergillus_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 199
+    },
+    "aspergillus_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 199
+    },
+    "aspergillus_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 199
+    },
+    "aspergillus_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 235
+    },
+    "aspergillus_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 235
+    },
+    "aspergillus_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 235
+    },
+    "aspergillus_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 199
+    },
+    "aspergillus_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 235
+    },
+    "aspergillus_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 235
+    },
+    "aspergillus_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 235
+    },
+    "aspergillus_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 217
+    },
+    "aspergillus_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 199
+    },
+    "biofilm_colony_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 73
+    },
+    "biofilm_colony_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 73
+    },
+    "biofilm_colony_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 73
+    },
+    "biofilm_colony_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 73
+    },
+    "biofilm_colony_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 73
+    },
+    "biofilm_colony_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 73
+    },
+    "biofilm_colony_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 73
+    },
+    "biofilm_colony_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 73
+    },
+    "biofilm_colony_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 55
+    },
+    "biofilm_colony_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 55
+    },
+    "biofilm_colony_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 55
+    },
+    "biofilm_colony_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 73
+    },
+    "biofilm_colony_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 73
+    },
+    "bubonic_plague_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 19
+    },
+    "bubonic_plague_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 37
+    },
+    "bubonic_plague_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 37
+    },
+    "bubonic_plague_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 37
+    },
+    "bubonic_plague_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 55
+    },
+    "bubonic_plague_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 37
+    },
+    "bubonic_plague_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 55
+    },
+    "bubonic_plague_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 37
+    },
+    "bubonic_plague_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 55
+    },
+    "bubonic_plague_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 55
+    },
+    "bubonic_plague_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 55
+    },
+    "bubonic_plague_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 37
+    },
+    "bubonic_plague_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 37
+    },
+    "c_difficile_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 145
+    },
+    "c_difficile_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 145
+    },
+    "c_difficile_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 145
+    },
+    "c_difficile_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 145
+    },
+    "c_difficile_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 127
+    },
+    "c_difficile_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 127
+    },
+    "c_difficile_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 127
+    },
+    "c_difficile_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 127
+    },
+    "c_difficile_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 127
+    },
+    "c_difficile_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 127
+    },
+    "c_difficile_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 127
+    },
+    "c_difficile_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 145
+    },
+    "c_difficile_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 145
+    },
+    "candida_yeast_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 91
+    },
+    "candida_yeast_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 91
+    },
+    "candida_yeast_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 91
+    },
+    "candida_yeast_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 91
+    },
+    "candida_yeast_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 73
+    },
+    "candida_yeast_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 91
+    },
+    "candida_yeast_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 91
+    },
+    "candida_yeast_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 91
+    },
+    "candida_yeast_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 91
+    },
+    "candida_yeast_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 91
+    },
+    "candida_yeast_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 91
+    },
+    "candida_yeast_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 91
+    },
+    "candida_yeast_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 91
+    },
+    "dust_mite_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 217
+    },
+    "dust_mite_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 235
+    },
+    "dust_mite_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 235
+    },
+    "dust_mite_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 235
+    },
+    "dust_mite_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 217
+    },
+    "dust_mite_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 217
+    },
+    "dust_mite_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 217
+    },
+    "dust_mite_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 235
+    },
+    "dust_mite_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 217
+    },
+    "dust_mite_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 217
+    },
+    "dust_mite_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 217
+    },
+    "dust_mite_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 217
+    },
+    "dust_mite_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 235
+    },
+    "e_coli_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 55
+    },
+    "e_coli_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 55
+    },
+    "e_coli_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 55
+    },
+    "e_coli_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 55
+    },
+    "e_coli_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 55
+    },
+    "e_coli_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 37
+    },
+    "e_coli_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 55
+    },
+    "e_coli_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 55
+    },
+    "e_coli_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 55
+    },
+    "e_coli_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 55
+    },
+    "e_coli_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 55
+    },
+    "e_coli_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 55
+    },
+    "e_coli_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 55
+    },
+    "ebola_virus_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 199
+    },
+    "ebola_virus_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 217
+    },
+    "ebola_virus_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 217
+    },
+    "ebola_virus_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 199
+    },
+    "ebola_virus_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 199
+    },
+    "ebola_virus_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 199
+    },
+    "ebola_virus_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 199
+    },
+    "ebola_virus_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 217
+    },
+    "ebola_virus_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 199
+    },
+    "ebola_virus_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 199
+    },
+    "ebola_virus_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 199
+    },
+    "ebola_virus_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 199
+    },
+    "ebola_virus_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 217
+    },
+    "giardia_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 235
+    },
+    "giardia_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 253
+    },
+    "giardia_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 235
+    },
+    "giardia_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 235
+    },
+    "giardia_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 235
+    },
+    "giardia_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 235
+    },
+    "giardia_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 235
+    },
+    "giardia_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 253
+    },
+    "giardia_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 235
+    },
+    "giardia_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 235
+    },
+    "giardia_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 235
+    },
+    "giardia_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 235
+    },
+    "giardia_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 235
+    },
+    "h_pylori_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 181
+    },
+    "h_pylori_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 253
+    },
+    "h_pylori_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 181
+    },
+    "h_pylori_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 181
+    },
+    "h_pylori_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 181
+    },
+    "h_pylori_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 181
+    },
+    "h_pylori_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 181
+    },
+    "h_pylori_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 181
+    },
+    "h_pylori_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 181
+    },
+    "h_pylori_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 181
+    },
+    "h_pylori_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 181
+    },
+    "h_pylori_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 181
+    },
+    "h_pylori_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 181
+    },
+    "hiv_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 19
+    },
+    "hiv_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 19
+    },
+    "hiv_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 19
+    },
+    "hiv_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 19
+    },
+    "hiv_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 109
+    },
+    "hiv_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 19
+    },
+    "hiv_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 19
+    },
+    "hiv_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 19
+    },
+    "hiv_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 19
+    },
+    "hiv_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 109
+    },
+    "hiv_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 55
+    },
+    "hiv_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 19
+    },
+    "hiv_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 19
+    },
+    "hookworm_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 37
+    },
+    "hookworm_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 55
+    },
+    "hookworm_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 55
+    },
+    "hookworm_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 55
+    },
+    "hookworm_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 1
+    },
+    "hookworm_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 37
+    },
+    "hookworm_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 19
+    },
+    "hookworm_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 55
+    },
+    "hookworm_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 1
+    },
+    "hookworm_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 1
+    },
+    "hookworm_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 1
+    },
+    "hookworm_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 55
+    },
+    "hookworm_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 55
+    },
+    "influenza_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 109
+    },
+    "influenza_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 109
+    },
+    "influenza_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 109
+    },
+    "influenza_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 109
+    },
+    "influenza_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 109
+    },
+    "influenza_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 109
+    },
+    "influenza_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 109
+    },
+    "influenza_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 109
+    },
+    "influenza_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 109
+    },
+    "influenza_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 109
+    },
+    "influenza_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 91
+    },
+    "influenza_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 109
+    },
+    "influenza_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 109
+    },
+    "mini_yeast_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 217
+    },
+    "mini_yeast_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 253
+    },
+    "mini_yeast_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 253
+    },
+    "mini_yeast_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 217
+    },
+    "mini_yeast_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 217
+    },
+    "mini_yeast_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 217
+    },
+    "mini_yeast_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 217
+    },
+    "mini_yeast_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 253
+    },
+    "mini_yeast_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 217
+    },
+    "mini_yeast_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 217
+    },
+    "mini_yeast_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 217
+    },
+    "mini_yeast_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 217
+    },
+    "mini_yeast_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 253
+    },
+    "mrsa_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 127
+    },
+    "mrsa_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 127
+    },
+    "mrsa_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 127
+    },
+    "mrsa_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 127
+    },
+    "mrsa_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 127
+    },
+    "mrsa_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 127
+    },
+    "mrsa_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 127
+    },
+    "mrsa_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 127
+    },
+    "mrsa_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 127
+    },
+    "mrsa_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 109
+    },
+    "mrsa_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 127
+    },
+    "mrsa_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 127
+    },
+    "mrsa_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 127
+    },
+    "necrotizing_fasciitis_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 163
+    },
+    "necrotizing_fasciitis_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 127
+    },
+    "necrotizing_fasciitis_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 163
+    },
+    "necrotizing_fasciitis_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 163
+    },
+    "necrotizing_fasciitis_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 163
+    },
+    "necrotizing_fasciitis_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 163
+    },
+    "necrotizing_fasciitis_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 163
+    },
+    "necrotizing_fasciitis_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 127
+    },
+    "necrotizing_fasciitis_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 163
+    },
+    "necrotizing_fasciitis_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 163
+    },
+    "necrotizing_fasciitis_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 163
+    },
+    "necrotizing_fasciitis_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 163
+    },
+    "necrotizing_fasciitis_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 145
+    },
+    "norovirus_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 1
+    },
+    "norovirus_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 1
+    },
+    "norovirus_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 1
+    },
+    "norovirus_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 1
+    },
+    "norovirus_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 1
+    },
+    "norovirus_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 1
+    },
+    "norovirus_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 1
+    },
+    "norovirus_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 1
+    },
+    "norovirus_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 1
+    },
+    "norovirus_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 1
+    },
+    "norovirus_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 1
+    },
+    "norovirus_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 1
+    },
+    "norovirus_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 1
+    },
+    "pandemic_omega_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 91
+    },
+    "pandemic_omega_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 109
+    },
+    "pandemic_omega_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 109
+    },
+    "pandemic_omega_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 109
+    },
+    "pandemic_omega_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 127
+    },
+    "pandemic_omega_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 91
+    },
+    "pandemic_omega_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 91
+    },
+    "pandemic_omega_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 109
+    },
+    "pandemic_omega_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 91
+    },
+    "pandemic_omega_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 109
+    },
+    "pandemic_omega_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 91
+    },
+    "pandemic_omega_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 109
+    },
+    "pandemic_omega_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 109
+    },
+    "plasmodium_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 127
+    },
+    "plasmodium_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 217
+    },
+    "plasmodium_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 217
+    },
+    "plasmodium_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 217
+    },
+    "plasmodium_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 37
+    },
+    "plasmodium_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 37
+    },
+    "plasmodium_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 37
+    },
+    "plasmodium_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 217
+    },
+    "plasmodium_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 37
+    },
+    "plasmodium_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 37
+    },
+    "plasmodium_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 37
+    },
+    "plasmodium_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 217
+    },
+    "plasmodium_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 217
+    },
+    "pollen_spore_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 163
+    },
+    "pollen_spore_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 163
+    },
+    "pollen_spore_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 163
+    },
+    "pollen_spore_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 163
+    },
+    "pollen_spore_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 145
+    },
+    "pollen_spore_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 145
+    },
+    "pollen_spore_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 145
+    },
+    "pollen_spore_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 163
+    },
+    "pollen_spore_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 145
+    },
+    "pollen_spore_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 145
+    },
+    "pollen_spore_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 145
+    },
+    "pollen_spore_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 163
+    },
+    "pollen_spore_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 145
+    },
+    "pox_node_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 73
+    },
+    "pox_node_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 73
+    },
+    "pox_node_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 73
+    },
+    "pox_node_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 73
+    },
+    "pox_node_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 73
+    },
+    "pox_node_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 73
+    },
+    "pox_node_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 73
+    },
+    "pox_node_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 73
+    },
+    "pox_node_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 73
+    },
+    "pox_node_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 55
+    },
+    "pox_node_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 73
+    },
+    "pox_node_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 73
+    },
+    "pox_node_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 73
+    },
+    "prion_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 109
+    },
+    "prion_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 127
+    },
+    "prion_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 127
+    },
+    "prion_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 127
+    },
+    "prion_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 73
+    },
+    "prion_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 109
+    },
+    "prion_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 109
+    },
+    "prion_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 127
+    },
+    "prion_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 109
+    },
+    "prion_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 91
+    },
+    "prion_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 109
+    },
+    "prion_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 109
+    },
+    "prion_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 127
+    },
+    "rabies_virus_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 199
+    },
+    "rabies_virus_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 163
+    },
+    "rabies_virus_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 199
+    },
+    "rabies_virus_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 199
+    },
+    "rabies_virus_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 199
+    },
+    "rabies_virus_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 199
+    },
+    "rabies_virus_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 199
+    },
+    "rabies_virus_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 181
+    },
+    "rabies_virus_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 199
+    },
+    "rabies_virus_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 199
+    },
+    "rabies_virus_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 199
+    },
+    "rabies_virus_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 199
+    },
+    "rabies_virus_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 199
+    },
+    "rhinovirus_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 163
+    },
+    "rhinovirus_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 163
+    },
+    "rhinovirus_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 181
+    },
+    "rhinovirus_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 163
+    },
+    "rhinovirus_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 163
+    },
+    "rhinovirus_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 163
+    },
+    "rhinovirus_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 163
+    },
+    "rhinovirus_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 181
+    },
+    "rhinovirus_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 163
+    },
+    "rhinovirus_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 163
+    },
+    "rhinovirus_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 163
+    },
+    "rhinovirus_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 163
+    },
+    "rhinovirus_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 181
+    },
+    "rotavirus_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 19
+    },
+    "rotavirus_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 19
+    },
+    "rotavirus_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 19
+    },
+    "rotavirus_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 19
+    },
+    "rotavirus_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 19
+    },
+    "rotavirus_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 19
+    },
+    "rotavirus_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 19
+    },
+    "rotavirus_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 19
+    },
+    "rotavirus_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 1
+    },
+    "rotavirus_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 19
+    },
+    "rotavirus_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 19
+    },
+    "rotavirus_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 19
+    },
+    "rotavirus_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 19
+    },
+    "salmonella_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 181
+    },
+    "salmonella_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 199
+    },
+    "salmonella_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 181
+    },
+    "salmonella_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 181
+    },
+    "salmonella_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 181
+    },
+    "salmonella_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 181
+    },
+    "salmonella_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 181
+    },
+    "salmonella_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 181
+    },
+    "salmonella_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 181
+    },
+    "salmonella_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 181
+    },
+    "salmonella_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 181
+    },
+    "salmonella_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 181
+    },
+    "salmonella_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 199
+    },
+    "smallpox_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 145
+    },
+    "smallpox_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 181
+    },
+    "smallpox_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 145
+    },
+    "smallpox_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 145
+    },
+    "smallpox_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 145
+    },
+    "smallpox_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 217,
+      "y": 145
+    },
+    "smallpox_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 145
+    },
+    "smallpox_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 163
+    },
+    "smallpox_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 145
+    },
+    "smallpox_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 145
+    },
+    "smallpox_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 145
+    },
+    "smallpox_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 145
+    },
+    "smallpox_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 145
+    },
+    "staphylococcus_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 19
+    },
+    "staphylococcus_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 37
+    },
+    "staphylococcus_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 37
+    },
+    "staphylococcus_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 37
+    },
+    "staphylococcus_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 37
+    },
+    "staphylococcus_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 37
+    },
+    "staphylococcus_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 37
+    },
+    "staphylococcus_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 37
+    },
+    "staphylococcus_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 37
+    },
+    "staphylococcus_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 37
+    },
+    "staphylococcus_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 37
+    },
+    "staphylococcus_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 37
+    },
+    "staphylococcus_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 37
+    },
+    "strep_chain_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 1
+    },
+    "strep_chain_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 1
+    },
+    "strep_chain_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 1
+    },
+    "strep_chain_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 1
+    },
+    "strep_chain_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 19
+    },
+    "strep_chain_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 1
+    },
+    "strep_chain_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 1
+    },
+    "strep_chain_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 1
+    },
+    "strep_chain_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 1
+    },
+    "strep_chain_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 433,
+      "y": 19
+    },
+    "strep_chain_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 19
+    },
+    "strep_chain_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 1
+    },
+    "strep_chain_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 1
+    },
+    "superbug_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 253
+    },
+    "superbug_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 145
+    },
+    "superbug_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 199
+    },
+    "superbug_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 181,
+      "y": 253
+    },
+    "superbug_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 253
+    },
+    "superbug_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 253
+    },
+    "superbug_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 253
+    },
+    "superbug_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 145
+    },
+    "superbug_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 253
+    },
+    "superbug_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 253
+    },
+    "superbug_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 253
+    },
+    "superbug_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 163,
+      "y": 253
+    },
+    "superbug_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 145
+    },
+    "tiny_spore_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 397,
+      "y": 253
+    },
+    "tiny_spore_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 1,
+      "y": 271
+    },
+    "tiny_spore_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 451,
+      "y": 253
+    },
+    "tiny_spore_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 199,
+      "y": 253
+    },
+    "tiny_spore_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 253
+    },
+    "tiny_spore_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 379,
+      "y": 253
+    },
+    "tiny_spore_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 361,
+      "y": 253
+    },
+    "tiny_spore_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 487,
+      "y": 253
+    },
+    "tiny_spore_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 343,
+      "y": 253
+    },
+    "tiny_spore_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 307,
+      "y": 253
+    },
+    "tiny_spore_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 325,
+      "y": 253
+    },
+    "tiny_spore_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 415,
+      "y": 253
+    },
+    "tiny_spore_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 253
+    },
+    "tuberculosis_death_0": {
+      "h": 16,
+      "w": 16,
+      "x": 127,
+      "y": 271
+    },
+    "tuberculosis_death_1": {
+      "h": 16,
+      "w": 16,
+      "x": 289,
+      "y": 235
+    },
+    "tuberculosis_death_2": {
+      "h": 16,
+      "w": 16,
+      "x": 235,
+      "y": 235
+    },
+    "tuberculosis_death_3": {
+      "h": 16,
+      "w": 16,
+      "x": 469,
+      "y": 235
+    },
+    "tuberculosis_death_4": {
+      "h": 16,
+      "w": 16,
+      "x": 19,
+      "y": 271
+    },
+    "tuberculosis_move_0": {
+      "h": 16,
+      "w": 16,
+      "x": 109,
+      "y": 271
+    },
+    "tuberculosis_move_1": {
+      "h": 16,
+      "w": 16,
+      "x": 91,
+      "y": 271
+    },
+    "tuberculosis_move_2": {
+      "h": 16,
+      "w": 16,
+      "x": 271,
+      "y": 235
+    },
+    "tuberculosis_move_3": {
+      "h": 16,
+      "w": 16,
+      "x": 73,
+      "y": 271
+    },
+    "tuberculosis_special_0": {
+      "h": 16,
+      "w": 16,
+      "x": 37,
+      "y": 271
+    },
+    "tuberculosis_special_1": {
+      "h": 16,
+      "w": 16,
+      "x": 55,
+      "y": 271
+    },
+    "tuberculosis_special_2": {
+      "h": 16,
+      "w": 16,
+      "x": 145,
+      "y": 271
+    },
+    "tuberculosis_special_3": {
+      "h": 16,
+      "w": 16,
+      "x": 253,
+      "y": 235
+    }
+  },
+  "width": 512
+}

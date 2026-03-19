@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://genetic_runner"]
+
+[ext_resource type="Script" path="res://tools/autoplay/runner/genetic_runner.gd" id="1"]
+
+[node name="GeneticRunner" type="Node"]
+script = ExtResource("1")

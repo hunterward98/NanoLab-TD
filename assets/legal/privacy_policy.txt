@@ -1,0 +1,66 @@
+NanoLab TD Privacy Policy
+Last Updated: [DATE]
+
+NanoLab TD ("the Game") is developed by [DEVELOPER NAME / LLC NAME].
+
+1. DATA WE COLLECT
+When you opt in to analytics, we collect anonymous gameplay data to improve
+game balance and performance:
+- Level completion data (which levels you play, star ratings)
+- Tower and ability usage statistics
+- Session duration and frequency
+- Device type and operating system version
+- Crash reports (if the game crashes)
+
+We do NOT collect personal information such as your name, email address,
+physical location, contacts, or photos.
+
+Analytics data collection requires your explicit consent on first launch.
+You may change your consent at any time in the Settings menu.
+
+2. HOW WE USE DATA
+Analytics data is used solely to:
+- Balance game difficulty
+- Fix bugs and crashes
+- Improve game performance on all platforms
+- Understand which features players enjoy
+
+3. ADVERTISING (Free Version Only)
+The free version of NanoLab TD displays ads provided by Google AdMob.
+Ads are served in child-directed mode (no personalized advertising).
+Purchasing the full game removes all advertisements permanently.
+
+4. CHILDREN'S PRIVACY
+NanoLab TD is rated E for Everyone. We do not knowingly collect personal
+information from children under 13 (COPPA). Our analytics are anonymous
+and device-level only. Advertising uses child-directed treatment.
+
+5. DATA SHARING
+We do not sell your data. We share anonymous analytics data only with:
+- Google (Firebase Analytics, Firebase Crashlytics, AdMob) under their
+  respective privacy policies
+- Apple, Google, or Valve for purchase verification only
+
+6. YOUR RIGHTS (GDPR)
+If you are in the European Economic Area, you have the right to:
+- Access the data we hold about you
+- Request deletion of your data
+- Withdraw consent for analytics at any time (via Settings)
+- Data portability
+
+IP addresses are anonymized in our analytics configuration.
+
+For data access or deletion requests, contact: [EMAIL]
+
+7. DATA RETENTION
+Analytics data is retained for up to 14 months. Crash reports are retained
+for up to 90 days. Purchase records are maintained by the platform provider
+(Google, Apple, or Valve).
+
+8. CHANGES TO THIS POLICY
+We may update this policy from time to time. Changes will be posted in-game
+and on [WEBSITE]. Continued use of the Game after changes constitutes
+acceptance of the updated policy.
+
+Contact: [EMAIL]
+Website: [WEBSITE]

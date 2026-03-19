@@ -1,0 +1,50 @@
+{
+    "towers": [
+        {
+            "name": "disinfectant_sprayer",
+            "character_id": "bd2dc110-aeef-4254-bd84-e4ad7c386624",
+            "tier": "base",
+            "status": "integrated",
+            "animations": ["breathing-idle", "fireball"]
+        },
+        {
+            "name": "halogen_lamp",
+            "character_id": "fb554e57-b9e1-40fb-9ad6-fa8bdc680406",
+            "tier": "base",
+            "status": "integrated",
+            "animations": ["breathing-idle", "fireball"]
+        },
+        {
+            "name": "cryo_jet",
+            "character_id": "b0f8a60a-739a-44d4-90f7-b21536c553df",
+            "tier": "base",
+            "status": "integrated",
+            "animations": ["breathing-idle", "fireball"]
+        },
+        {
+            "name": "antibody_injector",
+            "character_id": "0c10265b-fa96-415c-9177-8b6b008ceda1",
+            "tier": "base",
+            "status": "integrated",
+            "animations": ["breathing-idle", "fireball"]
+        },
+        {
+            "name": "solar_cell_array",
+            "character_id": "6a56d230-c9bc-46f2-90c9-686fe03218d1",
+            "tier": "base",
+            "status": "integrated",
+            "animations": ["breathing-idle", "fireball"]
+        }
+    ],
+    "enemies": [],
+    "failed_towers": [
+        "bunsen_burner (5 attempts failed)",
+        "pipette_dropper (5 attempts failed)",
+        "centrifuge (3 attempts failed)",
+        "microscope_laser (3 attempts failed)",
+        "magnetic_stirrer (1 attempt failed)",
+        "rhinovirus (1 attempt failed)",
+        "e_coli (1 attempt failed)"
+    ],
+    "notes": "PixelLab character creation has ~70% failure rate as of 2026-03-18. Successful characters use humanoid mannequin template. Animation generation (breathing-idle, fireball) works reliably once character exists. Remaining 15 towers use Pillow-derived frames from derive_animations.py."
+}

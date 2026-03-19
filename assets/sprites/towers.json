@@ -1,0 +1,6054 @@
+{
+  "height": 1024,
+  "sprites": {
+    "antibody_injector_base_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 545
+    },
+    "antibody_injector_base_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 511
+    },
+    "antibody_injector_base_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 477
+    },
+    "antibody_injector_base_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 409
+    },
+    "antibody_injector_base_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 511
+    },
+    "antibody_injector_base_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 477
+    },
+    "antibody_injector_base_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 545
+    },
+    "antibody_injector_base_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 545
+    },
+    "antibody_injector_base_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 477
+    },
+    "antibody_injector_base_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 477
+    },
+    "antibody_injector_base_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 545
+    },
+    "antibody_injector_base_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 511
+    },
+    "antibody_injector_base_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 545
+    },
+    "antibody_injector_base_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 511
+    },
+    "antibody_injector_base_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 511
+    },
+    "antibody_injector_base_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 511
+    },
+    "antibody_injector_base_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 477
+    },
+    "antibody_injector_base_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 511
+    },
+    "antibody_injector_base_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 511
+    },
+    "antibody_injector_base_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 511
+    },
+    "antibody_injector_base_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 477
+    },
+    "antibody_injector_path_a_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 511
+    },
+    "antibody_injector_path_a_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 545
+    },
+    "antibody_injector_path_a_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 545
+    },
+    "antibody_injector_path_a_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 545
+    },
+    "antibody_injector_path_a_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 511
+    },
+    "antibody_injector_path_a_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 477
+    },
+    "antibody_injector_path_a_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 511
+    },
+    "antibody_injector_path_a_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 545
+    },
+    "antibody_injector_path_a_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 545
+    },
+    "antibody_injector_path_a_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 511
+    },
+    "antibody_injector_path_a_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 477
+    },
+    "antibody_injector_path_a_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 511
+    },
+    "antibody_injector_path_a_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 511
+    },
+    "antibody_injector_path_a_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 511
+    },
+    "antibody_injector_path_a_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 511
+    },
+    "antibody_injector_path_a_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 477
+    },
+    "antibody_injector_path_a_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 511
+    },
+    "antibody_injector_path_a_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 511
+    },
+    "antibody_injector_path_a_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 511
+    },
+    "antibody_injector_path_a_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 511
+    },
+    "antibody_injector_path_a_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 477
+    },
+    "antibody_injector_path_b_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 511
+    },
+    "antibody_injector_path_b_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 545
+    },
+    "antibody_injector_path_b_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 545
+    },
+    "antibody_injector_path_b_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 545
+    },
+    "antibody_injector_path_b_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 511
+    },
+    "antibody_injector_path_b_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 545
+    },
+    "antibody_injector_path_b_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 477
+    },
+    "antibody_injector_path_b_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 477
+    },
+    "antibody_injector_path_b_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 545
+    },
+    "antibody_injector_path_b_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 511
+    },
+    "antibody_injector_path_b_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 511
+    },
+    "antibody_injector_path_b_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 511
+    },
+    "antibody_injector_path_b_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 477
+    },
+    "antibody_injector_path_b_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 511
+    },
+    "antibody_injector_path_b_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 511
+    },
+    "antibody_injector_path_b_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 511
+    },
+    "antibody_injector_path_b_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 511
+    },
+    "antibody_injector_path_b_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 511
+    },
+    "antibody_injector_path_b_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 511
+    },
+    "antibody_injector_path_b_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 545
+    },
+    "antibody_injector_path_b_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 511
+    },
+    "antibody_injector_tier2_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 511
+    },
+    "antibody_injector_tier2_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 545
+    },
+    "antibody_injector_tier2_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 511
+    },
+    "antibody_injector_tier2_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 545
+    },
+    "antibody_injector_tier2_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 477
+    },
+    "antibody_injector_tier2_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 511
+    },
+    "antibody_injector_tier2_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 477
+    },
+    "antibody_injector_tier2_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 511
+    },
+    "antibody_injector_tier2_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 511
+    },
+    "antibody_injector_tier2_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 511
+    },
+    "antibody_injector_tier2_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 545
+    },
+    "antibody_injector_tier2_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 511
+    },
+    "antibody_injector_tier2_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 545
+    },
+    "antibody_injector_tier2_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 511
+    },
+    "antibody_injector_tier2_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 477
+    },
+    "antibody_injector_tier2_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 511
+    },
+    "antibody_injector_tier2_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 511
+    },
+    "antibody_injector_tier2_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 477
+    },
+    "antibody_injector_tier2_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 477
+    },
+    "antibody_injector_tier2_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 511
+    },
+    "antibody_injector_tier2_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 511
+    },
+    "autoclave_base_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 307
+    },
+    "autoclave_base_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 273
+    },
+    "autoclave_base_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 341
+    },
+    "autoclave_base_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 273
+    },
+    "autoclave_base_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 273
+    },
+    "autoclave_base_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 341
+    },
+    "autoclave_base_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 307
+    },
+    "autoclave_base_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 307
+    },
+    "autoclave_base_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 341
+    },
+    "autoclave_base_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 341
+    },
+    "autoclave_base_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 307
+    },
+    "autoclave_base_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 273
+    },
+    "autoclave_base_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 307
+    },
+    "autoclave_base_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 341
+    },
+    "autoclave_base_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 273
+    },
+    "autoclave_base_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 341
+    },
+    "autoclave_base_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 341
+    },
+    "autoclave_base_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 307
+    },
+    "autoclave_base_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 341
+    },
+    "autoclave_base_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 307
+    },
+    "autoclave_base_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 341
+    },
+    "autoclave_path_a_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 273
+    },
+    "autoclave_path_a_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 307
+    },
+    "autoclave_path_a_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 307
+    },
+    "autoclave_path_a_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 307
+    },
+    "autoclave_path_a_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 273
+    },
+    "autoclave_path_a_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 341
+    },
+    "autoclave_path_a_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 307
+    },
+    "autoclave_path_a_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 307
+    },
+    "autoclave_path_a_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 307
+    },
+    "autoclave_path_a_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 307
+    },
+    "autoclave_path_a_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 341
+    },
+    "autoclave_path_a_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 341
+    },
+    "autoclave_path_a_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 341
+    },
+    "autoclave_path_a_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 307
+    },
+    "autoclave_path_a_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 307
+    },
+    "autoclave_path_a_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 341
+    },
+    "autoclave_path_a_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 273
+    },
+    "autoclave_path_a_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 341
+    },
+    "autoclave_path_a_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 341
+    },
+    "autoclave_path_a_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 307
+    },
+    "autoclave_path_a_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 341
+    },
+    "autoclave_path_b_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 273
+    },
+    "autoclave_path_b_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 307
+    },
+    "autoclave_path_b_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 307
+    },
+    "autoclave_path_b_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 307
+    },
+    "autoclave_path_b_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 273
+    },
+    "autoclave_path_b_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 307
+    },
+    "autoclave_path_b_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 341
+    },
+    "autoclave_path_b_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 341
+    },
+    "autoclave_path_b_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 307
+    },
+    "autoclave_path_b_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 273
+    },
+    "autoclave_path_b_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 307
+    },
+    "autoclave_path_b_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 307
+    },
+    "autoclave_path_b_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 307
+    },
+    "autoclave_path_b_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 273
+    },
+    "autoclave_path_b_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 273
+    },
+    "autoclave_path_b_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 273
+    },
+    "autoclave_path_b_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 273
+    },
+    "autoclave_path_b_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 273
+    },
+    "autoclave_path_b_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 341
+    },
+    "autoclave_path_b_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 307
+    },
+    "autoclave_path_b_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 273
+    },
+    "autoclave_tier2_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 307
+    },
+    "autoclave_tier2_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 307
+    },
+    "autoclave_tier2_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 307
+    },
+    "autoclave_tier2_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 307
+    },
+    "autoclave_tier2_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 341
+    },
+    "autoclave_tier2_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 307
+    },
+    "autoclave_tier2_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 341
+    },
+    "autoclave_tier2_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 273
+    },
+    "autoclave_tier2_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 341
+    },
+    "autoclave_tier2_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 341
+    },
+    "autoclave_tier2_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 307
+    },
+    "autoclave_tier2_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 273
+    },
+    "autoclave_tier2_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 307
+    },
+    "autoclave_tier2_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 273
+    },
+    "autoclave_tier2_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 341
+    },
+    "autoclave_tier2_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 307
+    },
+    "autoclave_tier2_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 273
+    },
+    "autoclave_tier2_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 341
+    },
+    "autoclave_tier2_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 341
+    },
+    "autoclave_tier2_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 341
+    },
+    "autoclave_tier2_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 341
+    },
+    "bunsen_burner_base_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 103
+    },
+    "bunsen_burner_base_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 69
+    },
+    "bunsen_burner_base_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 69
+    },
+    "bunsen_burner_base_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 273
+    },
+    "bunsen_burner_base_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 69
+    },
+    "bunsen_burner_base_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 69
+    },
+    "bunsen_burner_base_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 103
+    },
+    "bunsen_burner_base_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 103
+    },
+    "bunsen_burner_base_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 69
+    },
+    "bunsen_burner_base_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 69
+    },
+    "bunsen_burner_base_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 103
+    },
+    "bunsen_burner_base_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 69
+    },
+    "bunsen_burner_base_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 103
+    },
+    "bunsen_burner_base_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 103
+    },
+    "bunsen_burner_base_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 69
+    },
+    "bunsen_burner_base_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 69
+    },
+    "bunsen_burner_base_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 69
+    },
+    "bunsen_burner_base_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 69
+    },
+    "bunsen_burner_base_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 69
+    },
+    "bunsen_burner_base_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 69
+    },
+    "bunsen_burner_base_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 69
+    },
+    "bunsen_burner_path_a_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 69
+    },
+    "bunsen_burner_path_a_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 103
+    },
+    "bunsen_burner_path_a_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 103
+    },
+    "bunsen_burner_path_a_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 103
+    },
+    "bunsen_burner_path_a_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 69
+    },
+    "bunsen_burner_path_a_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 69
+    },
+    "bunsen_burner_path_a_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 69
+    },
+    "bunsen_burner_path_a_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 103
+    },
+    "bunsen_burner_path_a_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 103
+    },
+    "bunsen_burner_path_a_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 69
+    },
+    "bunsen_burner_path_a_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 69
+    },
+    "bunsen_burner_path_a_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 103
+    },
+    "bunsen_burner_path_a_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 103
+    },
+    "bunsen_burner_path_a_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 69
+    },
+    "bunsen_burner_path_a_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 69
+    },
+    "bunsen_burner_path_a_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 69
+    },
+    "bunsen_burner_path_a_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 69
+    },
+    "bunsen_burner_path_a_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 69
+    },
+    "bunsen_burner_path_a_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 103
+    },
+    "bunsen_burner_path_a_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 69
+    },
+    "bunsen_burner_path_a_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 69
+    },
+    "bunsen_burner_path_b_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 69
+    },
+    "bunsen_burner_path_b_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 137
+    },
+    "bunsen_burner_path_b_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 103
+    },
+    "bunsen_burner_path_b_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 103
+    },
+    "bunsen_burner_path_b_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 69
+    },
+    "bunsen_burner_path_b_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 103
+    },
+    "bunsen_burner_path_b_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 69
+    },
+    "bunsen_burner_path_b_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 69
+    },
+    "bunsen_burner_path_b_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 103
+    },
+    "bunsen_burner_path_b_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 69
+    },
+    "bunsen_burner_path_b_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 69
+    },
+    "bunsen_burner_path_b_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 69
+    },
+    "bunsen_burner_path_b_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 69
+    },
+    "bunsen_burner_path_b_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 69
+    },
+    "bunsen_burner_path_b_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 69
+    },
+    "bunsen_burner_path_b_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 69
+    },
+    "bunsen_burner_path_b_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 69
+    },
+    "bunsen_burner_path_b_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 69
+    },
+    "bunsen_burner_path_b_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 103
+    },
+    "bunsen_burner_path_b_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 137
+    },
+    "bunsen_burner_path_b_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 69
+    },
+    "bunsen_burner_tier2_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 69
+    },
+    "bunsen_burner_tier2_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 103
+    },
+    "bunsen_burner_tier2_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 69
+    },
+    "bunsen_burner_tier2_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 103
+    },
+    "bunsen_burner_tier2_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 69
+    },
+    "bunsen_burner_tier2_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 69
+    },
+    "bunsen_burner_tier2_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 69
+    },
+    "bunsen_burner_tier2_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 69
+    },
+    "bunsen_burner_tier2_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 103
+    },
+    "bunsen_burner_tier2_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 103
+    },
+    "bunsen_burner_tier2_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 103
+    },
+    "bunsen_burner_tier2_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 69
+    },
+    "bunsen_burner_tier2_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 103
+    },
+    "bunsen_burner_tier2_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 69
+    },
+    "bunsen_burner_tier2_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 69
+    },
+    "bunsen_burner_tier2_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 69
+    },
+    "bunsen_burner_tier2_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 69
+    },
+    "bunsen_burner_tier2_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 69
+    },
+    "bunsen_burner_tier2_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 69
+    },
+    "bunsen_burner_tier2_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 103
+    },
+    "bunsen_burner_tier2_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 103
+    },
+    "centrifuge_base_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 409
+    },
+    "centrifuge_base_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 375
+    },
+    "centrifuge_base_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 341
+    },
+    "centrifuge_base_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 545
+    },
+    "centrifuge_base_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 375
+    },
+    "centrifuge_base_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 341
+    },
+    "centrifuge_base_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 409
+    },
+    "centrifuge_base_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 409
+    },
+    "centrifuge_base_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 341
+    },
+    "centrifuge_base_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 341
+    },
+    "centrifuge_base_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 409
+    },
+    "centrifuge_base_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 375
+    },
+    "centrifuge_base_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 409
+    },
+    "centrifuge_base_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 375
+    },
+    "centrifuge_base_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 375
+    },
+    "centrifuge_base_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 341
+    },
+    "centrifuge_base_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 341
+    },
+    "centrifuge_base_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 341
+    },
+    "centrifuge_base_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 341
+    },
+    "centrifuge_base_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 341
+    },
+    "centrifuge_base_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 341
+    },
+    "centrifuge_path_a_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 375
+    },
+    "centrifuge_path_a_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 409
+    },
+    "centrifuge_path_a_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 409
+    },
+    "centrifuge_path_a_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 409
+    },
+    "centrifuge_path_a_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 375
+    },
+    "centrifuge_path_a_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 341
+    },
+    "centrifuge_path_a_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 341
+    },
+    "centrifuge_path_a_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 409
+    },
+    "centrifuge_path_a_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 409
+    },
+    "centrifuge_path_a_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 375
+    },
+    "centrifuge_path_a_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 341
+    },
+    "centrifuge_path_a_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 375
+    },
+    "centrifuge_path_a_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 375
+    },
+    "centrifuge_path_a_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 341
+    },
+    "centrifuge_path_a_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 375
+    },
+    "centrifuge_path_a_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 341
+    },
+    "centrifuge_path_a_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 375
+    },
+    "centrifuge_path_a_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 341
+    },
+    "centrifuge_path_a_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 375
+    },
+    "centrifuge_path_a_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 341
+    },
+    "centrifuge_path_a_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 341
+    },
+    "centrifuge_path_b_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 375
+    },
+    "centrifuge_path_b_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 409
+    },
+    "centrifuge_path_b_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 409
+    },
+    "centrifuge_path_b_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 409
+    },
+    "centrifuge_path_b_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 375
+    },
+    "centrifuge_path_b_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 409
+    },
+    "centrifuge_path_b_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 341
+    },
+    "centrifuge_path_b_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 341
+    },
+    "centrifuge_path_b_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 409
+    },
+    "centrifuge_path_b_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 375
+    },
+    "centrifuge_path_b_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 375
+    },
+    "centrifuge_path_b_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 341
+    },
+    "centrifuge_path_b_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 341
+    },
+    "centrifuge_path_b_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 375
+    },
+    "centrifuge_path_b_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 375
+    },
+    "centrifuge_path_b_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 375
+    },
+    "centrifuge_path_b_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 375
+    },
+    "centrifuge_path_b_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 375
+    },
+    "centrifuge_path_b_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 375
+    },
+    "centrifuge_path_b_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 409
+    },
+    "centrifuge_path_b_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 375
+    },
+    "centrifuge_tier2_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 375
+    },
+    "centrifuge_tier2_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 409
+    },
+    "centrifuge_tier2_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 341
+    },
+    "centrifuge_tier2_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 409
+    },
+    "centrifuge_tier2_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 341
+    },
+    "centrifuge_tier2_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 341
+    },
+    "centrifuge_tier2_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 341
+    },
+    "centrifuge_tier2_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 375
+    },
+    "centrifuge_tier2_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 375
+    },
+    "centrifuge_tier2_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 375
+    },
+    "centrifuge_tier2_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 409
+    },
+    "centrifuge_tier2_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 375
+    },
+    "centrifuge_tier2_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 409
+    },
+    "centrifuge_tier2_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 375
+    },
+    "centrifuge_tier2_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 341
+    },
+    "centrifuge_tier2_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 341
+    },
+    "centrifuge_tier2_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 375
+    },
+    "centrifuge_tier2_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 341
+    },
+    "centrifuge_tier2_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 341
+    },
+    "centrifuge_tier2_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 375
+    },
+    "centrifuge_tier2_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 375
+    },
+    "cryogenic_cooler_base_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 443
+    },
+    "cryogenic_cooler_base_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 545
+    },
+    "cryogenic_cooler_base_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 443
+    },
+    "cryogenic_cooler_base_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 545
+    },
+    "cryogenic_cooler_base_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 545
+    },
+    "cryogenic_cooler_base_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 545
+    },
+    "cryogenic_cooler_base_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 443
+    },
+    "cryogenic_cooler_base_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 409
+    },
+    "cryogenic_cooler_base_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 545
+    },
+    "cryogenic_cooler_base_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 545
+    },
+    "cryogenic_cooler_base_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 409
+    },
+    "cryogenic_cooler_base_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 545
+    },
+    "cryogenic_cooler_base_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 443
+    },
+    "cryogenic_cooler_base_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 545
+    },
+    "cryogenic_cooler_base_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 545
+    },
+    "cryogenic_cooler_base_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 443
+    },
+    "cryogenic_cooler_base_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 545
+    },
+    "cryogenic_cooler_base_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 443
+    },
+    "cryogenic_cooler_base_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 443
+    },
+    "cryogenic_cooler_base_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 443
+    },
+    "cryogenic_cooler_base_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 443
+    },
+    "cryogenic_cooler_path_a_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 511
+    },
+    "cryogenic_cooler_path_a_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 409
+    },
+    "cryogenic_cooler_path_a_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 409
+    },
+    "cryogenic_cooler_path_a_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 443
+    },
+    "cryogenic_cooler_path_a_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 511
+    },
+    "cryogenic_cooler_path_a_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 545
+    },
+    "cryogenic_cooler_path_a_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 443
+    },
+    "cryogenic_cooler_path_a_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 443
+    },
+    "cryogenic_cooler_path_a_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 443
+    },
+    "cryogenic_cooler_path_a_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 511
+    },
+    "cryogenic_cooler_path_a_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 545
+    },
+    "cryogenic_cooler_path_a_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 545
+    },
+    "cryogenic_cooler_path_a_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 511
+    },
+    "cryogenic_cooler_path_a_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 443
+    },
+    "cryogenic_cooler_path_a_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 443
+    },
+    "cryogenic_cooler_path_a_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 545
+    },
+    "cryogenic_cooler_path_a_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 545
+    },
+    "cryogenic_cooler_path_a_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 443
+    },
+    "cryogenic_cooler_path_a_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 545
+    },
+    "cryogenic_cooler_path_a_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 443
+    },
+    "cryogenic_cooler_path_a_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 443
+    },
+    "cryogenic_cooler_path_b_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 511
+    },
+    "cryogenic_cooler_path_b_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 409
+    },
+    "cryogenic_cooler_path_b_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 443
+    },
+    "cryogenic_cooler_path_b_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 409
+    },
+    "cryogenic_cooler_path_b_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 511
+    },
+    "cryogenic_cooler_path_b_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 443
+    },
+    "cryogenic_cooler_path_b_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 545
+    },
+    "cryogenic_cooler_path_b_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 443
+    },
+    "cryogenic_cooler_path_b_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 409
+    },
+    "cryogenic_cooler_path_b_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 511
+    },
+    "cryogenic_cooler_path_b_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 443
+    },
+    "cryogenic_cooler_path_b_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 443
+    },
+    "cryogenic_cooler_path_b_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 545
+    },
+    "cryogenic_cooler_path_b_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 511
+    },
+    "cryogenic_cooler_path_b_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 545
+    },
+    "cryogenic_cooler_path_b_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 545
+    },
+    "cryogenic_cooler_path_b_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 511
+    },
+    "cryogenic_cooler_path_b_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 545
+    },
+    "cryogenic_cooler_path_b_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 545
+    },
+    "cryogenic_cooler_path_b_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 409
+    },
+    "cryogenic_cooler_path_b_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 545
+    },
+    "cryogenic_cooler_tier2_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 443
+    },
+    "cryogenic_cooler_tier2_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 409
+    },
+    "cryogenic_cooler_tier2_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 443
+    },
+    "cryogenic_cooler_tier2_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 443
+    },
+    "cryogenic_cooler_tier2_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 443
+    },
+    "cryogenic_cooler_tier2_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 443
+    },
+    "cryogenic_cooler_tier2_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 545
+    },
+    "cryogenic_cooler_tier2_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 545
+    },
+    "cryogenic_cooler_tier2_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 545
+    },
+    "cryogenic_cooler_tier2_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 511
+    },
+    "cryogenic_cooler_tier2_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 409
+    },
+    "cryogenic_cooler_tier2_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 511
+    },
+    "cryogenic_cooler_tier2_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 409
+    },
+    "cryogenic_cooler_tier2_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 511
+    },
+    "cryogenic_cooler_tier2_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 545
+    },
+    "cryogenic_cooler_tier2_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 443
+    },
+    "cryogenic_cooler_tier2_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 511
+    },
+    "cryogenic_cooler_tier2_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 443
+    },
+    "cryogenic_cooler_tier2_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 477
+    },
+    "cryogenic_cooler_tier2_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 511
+    },
+    "cryogenic_cooler_tier2_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 511
+    },
+    "disinfectant_sprayer_base_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 307
+    },
+    "disinfectant_sprayer_base_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 409
+    },
+    "disinfectant_sprayer_base_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 273
+    },
+    "disinfectant_sprayer_base_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 409
+    },
+    "disinfectant_sprayer_base_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 409
+    },
+    "disinfectant_sprayer_base_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 409
+    },
+    "disinfectant_sprayer_base_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 307
+    },
+    "disinfectant_sprayer_base_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 273
+    },
+    "disinfectant_sprayer_base_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 409
+    },
+    "disinfectant_sprayer_base_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 375
+    },
+    "disinfectant_sprayer_base_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 273
+    },
+    "disinfectant_sprayer_base_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 409
+    },
+    "disinfectant_sprayer_base_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 307
+    },
+    "disinfectant_sprayer_base_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 375
+    },
+    "disinfectant_sprayer_base_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 375
+    },
+    "disinfectant_sprayer_base_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 307
+    },
+    "disinfectant_sprayer_base_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 375
+    },
+    "disinfectant_sprayer_base_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 307
+    },
+    "disinfectant_sprayer_base_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 307
+    },
+    "disinfectant_sprayer_base_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 307
+    },
+    "disinfectant_sprayer_base_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 307
+    },
+    "disinfectant_sprayer_path_a_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 375
+    },
+    "disinfectant_sprayer_path_a_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 273
+    },
+    "disinfectant_sprayer_path_a_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 273
+    },
+    "disinfectant_sprayer_path_a_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 307
+    },
+    "disinfectant_sprayer_path_a_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 375
+    },
+    "disinfectant_sprayer_path_a_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 409
+    },
+    "disinfectant_sprayer_path_a_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 307
+    },
+    "disinfectant_sprayer_path_a_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 307
+    },
+    "disinfectant_sprayer_path_a_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 307
+    },
+    "disinfectant_sprayer_path_a_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 375
+    },
+    "disinfectant_sprayer_path_a_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 375
+    },
+    "disinfectant_sprayer_path_a_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 375
+    },
+    "disinfectant_sprayer_path_a_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 375
+    },
+    "disinfectant_sprayer_path_a_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 307
+    },
+    "disinfectant_sprayer_path_a_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 307
+    },
+    "disinfectant_sprayer_path_a_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 375
+    },
+    "disinfectant_sprayer_path_a_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 409
+    },
+    "disinfectant_sprayer_path_a_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 307
+    },
+    "disinfectant_sprayer_path_a_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 375
+    },
+    "disinfectant_sprayer_path_a_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 307
+    },
+    "disinfectant_sprayer_path_a_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 307
+    },
+    "disinfectant_sprayer_path_b_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 375
+    },
+    "disinfectant_sprayer_path_b_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 273
+    },
+    "disinfectant_sprayer_path_b_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 307
+    },
+    "disinfectant_sprayer_path_b_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 273
+    },
+    "disinfectant_sprayer_path_b_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 375
+    },
+    "disinfectant_sprayer_path_b_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 307
+    },
+    "disinfectant_sprayer_path_b_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 409
+    },
+    "disinfectant_sprayer_path_b_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 273
+    },
+    "disinfectant_sprayer_path_b_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 273
+    },
+    "disinfectant_sprayer_path_b_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 375
+    },
+    "disinfectant_sprayer_path_b_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 307
+    },
+    "disinfectant_sprayer_path_b_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 307
+    },
+    "disinfectant_sprayer_path_b_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 409
+    },
+    "disinfectant_sprayer_path_b_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 375
+    },
+    "disinfectant_sprayer_path_b_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 409
+    },
+    "disinfectant_sprayer_path_b_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 409
+    },
+    "disinfectant_sprayer_path_b_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 375
+    },
+    "disinfectant_sprayer_path_b_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 409
+    },
+    "disinfectant_sprayer_path_b_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 375
+    },
+    "disinfectant_sprayer_path_b_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 273
+    },
+    "disinfectant_sprayer_path_b_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 409
+    },
+    "disinfectant_sprayer_tier2_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 307
+    },
+    "disinfectant_sprayer_tier2_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 273
+    },
+    "disinfectant_sprayer_tier2_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 307
+    },
+    "disinfectant_sprayer_tier2_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 307
+    },
+    "disinfectant_sprayer_tier2_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 273
+    },
+    "disinfectant_sprayer_tier2_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 273
+    },
+    "disinfectant_sprayer_tier2_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 375
+    },
+    "disinfectant_sprayer_tier2_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 409
+    },
+    "disinfectant_sprayer_tier2_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 375
+    },
+    "disinfectant_sprayer_tier2_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 375
+    },
+    "disinfectant_sprayer_tier2_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 273
+    },
+    "disinfectant_sprayer_tier2_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 375
+    },
+    "disinfectant_sprayer_tier2_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 273
+    },
+    "disinfectant_sprayer_tier2_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 375
+    },
+    "disinfectant_sprayer_tier2_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 375
+    },
+    "disinfectant_sprayer_tier2_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 307
+    },
+    "disinfectant_sprayer_tier2_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 375
+    },
+    "disinfectant_sprayer_tier2_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 307
+    },
+    "disinfectant_sprayer_tier2_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 341
+    },
+    "disinfectant_sprayer_tier2_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 375
+    },
+    "disinfectant_sprayer_tier2_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 375
+    },
+    "halogen_lamp_base_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 273
+    },
+    "halogen_lamp_base_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 205
+    },
+    "halogen_lamp_base_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 205
+    },
+    "halogen_lamp_base_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 103
+    },
+    "halogen_lamp_base_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 205
+    },
+    "halogen_lamp_base_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 205
+    },
+    "halogen_lamp_base_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 239
+    },
+    "halogen_lamp_base_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 273
+    },
+    "halogen_lamp_base_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 205
+    },
+    "halogen_lamp_base_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 205
+    },
+    "halogen_lamp_base_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 273
+    },
+    "halogen_lamp_base_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 205
+    },
+    "halogen_lamp_base_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 273
+    },
+    "halogen_lamp_base_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 239
+    },
+    "halogen_lamp_base_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 239
+    },
+    "halogen_lamp_base_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 205
+    },
+    "halogen_lamp_base_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 205
+    },
+    "halogen_lamp_base_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 205
+    },
+    "halogen_lamp_base_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 205
+    },
+    "halogen_lamp_base_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 205
+    },
+    "halogen_lamp_base_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 205
+    },
+    "halogen_lamp_path_a_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 239
+    },
+    "halogen_lamp_path_a_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 273
+    },
+    "halogen_lamp_path_a_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 273
+    },
+    "halogen_lamp_path_a_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 239
+    },
+    "halogen_lamp_path_a_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 239
+    },
+    "halogen_lamp_path_a_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 205
+    },
+    "halogen_lamp_path_a_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 205
+    },
+    "halogen_lamp_path_a_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 273
+    },
+    "halogen_lamp_path_a_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 239
+    },
+    "halogen_lamp_path_a_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 239
+    },
+    "halogen_lamp_path_a_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 205
+    },
+    "halogen_lamp_path_a_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 239
+    },
+    "halogen_lamp_path_a_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 239
+    },
+    "halogen_lamp_path_a_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 205
+    },
+    "halogen_lamp_path_a_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 205
+    },
+    "halogen_lamp_path_a_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 205
+    },
+    "halogen_lamp_path_a_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 205
+    },
+    "halogen_lamp_path_a_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 205
+    },
+    "halogen_lamp_path_a_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 239
+    },
+    "halogen_lamp_path_a_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 205
+    },
+    "halogen_lamp_path_a_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 205
+    },
+    "halogen_lamp_path_b_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 205
+    },
+    "halogen_lamp_path_b_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 273
+    },
+    "halogen_lamp_path_b_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 239
+    },
+    "halogen_lamp_path_b_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 273
+    },
+    "halogen_lamp_path_b_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 239
+    },
+    "halogen_lamp_path_b_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 239
+    },
+    "halogen_lamp_path_b_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 205
+    },
+    "halogen_lamp_path_b_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 205
+    },
+    "halogen_lamp_path_b_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 239
+    },
+    "halogen_lamp_path_b_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 239
+    },
+    "halogen_lamp_path_b_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 205
+    },
+    "halogen_lamp_path_b_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 205
+    },
+    "halogen_lamp_path_b_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 205
+    },
+    "halogen_lamp_path_b_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 239
+    },
+    "halogen_lamp_path_b_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 205
+    },
+    "halogen_lamp_path_b_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 205
+    },
+    "halogen_lamp_path_b_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 239
+    },
+    "halogen_lamp_path_b_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 205
+    },
+    "halogen_lamp_path_b_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 239
+    },
+    "halogen_lamp_path_b_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 273
+    },
+    "halogen_lamp_path_b_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 205
+    },
+    "halogen_lamp_tier2_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 239
+    },
+    "halogen_lamp_tier2_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 273
+    },
+    "halogen_lamp_tier2_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 205
+    },
+    "halogen_lamp_tier2_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 239
+    },
+    "halogen_lamp_tier2_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 205
+    },
+    "halogen_lamp_tier2_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 205
+    },
+    "halogen_lamp_tier2_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 205
+    },
+    "halogen_lamp_tier2_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 205
+    },
+    "halogen_lamp_tier2_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 239
+    },
+    "halogen_lamp_tier2_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 239
+    },
+    "halogen_lamp_tier2_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 273
+    },
+    "halogen_lamp_tier2_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 239
+    },
+    "halogen_lamp_tier2_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 273
+    },
+    "halogen_lamp_tier2_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 239
+    },
+    "halogen_lamp_tier2_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 205
+    },
+    "halogen_lamp_tier2_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 205
+    },
+    "halogen_lamp_tier2_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 239
+    },
+    "halogen_lamp_tier2_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 205
+    },
+    "halogen_lamp_tier2_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 205
+    },
+    "halogen_lamp_tier2_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 239
+    },
+    "halogen_lamp_tier2_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 239
+    },
+    "magnetic_stirrer_base_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 443
+    },
+    "magnetic_stirrer_base_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 409
+    },
+    "magnetic_stirrer_base_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 477
+    },
+    "magnetic_stirrer_base_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 409
+    },
+    "magnetic_stirrer_base_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 409
+    },
+    "magnetic_stirrer_base_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 477
+    },
+    "magnetic_stirrer_base_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 443
+    },
+    "magnetic_stirrer_base_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 477
+    },
+    "magnetic_stirrer_base_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 477
+    },
+    "magnetic_stirrer_base_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 477
+    },
+    "magnetic_stirrer_base_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 477
+    },
+    "magnetic_stirrer_base_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 409
+    },
+    "magnetic_stirrer_base_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 443
+    },
+    "magnetic_stirrer_base_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 477
+    },
+    "magnetic_stirrer_base_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 409
+    },
+    "magnetic_stirrer_base_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 477
+    },
+    "magnetic_stirrer_base_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 477
+    },
+    "magnetic_stirrer_base_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 443
+    },
+    "magnetic_stirrer_base_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 477
+    },
+    "magnetic_stirrer_base_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 443
+    },
+    "magnetic_stirrer_base_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 477
+    },
+    "magnetic_stirrer_path_a_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 443
+    },
+    "magnetic_stirrer_path_a_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 477
+    },
+    "magnetic_stirrer_path_a_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 477
+    },
+    "magnetic_stirrer_path_a_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 443
+    },
+    "magnetic_stirrer_path_a_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 409
+    },
+    "magnetic_stirrer_path_a_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 477
+    },
+    "magnetic_stirrer_path_a_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 443
+    },
+    "magnetic_stirrer_path_a_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 443
+    },
+    "magnetic_stirrer_path_a_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 443
+    },
+    "magnetic_stirrer_path_a_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 443
+    },
+    "magnetic_stirrer_path_a_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 477
+    },
+    "magnetic_stirrer_path_a_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 477
+    },
+    "magnetic_stirrer_path_a_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 477
+    },
+    "magnetic_stirrer_path_a_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 443
+    },
+    "magnetic_stirrer_path_a_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 443
+    },
+    "magnetic_stirrer_path_a_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 477
+    },
+    "magnetic_stirrer_path_a_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 409
+    },
+    "magnetic_stirrer_path_a_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 477
+    },
+    "magnetic_stirrer_path_a_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 477
+    },
+    "magnetic_stirrer_path_a_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 443
+    },
+    "magnetic_stirrer_path_a_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 477
+    },
+    "magnetic_stirrer_path_b_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 443
+    },
+    "magnetic_stirrer_path_b_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 477
+    },
+    "magnetic_stirrer_path_b_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 443
+    },
+    "magnetic_stirrer_path_b_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 477
+    },
+    "magnetic_stirrer_path_b_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 443
+    },
+    "magnetic_stirrer_path_b_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 443
+    },
+    "magnetic_stirrer_path_b_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 477
+    },
+    "magnetic_stirrer_path_b_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 477
+    },
+    "magnetic_stirrer_path_b_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 477
+    },
+    "magnetic_stirrer_path_b_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 443
+    },
+    "magnetic_stirrer_path_b_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 443
+    },
+    "magnetic_stirrer_path_b_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 443
+    },
+    "magnetic_stirrer_path_b_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 477
+    },
+    "magnetic_stirrer_path_b_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 443
+    },
+    "magnetic_stirrer_path_b_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 409
+    },
+    "magnetic_stirrer_path_b_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 409
+    },
+    "magnetic_stirrer_path_b_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 443
+    },
+    "magnetic_stirrer_path_b_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 409
+    },
+    "magnetic_stirrer_path_b_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 477
+    },
+    "magnetic_stirrer_path_b_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 477
+    },
+    "magnetic_stirrer_path_b_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 409
+    },
+    "magnetic_stirrer_tier2_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 443
+    },
+    "magnetic_stirrer_tier2_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 477
+    },
+    "magnetic_stirrer_tier2_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 443
+    },
+    "magnetic_stirrer_tier2_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 443
+    },
+    "magnetic_stirrer_tier2_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 477
+    },
+    "magnetic_stirrer_tier2_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 443
+    },
+    "magnetic_stirrer_tier2_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 477
+    },
+    "magnetic_stirrer_tier2_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 409
+    },
+    "magnetic_stirrer_tier2_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 477
+    },
+    "magnetic_stirrer_tier2_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 477
+    },
+    "magnetic_stirrer_tier2_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 477
+    },
+    "magnetic_stirrer_tier2_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 409
+    },
+    "magnetic_stirrer_tier2_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 477
+    },
+    "magnetic_stirrer_tier2_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 443
+    },
+    "magnetic_stirrer_tier2_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 477
+    },
+    "magnetic_stirrer_tier2_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 443
+    },
+    "magnetic_stirrer_tier2_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 443
+    },
+    "magnetic_stirrer_tier2_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 477
+    },
+    "magnetic_stirrer_tier2_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 477
+    },
+    "magnetic_stirrer_tier2_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 477
+    },
+    "magnetic_stirrer_tier2_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 477
+    },
+    "microscope_laser_base_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 171
+    },
+    "microscope_laser_base_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 273
+    },
+    "microscope_laser_base_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 137
+    },
+    "microscope_laser_base_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 273
+    },
+    "microscope_laser_base_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 273
+    },
+    "microscope_laser_base_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 239
+    },
+    "microscope_laser_base_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 171
+    },
+    "microscope_laser_base_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 137
+    },
+    "microscope_laser_base_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 239
+    },
+    "microscope_laser_base_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 239
+    },
+    "microscope_laser_base_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 137
+    },
+    "microscope_laser_base_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 273
+    },
+    "microscope_laser_base_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 171
+    },
+    "microscope_laser_base_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 239
+    },
+    "microscope_laser_base_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 239
+    },
+    "microscope_laser_base_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 137
+    },
+    "microscope_laser_base_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 239
+    },
+    "microscope_laser_base_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 137
+    },
+    "microscope_laser_base_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 137
+    },
+    "microscope_laser_base_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 137
+    },
+    "microscope_laser_base_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 137
+    },
+    "microscope_laser_path_a_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 239
+    },
+    "microscope_laser_path_a_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 137
+    },
+    "microscope_laser_path_a_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 137
+    },
+    "microscope_laser_path_a_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 171
+    },
+    "microscope_laser_path_a_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 239
+    },
+    "microscope_laser_path_a_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 239
+    },
+    "microscope_laser_path_a_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 137
+    },
+    "microscope_laser_path_a_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 171
+    },
+    "microscope_laser_path_a_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 171
+    },
+    "microscope_laser_path_a_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 239
+    },
+    "microscope_laser_path_a_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 239
+    },
+    "microscope_laser_path_a_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 239
+    },
+    "microscope_laser_path_a_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 239
+    },
+    "microscope_laser_path_a_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 137
+    },
+    "microscope_laser_path_a_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 171
+    },
+    "microscope_laser_path_a_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 239
+    },
+    "microscope_laser_path_a_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 273
+    },
+    "microscope_laser_path_a_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 137
+    },
+    "microscope_laser_path_a_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 239
+    },
+    "microscope_laser_path_a_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 137
+    },
+    "microscope_laser_path_a_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 137
+    },
+    "microscope_laser_path_b_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 239
+    },
+    "microscope_laser_path_b_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 137
+    },
+    "microscope_laser_path_b_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 171
+    },
+    "microscope_laser_path_b_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 137
+    },
+    "microscope_laser_path_b_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 239
+    },
+    "microscope_laser_path_b_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 171
+    },
+    "microscope_laser_path_b_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 239
+    },
+    "microscope_laser_path_b_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 137
+    },
+    "microscope_laser_path_b_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 137
+    },
+    "microscope_laser_path_b_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 239
+    },
+    "microscope_laser_path_b_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 171
+    },
+    "microscope_laser_path_b_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 137
+    },
+    "microscope_laser_path_b_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 239
+    },
+    "microscope_laser_path_b_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 239
+    },
+    "microscope_laser_path_b_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 273
+    },
+    "microscope_laser_path_b_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 273
+    },
+    "microscope_laser_path_b_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 239
+    },
+    "microscope_laser_path_b_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 273
+    },
+    "microscope_laser_path_b_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 239
+    },
+    "microscope_laser_path_b_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 137
+    },
+    "microscope_laser_path_b_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 273
+    },
+    "microscope_laser_tier2_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 171
+    },
+    "microscope_laser_tier2_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 137
+    },
+    "microscope_laser_tier2_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 171
+    },
+    "microscope_laser_tier2_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 171
+    },
+    "microscope_laser_tier2_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 137
+    },
+    "microscope_laser_tier2_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 137
+    },
+    "microscope_laser_tier2_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 239
+    },
+    "microscope_laser_tier2_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 273
+    },
+    "microscope_laser_tier2_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 239
+    },
+    "microscope_laser_tier2_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 239
+    },
+    "microscope_laser_tier2_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 137
+    },
+    "microscope_laser_tier2_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 239
+    },
+    "microscope_laser_tier2_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 137
+    },
+    "microscope_laser_tier2_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 239
+    },
+    "microscope_laser_tier2_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 239
+    },
+    "microscope_laser_tier2_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 171
+    },
+    "microscope_laser_tier2_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 239
+    },
+    "microscope_laser_tier2_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 137
+    },
+    "microscope_laser_tier2_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 205
+    },
+    "microscope_laser_tier2_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 239
+    },
+    "microscope_laser_tier2_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 239
+    },
+    "ph_modulator_base_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 35
+    },
+    "ph_modulator_base_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 1
+    },
+    "ph_modulator_base_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 35
+    },
+    "ph_modulator_base_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 1
+    },
+    "ph_modulator_base_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 1
+    },
+    "ph_modulator_base_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 35
+    },
+    "ph_modulator_base_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 35
+    },
+    "ph_modulator_base_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 35
+    },
+    "ph_modulator_base_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 35
+    },
+    "ph_modulator_base_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 35
+    },
+    "ph_modulator_base_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 35
+    },
+    "ph_modulator_base_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 1
+    },
+    "ph_modulator_base_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 35
+    },
+    "ph_modulator_base_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 35
+    },
+    "ph_modulator_base_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 1
+    },
+    "ph_modulator_base_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 69
+    },
+    "ph_modulator_base_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 35
+    },
+    "ph_modulator_base_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 35
+    },
+    "ph_modulator_base_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 69
+    },
+    "ph_modulator_base_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 35
+    },
+    "ph_modulator_base_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 69
+    },
+    "ph_modulator_path_a_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 1
+    },
+    "ph_modulator_path_a_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 35
+    },
+    "ph_modulator_path_a_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 35
+    },
+    "ph_modulator_path_a_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 35
+    },
+    "ph_modulator_path_a_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 1
+    },
+    "ph_modulator_path_a_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 35
+    },
+    "ph_modulator_path_a_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 35
+    },
+    "ph_modulator_path_a_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 35
+    },
+    "ph_modulator_path_a_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 35
+    },
+    "ph_modulator_path_a_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 1
+    },
+    "ph_modulator_path_a_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 35
+    },
+    "ph_modulator_path_a_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 35
+    },
+    "ph_modulator_path_a_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 35
+    },
+    "ph_modulator_path_a_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 35
+    },
+    "ph_modulator_path_a_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 35
+    },
+    "ph_modulator_path_a_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 35
+    },
+    "ph_modulator_path_a_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 1
+    },
+    "ph_modulator_path_a_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 69
+    },
+    "ph_modulator_path_a_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 35
+    },
+    "ph_modulator_path_a_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 35
+    },
+    "ph_modulator_path_a_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 69
+    },
+    "ph_modulator_path_b_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 1
+    },
+    "ph_modulator_path_b_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 35
+    },
+    "ph_modulator_path_b_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 35
+    },
+    "ph_modulator_path_b_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 35
+    },
+    "ph_modulator_path_b_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 1
+    },
+    "ph_modulator_path_b_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 35
+    },
+    "ph_modulator_path_b_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 35
+    },
+    "ph_modulator_path_b_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 35
+    },
+    "ph_modulator_path_b_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 35
+    },
+    "ph_modulator_path_b_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 1
+    },
+    "ph_modulator_path_b_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 35
+    },
+    "ph_modulator_path_b_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 35
+    },
+    "ph_modulator_path_b_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 35
+    },
+    "ph_modulator_path_b_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 1
+    },
+    "ph_modulator_path_b_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 1
+    },
+    "ph_modulator_path_b_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 1
+    },
+    "ph_modulator_path_b_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 1
+    },
+    "ph_modulator_path_b_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 1
+    },
+    "ph_modulator_path_b_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 35
+    },
+    "ph_modulator_path_b_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 35
+    },
+    "ph_modulator_path_b_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 1
+    },
+    "ph_modulator_tier2_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 35
+    },
+    "ph_modulator_tier2_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 35
+    },
+    "ph_modulator_tier2_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 35
+    },
+    "ph_modulator_tier2_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 35
+    },
+    "ph_modulator_tier2_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 35
+    },
+    "ph_modulator_tier2_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 35
+    },
+    "ph_modulator_tier2_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 35
+    },
+    "ph_modulator_tier2_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 1
+    },
+    "ph_modulator_tier2_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 35
+    },
+    "ph_modulator_tier2_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 35
+    },
+    "ph_modulator_tier2_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 35
+    },
+    "ph_modulator_tier2_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 1
+    },
+    "ph_modulator_tier2_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 35
+    },
+    "ph_modulator_tier2_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 1
+    },
+    "ph_modulator_tier2_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 35
+    },
+    "ph_modulator_tier2_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 35
+    },
+    "ph_modulator_tier2_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 1
+    },
+    "ph_modulator_tier2_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 69
+    },
+    "ph_modulator_tier2_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 35
+    },
+    "ph_modulator_tier2_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 35
+    },
+    "ph_modulator_tier2_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 35
+    },
+    "pipette_dropper_base_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 171
+    },
+    "pipette_dropper_base_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 137
+    },
+    "pipette_dropper_base_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 205
+    },
+    "pipette_dropper_base_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 137
+    },
+    "pipette_dropper_base_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 137
+    },
+    "pipette_dropper_base_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 205
+    },
+    "pipette_dropper_base_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 171
+    },
+    "pipette_dropper_base_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 171
+    },
+    "pipette_dropper_base_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 205
+    },
+    "pipette_dropper_base_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 205
+    },
+    "pipette_dropper_base_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 171
+    },
+    "pipette_dropper_base_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 137
+    },
+    "pipette_dropper_base_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 171
+    },
+    "pipette_dropper_base_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 171
+    },
+    "pipette_dropper_base_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 137
+    },
+    "pipette_dropper_base_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 205
+    },
+    "pipette_dropper_base_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 171
+    },
+    "pipette_dropper_base_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 171
+    },
+    "pipette_dropper_base_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 205
+    },
+    "pipette_dropper_base_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 171
+    },
+    "pipette_dropper_base_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 205
+    },
+    "pipette_dropper_path_a_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 137
+    },
+    "pipette_dropper_path_a_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 171
+    },
+    "pipette_dropper_path_a_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 171
+    },
+    "pipette_dropper_path_a_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 171
+    },
+    "pipette_dropper_path_a_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 137
+    },
+    "pipette_dropper_path_a_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 205
+    },
+    "pipette_dropper_path_a_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 171
+    },
+    "pipette_dropper_path_a_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 171
+    },
+    "pipette_dropper_path_a_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 171
+    },
+    "pipette_dropper_path_a_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 171
+    },
+    "pipette_dropper_path_a_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 205
+    },
+    "pipette_dropper_path_a_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 171
+    },
+    "pipette_dropper_path_a_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 171
+    },
+    "pipette_dropper_path_a_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 171
+    },
+    "pipette_dropper_path_a_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 171
+    },
+    "pipette_dropper_path_a_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 171
+    },
+    "pipette_dropper_path_a_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 137
+    },
+    "pipette_dropper_path_a_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 205
+    },
+    "pipette_dropper_path_a_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 171
+    },
+    "pipette_dropper_path_a_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 171
+    },
+    "pipette_dropper_path_a_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 205
+    },
+    "pipette_dropper_path_b_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 137
+    },
+    "pipette_dropper_path_b_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 171
+    },
+    "pipette_dropper_path_b_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 171
+    },
+    "pipette_dropper_path_b_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 171
+    },
+    "pipette_dropper_path_b_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 137
+    },
+    "pipette_dropper_path_b_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 171
+    },
+    "pipette_dropper_path_b_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 205
+    },
+    "pipette_dropper_path_b_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 205
+    },
+    "pipette_dropper_path_b_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 171
+    },
+    "pipette_dropper_path_b_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 137
+    },
+    "pipette_dropper_path_b_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 171
+    },
+    "pipette_dropper_path_b_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 171
+    },
+    "pipette_dropper_path_b_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 171
+    },
+    "pipette_dropper_path_b_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 137
+    },
+    "pipette_dropper_path_b_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 137
+    },
+    "pipette_dropper_path_b_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 137
+    },
+    "pipette_dropper_path_b_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 137
+    },
+    "pipette_dropper_path_b_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 137
+    },
+    "pipette_dropper_path_b_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 171
+    },
+    "pipette_dropper_path_b_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 171
+    },
+    "pipette_dropper_path_b_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 137
+    },
+    "pipette_dropper_tier2_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 171
+    },
+    "pipette_dropper_tier2_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 171
+    },
+    "pipette_dropper_tier2_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 171
+    },
+    "pipette_dropper_tier2_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 171
+    },
+    "pipette_dropper_tier2_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 205
+    },
+    "pipette_dropper_tier2_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 171
+    },
+    "pipette_dropper_tier2_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 205
+    },
+    "pipette_dropper_tier2_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 137
+    },
+    "pipette_dropper_tier2_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 171
+    },
+    "pipette_dropper_tier2_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1633,
+      "y": 171
+    },
+    "pipette_dropper_tier2_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 171
+    },
+    "pipette_dropper_tier2_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 137
+    },
+    "pipette_dropper_tier2_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 171
+    },
+    "pipette_dropper_tier2_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 137
+    },
+    "pipette_dropper_tier2_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 171
+    },
+    "pipette_dropper_tier2_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 171
+    },
+    "pipette_dropper_tier2_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 137
+    },
+    "pipette_dropper_tier2_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 205
+    },
+    "pipette_dropper_tier2_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 205
+    },
+    "pipette_dropper_tier2_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 171
+    },
+    "pipette_dropper_tier2_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 171
+    },
+    "solar_cell_array_base_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 35
+    },
+    "solar_cell_array_base_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 137
+    },
+    "solar_cell_array_base_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 1
+    },
+    "solar_cell_array_base_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 137
+    },
+    "solar_cell_array_base_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 137
+    },
+    "solar_cell_array_base_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 103
+    },
+    "solar_cell_array_base_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1871,
+      "y": 1
+    },
+    "solar_cell_array_base_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 1
+    },
+    "solar_cell_array_base_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 103
+    },
+    "solar_cell_array_base_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 103
+    },
+    "solar_cell_array_base_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 137,
+      "y": 1
+    },
+    "solar_cell_array_base_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 137
+    },
+    "solar_cell_array_base_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 35,
+      "y": 35
+    },
+    "solar_cell_array_base_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 817,
+      "y": 103
+    },
+    "solar_cell_array_base_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 851,
+      "y": 103
+    },
+    "solar_cell_array_base_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1395,
+      "y": 1
+    },
+    "solar_cell_array_base_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 103
+    },
+    "solar_cell_array_base_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1463,
+      "y": 1
+    },
+    "solar_cell_array_base_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 1
+    },
+    "solar_cell_array_base_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1429,
+      "y": 1
+    },
+    "solar_cell_array_base_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1259,
+      "y": 1
+    },
+    "solar_cell_array_path_a_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 647,
+      "y": 103
+    },
+    "solar_cell_array_path_a_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 69,
+      "y": 1
+    },
+    "solar_cell_array_path_a_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 1
+    },
+    "solar_cell_array_path_a_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 2007,
+      "y": 1
+    },
+    "solar_cell_array_path_a_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 375,
+      "y": 103
+    },
+    "solar_cell_array_path_a_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 103
+    },
+    "solar_cell_array_path_a_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1497,
+      "y": 1
+    },
+    "solar_cell_array_path_a_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1,
+      "y": 35
+    },
+    "solar_cell_array_path_a_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1973,
+      "y": 1
+    },
+    "solar_cell_array_path_a_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 681,
+      "y": 103
+    },
+    "solar_cell_array_path_a_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1191,
+      "y": 103
+    },
+    "solar_cell_array_path_a_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 919,
+      "y": 103
+    },
+    "solar_cell_array_path_a_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 103
+    },
+    "solar_cell_array_path_a_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1565,
+      "y": 1
+    },
+    "solar_cell_array_path_a_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 1
+    },
+    "solar_cell_array_path_a_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1021,
+      "y": 103
+    },
+    "solar_cell_array_path_a_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 137
+    },
+    "solar_cell_array_path_a_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1361,
+      "y": 1
+    },
+    "solar_cell_array_path_a_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 953,
+      "y": 103
+    },
+    "solar_cell_array_path_a_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1531,
+      "y": 1
+    },
+    "solar_cell_array_path_a_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1293,
+      "y": 1
+    },
+    "solar_cell_array_path_b_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 511,
+      "y": 103
+    },
+    "solar_cell_array_path_b_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 1
+    },
+    "solar_cell_array_path_b_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1837,
+      "y": 1
+    },
+    "solar_cell_array_path_b_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 239,
+      "y": 1
+    },
+    "solar_cell_array_path_b_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 477,
+      "y": 103
+    },
+    "solar_cell_array_path_b_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1939,
+      "y": 1
+    },
+    "solar_cell_array_path_b_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1327,
+      "y": 103
+    },
+    "solar_cell_array_path_b_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 1
+    },
+    "solar_cell_array_path_b_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 1
+    },
+    "solar_cell_array_path_b_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 579,
+      "y": 103
+    },
+    "solar_cell_array_path_b_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1769,
+      "y": 1
+    },
+    "solar_cell_array_path_b_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1599,
+      "y": 1
+    },
+    "solar_cell_array_path_b_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 103
+    },
+    "solar_cell_array_path_b_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 409,
+      "y": 103
+    },
+    "solar_cell_array_path_b_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 137
+    },
+    "solar_cell_array_path_b_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 205,
+      "y": 137
+    },
+    "solar_cell_array_path_b_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 613,
+      "y": 103
+    },
+    "solar_cell_array_path_b_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 137
+    },
+    "solar_cell_array_path_b_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 885,
+      "y": 103
+    },
+    "solar_cell_array_path_b_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 1
+    },
+    "solar_cell_array_path_b_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 171,
+      "y": 137
+    },
+    "solar_cell_array_tier2_attack_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1803,
+      "y": 1
+    },
+    "solar_cell_array_tier2_attack_1": {
+      "h": 32,
+      "w": 32,
+      "x": 273,
+      "y": 1
+    },
+    "solar_cell_array_tier2_attack_2": {
+      "h": 32,
+      "w": 32,
+      "x": 1701,
+      "y": 1
+    },
+    "solar_cell_array_tier2_attack_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1905,
+      "y": 1
+    },
+    "solar_cell_array_tier2_attack_4": {
+      "h": 32,
+      "w": 32,
+      "x": 1123,
+      "y": 1
+    },
+    "solar_cell_array_tier2_destruction_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1089,
+      "y": 1
+    },
+    "solar_cell_array_tier2_destruction_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1157,
+      "y": 103
+    },
+    "solar_cell_array_tier2_destruction_2": {
+      "h": 32,
+      "w": 32,
+      "x": 307,
+      "y": 137
+    },
+    "solar_cell_array_tier2_destruction_3": {
+      "h": 32,
+      "w": 32,
+      "x": 987,
+      "y": 103
+    },
+    "solar_cell_array_tier2_destruction_4": {
+      "h": 32,
+      "w": 32,
+      "x": 715,
+      "y": 103
+    },
+    "solar_cell_array_tier2_idle_0": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 1
+    },
+    "solar_cell_array_tier2_idle_1": {
+      "h": 32,
+      "w": 32,
+      "x": 341,
+      "y": 103
+    },
+    "solar_cell_array_tier2_idle_2": {
+      "h": 32,
+      "w": 32,
+      "x": 103,
+      "y": 1
+    },
+    "solar_cell_array_tier2_idle_3": {
+      "h": 32,
+      "w": 32,
+      "x": 545,
+      "y": 103
+    },
+    "solar_cell_array_tier2_placement_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1055,
+      "y": 103
+    },
+    "solar_cell_array_tier2_placement_1": {
+      "h": 32,
+      "w": 32,
+      "x": 1667,
+      "y": 1
+    },
+    "solar_cell_array_tier2_placement_2": {
+      "h": 32,
+      "w": 32,
+      "x": 443,
+      "y": 103
+    },
+    "solar_cell_array_tier2_placement_3": {
+      "h": 32,
+      "w": 32,
+      "x": 1225,
+      "y": 1
+    },
+    "solar_cell_array_tier2_power_down_0": {
+      "h": 32,
+      "w": 32,
+      "x": 1735,
+      "y": 35
+    },
+    "solar_cell_array_tier2_power_down_1": {
+      "h": 32,
+      "w": 32,
+      "x": 783,
+      "y": 103
+    },
+    "solar_cell_array_tier2_power_down_2": {
+      "h": 32,
+      "w": 32,
+      "x": 749,
+      "y": 103
+    }
+  },
+  "width": 2048
+}

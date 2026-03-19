@@ -1,0 +1,65 @@
+{
+  "fitness": 14046.45,
+  "level": 1,
+  "solution": [
+    {
+      "action": "place",
+      "grid_x": 14,
+      "grid_y": 9,
+      "tower_type": 0,
+      "wave": 0
+    },
+    {
+      "action": "place",
+      "grid_x": 11,
+      "grid_y": 16,
+      "tower_type": 1,
+      "wave": 0
+    },
+    {
+      "action": "place",
+      "grid_x": 0,
+      "grid_y": 4,
+      "tower_type": 12,
+      "wave": 0
+    },
+    {
+      "action": "place",
+      "grid_x": 0,
+      "grid_y": 6,
+      "tower_type": 9,
+      "wave": 1
+    },
+    {
+      "action": "place",
+      "grid_x": 15,
+      "grid_y": 11,
+      "tower_type": 3,
+      "wave": 1
+    },
+    {
+      "action": "place",
+      "grid_x": 18,
+      "grid_y": 7,
+      "tower_type": 0,
+      "wave": 1
+    },
+    {
+      "action": "place",
+      "grid_x": 1,
+      "grid_y": 9,
+      "tower_type": 1,
+      "wave": 1
+    },
+    {
+      "action": "place",
+      "grid_x": 23,
+      "grid_y": 3,
+      "tower_type": 7,
+      "wave": 1
+    }
+  ],
+  "stars": 3,
+  "timestamp": "2026-03-18T18:44:49",
+  "won": true
+}

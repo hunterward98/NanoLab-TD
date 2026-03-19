@@ -1,0 +1,415 @@
+{
+  "combo_visits": {
+    "P0_W0": 1,
+    "P1_W0": 5,
+    "P1_W1": 20
+  },
+  "report": {
+    "cross_layer_combos": 3,
+    "gaps": {
+      "Audio": {
+        "unexercised_transitions": [
+          "SILENT->MENU",
+          "MENU->PREP",
+          "MENU->SILENT",
+          "PREP->COMBAT_LOW",
+          "PREP->MENU",
+          "COMBAT_LOW->COMBAT_HIGH",
+          "COMBAT_LOW->PREP",
+          "COMBAT_HIGH->COMBAT_LOW",
+          "COMBAT_HIGH->BOSS",
+          "COMBAT_LOW->VICTORY",
+          "COMBAT_HIGH->VICTORY",
+          "COMBAT_LOW->DEFEAT",
+          "COMBAT_HIGH->DEFEAT",
+          "BOSS->VICTORY",
+          "BOSS->DEFEAT",
+          "VICTORY->MENU",
+          "VICTORY->SILENT",
+          "DEFEAT->MENU",
+          "DEFEAT->SILENT"
+        ],
+        "unvisited_states": [
+          "SILENT",
+          "MENU",
+          "PREP",
+          "COMBAT_LOW",
+          "COMBAT_HIGH",
+          "BOSS",
+          "VICTORY",
+          "DEFEAT"
+        ]
+      },
+      "Enemy": {
+        "unexercised_transitions": [
+          "ALIVE->FROZEN",
+          "FROZEN->ALIVE",
+          "ALIVE->SHIELDED",
+          "SHIELDED->ALIVE",
+          "ALIVE->PHASE_SHIFTED",
+          "PHASE_SHIFTED->ALIVE",
+          "ALIVE->DEAD",
+          "FROZEN->DEAD",
+          "SHIELDED->DEAD",
+          "MUTATED->DEAD",
+          "ALIVE->BREACHED",
+          "FROZEN->BREACHED",
+          "SHIELDED->BREACHED",
+          "MUTATED->BREACHED",
+          "PHASE_SHIFTED->BREACHED"
+        ],
+        "unvisited_states": [
+          "FROZEN",
+          "SHIELDED",
+          "PHASE_SHIFTED",
+          "DEAD",
+          "BREACHED"
+        ]
+      },
+      "GamePhase": {
+        "unexercised_transitions": [
+          "PLAYING->LOST"
+        ],
+        "unvisited_states": [
+          "LOST"
+        ]
+      },
+      "Scene": {
+        "unexercised_transitions": [
+          "MENU->LEVEL_SELECT",
+          "MENU->RESEARCH",
+          "MENU->SETTINGS",
+          "MENU->BESTIARY",
+          "MENU->ACHIEVEMENTS",
+          "LEVEL_SELECT->MENU",
+          "LEVEL_SELECT->GAME",
+          "GAME->RESULTS",
+          "GAME->MENU",
+          "RESULTS->LEVEL_SELECT",
+          "RESULTS->MENU",
+          "RESEARCH->MENU",
+          "SETTINGS->MENU",
+          "BESTIARY->MENU",
+          "ACHIEVEMENTS->MENU",
+          "LEVEL_SELECT->EDITOR",
+          "EDITOR->LEVEL_SELECT",
+          "EDITOR->GAME"
+        ],
+        "unvisited_states": [
+          "MENU",
+          "LEVEL_SELECT",
+          "GAME",
+          "RESULTS",
+          "RESEARCH",
+          "SETTINGS",
+          "BESTIARY",
+          "ACHIEVEMENTS",
+          "EDITOR"
+        ]
+      },
+      "Tower": {
+        "unexercised_transitions": [
+          "ACTIVE->INACTIVE_NO_BATTERY",
+          "INACTIVE_NO_BATTERY->ACTIVE",
+          "ACTIVE->BUFFED",
+          "BUFFED->ACTIVE",
+          "BUFFED->DEBUFFED",
+          "DEBUFFED->BUFFED",
+          "DEBUFFED->INACTIVE_NO_BATTERY",
+          "BUFFED->INACTIVE_NO_BATTERY",
+          "INACTIVE_NO_BATTERY->BUFFED",
+          "INACTIVE_NO_BATTERY->DEBUFFED"
+        ],
+        "unvisited_states": [
+          "INACTIVE_NO_BATTERY",
+          "BUFFED"
+        ]
+      },
+      "UI": {
+        "unexercised_transitions": [
+          "IDLE->TOWER_SELECTED",
+          "TOWER_SELECTED->IDLE",
+          "IDLE->TOWER_INSPECTED",
+          "TOWER_INSPECTED->IDLE",
+          "IDLE->PAUSED",
+          "PAUSED->IDLE",
+          "TOWER_SELECTED->PAUSED",
+          "PAUSED->TOWER_SELECTED",
+          "IDLE->DEFEAT_PROMPT",
+          "TOWER_SELECTED->DEFEAT_PROMPT",
+          "TOWER_INSPECTED->DEFEAT_PROMPT"
+        ],
+        "unvisited_states": [
+          "IDLE",
+          "TOWER_SELECTED",
+          "TOWER_INSPECTED",
+          "PAUSED",
+          "DEFEAT_PROMPT"
+        ]
+      },
+      "WaveSpawner": {
+        "unexercised_transitions": [
+          "SPAWNING->WAVE_CLEAR",
+          "WAVE_CLEAR->WAITING",
+          "WAVE_CLEAR->ALL_DONE"
+        ],
+        "unvisited_states": [
+          "WAVE_CLEAR"
+        ]
+      }
+    },
+    "layers": {
+      "Audio": {
+        "states_pct": 0,
+        "states_total": 8,
+        "states_visited": 0,
+        "transitions_exercised": 0,
+        "transitions_pct": 0,
+        "transitions_total": 19,
+        "unexercised_transitions": [
+          "SILENT->MENU",
+          "MENU->PREP",
+          "MENU->SILENT",
+          "PREP->COMBAT_LOW",
+          "PREP->MENU",
+          "COMBAT_LOW->COMBAT_HIGH",
+          "COMBAT_LOW->PREP",
+          "COMBAT_HIGH->COMBAT_LOW",
+          "COMBAT_HIGH->BOSS",
+          "COMBAT_LOW->VICTORY",
+          "COMBAT_HIGH->VICTORY",
+          "COMBAT_LOW->DEFEAT",
+          "COMBAT_HIGH->DEFEAT",
+          "BOSS->VICTORY",
+          "BOSS->DEFEAT",
+          "VICTORY->MENU",
+          "VICTORY->SILENT",
+          "DEFEAT->MENU",
+          "DEFEAT->SILENT"
+        ],
+        "unvisited_states": [
+          "SILENT",
+          "MENU",
+          "PREP",
+          "COMBAT_LOW",
+          "COMBAT_HIGH",
+          "BOSS",
+          "VICTORY",
+          "DEFEAT"
+        ]
+      },
+      "Enemy": {
+        "states_pct": 28.5714285714286,
+        "states_total": 7,
+        "states_visited": 2,
+        "transitions_exercised": 1,
+        "transitions_pct": 6.25,
+        "transitions_total": 16,
+        "unexercised_transitions": [
+          "ALIVE->FROZEN",
+          "FROZEN->ALIVE",
+          "ALIVE->SHIELDED",
+          "SHIELDED->ALIVE",
+          "ALIVE->PHASE_SHIFTED",
+          "PHASE_SHIFTED->ALIVE",
+          "ALIVE->DEAD",
+          "FROZEN->DEAD",
+          "SHIELDED->DEAD",
+          "MUTATED->DEAD",
+          "ALIVE->BREACHED",
+          "FROZEN->BREACHED",
+          "SHIELDED->BREACHED",
+          "MUTATED->BREACHED",
+          "PHASE_SHIFTED->BREACHED"
+        ],
+        "unvisited_states": [
+          "FROZEN",
+          "SHIELDED",
+          "PHASE_SHIFTED",
+          "DEAD",
+          "BREACHED"
+        ]
+      },
+      "GamePhase": {
+        "states_pct": 75,
+        "states_total": 4,
+        "states_visited": 3,
+        "transitions_exercised": 2,
+        "transitions_pct": 66.6666666666667,
+        "transitions_total": 3,
+        "unexercised_transitions": [
+          "PLAYING->LOST"
+        ],
+        "unvisited_states": [
+          "LOST"
+        ]
+      },
+      "Scene": {
+        "states_pct": 0,
+        "states_total": 9,
+        "states_visited": 0,
+        "transitions_exercised": 0,
+        "transitions_pct": 0,
+        "transitions_total": 18,
+        "unexercised_transitions": [
+          "MENU->LEVEL_SELECT",
+          "MENU->RESEARCH",
+          "MENU->SETTINGS",
+          "MENU->BESTIARY",
+          "MENU->ACHIEVEMENTS",
+          "LEVEL_SELECT->MENU",
+          "LEVEL_SELECT->GAME",
+          "GAME->RESULTS",
+          "GAME->MENU",
+          "RESULTS->LEVEL_SELECT",
+          "RESULTS->MENU",
+          "RESEARCH->MENU",
+          "SETTINGS->MENU",
+          "BESTIARY->MENU",
+          "ACHIEVEMENTS->MENU",
+          "LEVEL_SELECT->EDITOR",
+          "EDITOR->LEVEL_SELECT",
+          "EDITOR->GAME"
+        ],
+        "unvisited_states": [
+          "MENU",
+          "LEVEL_SELECT",
+          "GAME",
+          "RESULTS",
+          "RESEARCH",
+          "SETTINGS",
+          "BESTIARY",
+          "ACHIEVEMENTS",
+          "EDITOR"
+        ]
+      },
+      "Tower": {
+        "states_pct": 50,
+        "states_total": 4,
+        "states_visited": 2,
+        "transitions_exercised": 2,
+        "transitions_pct": 16.6666666666667,
+        "transitions_total": 12,
+        "unexercised_transitions": [
+          "ACTIVE->INACTIVE_NO_BATTERY",
+          "INACTIVE_NO_BATTERY->ACTIVE",
+          "ACTIVE->BUFFED",
+          "BUFFED->ACTIVE",
+          "BUFFED->DEBUFFED",
+          "DEBUFFED->BUFFED",
+          "DEBUFFED->INACTIVE_NO_BATTERY",
+          "BUFFED->INACTIVE_NO_BATTERY",
+          "INACTIVE_NO_BATTERY->BUFFED",
+          "INACTIVE_NO_BATTERY->DEBUFFED"
+        ],
+        "unvisited_states": [
+          "INACTIVE_NO_BATTERY",
+          "BUFFED"
+        ]
+      },
+      "UI": {
+        "states_pct": 0,
+        "states_total": 5,
+        "states_visited": 0,
+        "transitions_exercised": 0,
+        "transitions_pct": 0,
+        "transitions_total": 11,
+        "unexercised_transitions": [
+          "IDLE->TOWER_SELECTED",
+          "TOWER_SELECTED->IDLE",
+          "IDLE->TOWER_INSPECTED",
+          "TOWER_INSPECTED->IDLE",
+          "IDLE->PAUSED",
+          "PAUSED->IDLE",
+          "TOWER_SELECTED->PAUSED",
+          "PAUSED->TOWER_SELECTED",
+          "IDLE->DEFEAT_PROMPT",
+          "TOWER_SELECTED->DEFEAT_PROMPT",
+          "TOWER_INSPECTED->DEFEAT_PROMPT"
+        ],
+        "unvisited_states": [
+          "IDLE",
+          "TOWER_SELECTED",
+          "TOWER_INSPECTED",
+          "PAUSED",
+          "DEFEAT_PROMPT"
+        ]
+      },
+      "WaveSpawner": {
+        "states_pct": 75,
+        "states_total": 4,
+        "states_visited": 3,
+        "transitions_exercised": 3,
+        "transitions_pct": 50,
+        "transitions_total": 6,
+        "unexercised_transitions": [
+          "SPAWNING->WAVE_CLEAR",
+          "WAVE_CLEAR->WAITING",
+          "WAVE_CLEAR->ALL_DONE"
+        ],
+        "unvisited_states": [
+          "WAVE_CLEAR"
+        ]
+      }
+    },
+    "run_count": 1
+  },
+  "run_count": 1,
+  "state_visits": [
+    {
+
+    },
+    {
+      "0": 52,
+      "1": 1534,
+      "2": 1
+    },
+    {
+
+    },
+    {
+      "0": 371,
+      "1": 1214,
+      "3": 2
+    },
+    {
+      "0": 4763,
+      "3": 175
+    },
+    {
+      "0": 10457,
+      "3": 180
+    },
+    {
+
+    }
+  ],
+  "timestamp": "2026-03-19T05:28:59",
+  "transition_visits": [
+    {
+
+    },
+    {
+      "0_1": 1,
+      "1_2": 1
+    },
+    {
+
+    },
+    {
+      "0_1": 5,
+      "1_0": 4,
+      "1_3": 1
+    },
+    {
+      "0_3": 3
+    },
+    {
+      "0_3": 2,
+      "3_0": 2
+    },
+    {
+
+    }
+  ]
+}

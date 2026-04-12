@@ -134,43 +134,91 @@ def make_powerdown_frames(base_img, frame_count):
     return frames
 
 
+def _has_pixellab_anim(tower_dir, tier_prefix, anim_name):
+    """Check if PixelLab-sourced frames exist for this animation.
+
+    PixelLab frames are identified by the presence of a {tier}_base.png file
+    (created by integrate_characters.py) and existing animation frames that
+    were written before the most recent derive_animations run.
+    """
+    base_sprite = os.path.join(tower_dir, f"{tier_prefix}_base.png")
+    if not os.path.exists(base_sprite):
+        return False
+    # Check if actual animation frames exist
+    frame_0 = os.path.join(tower_dir, f"{tier_prefix}_{anim_name}_0.png")
+    if not os.path.exists(frame_0):
+        return False
+    # If base sprite exists and is older than or same age as animation frames,
+    # the animation frames came from PixelLab integration
+    base_mtime = os.path.getmtime(base_sprite)
+    frame_mtime = os.path.getmtime(frame_0)
+    return frame_mtime <= base_mtime + 1.0  # 1s tolerance
+
+
 def process_tower_tier(tower_dir, tier_prefix, dry_run, force=False,
                        tower_name=""):
-    """Derive all animation frames for a single tower tier."""
-    base_path = os.path.join(tower_dir, f"{tier_prefix}_idle_0.png")
+    """Derive animation frames for a single tower tier.
+
+    Preserves PixelLab-sourced idle/attack frames when they exist, only
+    generating procedural frames for animations PixelLab didn't provide.
+    Uses {tier}_base.png (original PixelLab base) as the source image when
+    available, falling back to {tier}_idle_0.png.
+    """
+    # Prefer the original PixelLab base sprite as procedural source
+    base_path = os.path.join(tower_dir, f"{tier_prefix}_base.png")
+    if not os.path.exists(base_path):
+        base_path = os.path.join(tower_dir, f"{tier_prefix}_idle_0.png")
     if not os.path.exists(base_path):
         return 0
 
-    # Skip if animations already exist (unless --force)
-    attack_0 = os.path.join(tower_dir, f"{tier_prefix}_attack_0.png")
-    if os.path.exists(attack_0) and not force:
+    # Determine which animations need generation
+    # PixelLab-sourced idle/attack frames are preserved unless --force is used
+    has_pixellab_idle = _has_pixellab_anim(tower_dir, tier_prefix, "idle")
+    has_pixellab_attack = _has_pixellab_anim(tower_dir, tier_prefix, "attack")
+
+    # Skip entirely if all procedural animations already exist (unless --force)
+    placement_0 = os.path.join(tower_dir, f"{tier_prefix}_placement_0.png")
+    if os.path.exists(placement_0) and not force:
         return 0
 
     if dry_run:
+        mechanic = TOWER_MECHANICS.get(tower_name, "PASSIVE_AOE")
+        skip = []
+        if has_pixellab_idle:
+            skip.append("idle")
+        if has_pixellab_attack:
+            skip.append("attack")
+        skip_str = f" (preserving PixelLab: {', '.join(skip)})" if skip else ""
         count = (TOWER_IDLE_FRAMES + TOWER_ATTACK_FRAMES +
                  TOWER_PLACEMENT_FRAMES + TOWER_DESTRUCTION_FRAMES +
                  TOWER_POWERDOWN_FRAMES)
-        mechanic = TOWER_MECHANICS.get(tower_name, "PASSIVE_AOE")
+        if has_pixellab_idle:
+            count -= TOWER_IDLE_FRAMES
+        if has_pixellab_attack:
+            count -= TOWER_ATTACK_FRAMES
         print(f"  [dry-run] Would create {count} frames for "
-              f"{tier_prefix} (mechanic: {mechanic})")
+              f"{tier_prefix} (mechanic: {mechanic}){skip_str}")
         return count
 
     base_img = Image.open(base_path).convert("RGBA")
     glow = extract_glow_color(base_img)
     created = 0
 
-    # Use mechanic-specific attack generator
-    mechanic = TOWER_MECHANICS.get(tower_name, "PASSIVE_AOE")
-    attack_frames = get_attack_frames(
-        base_img, mechanic, glow, TOWER_ATTACK_FRAMES)
+    # Build animation dict — skip PixelLab-sourced animations
+    anims = {}
 
-    anims = {
-        "idle": make_idle_pulse(base_img, TOWER_IDLE_FRAMES, glow),
-        "attack": attack_frames,
-        "placement": make_placement_frames(base_img, TOWER_PLACEMENT_FRAMES),
-        "destruction": make_destruction_frames(base_img, TOWER_DESTRUCTION_FRAMES),
-        "power_down": make_powerdown_frames(base_img, TOWER_POWERDOWN_FRAMES),
-    }
+    if not has_pixellab_idle:
+        anims["idle"] = make_idle_pulse(base_img, TOWER_IDLE_FRAMES, glow)
+
+    if not has_pixellab_attack:
+        mechanic = TOWER_MECHANICS.get(tower_name, "PASSIVE_AOE")
+        anims["attack"] = get_attack_frames(
+            base_img, mechanic, glow, TOWER_ATTACK_FRAMES)
+
+    # These are always procedurally generated (PixelLab doesn't provide them)
+    anims["placement"] = make_placement_frames(base_img, TOWER_PLACEMENT_FRAMES)
+    anims["destruction"] = make_destruction_frames(base_img, TOWER_DESTRUCTION_FRAMES)
+    anims["power_down"] = make_powerdown_frames(base_img, TOWER_POWERDOWN_FRAMES)
 
     for anim_name, frames in anims.items():
         for j, frame in enumerate(frames):

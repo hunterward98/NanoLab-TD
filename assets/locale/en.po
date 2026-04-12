@@ -207,6 +207,9 @@ msgstr "RP: %d"
 msgid "UI_CHAPTER"
 msgstr "Ch.%d: %s"
 
+msgid "UI_CHAPTER_LOCKED"
+msgstr "Ch.%d: %s (Locked)"
+
 #. Results screen
 msgid "UI_LEVEL_COMPLETE"
 msgstr "LEVEL COMPLETE!"
@@ -293,6 +296,21 @@ msgid "SETTINGS_AMBIENT_VOLUME"
 msgstr "Ambient Volume"
 
 #. Settings — display
+msgid "SETTINGS_WINDOW_MODE"
+msgstr "Window Mode"
+
+msgid "SETTINGS_WINDOWED"
+msgstr "Windowed"
+
+msgid "SETTINGS_FULLSCREEN"
+msgstr "Fullscreen"
+
+msgid "SETTINGS_BORDERLESS"
+msgstr "Borderless Fullscreen"
+
+msgid "SETTINGS_WINDOW_SCALE"
+msgstr "Window Scale"
+
 msgid "SETTINGS_TEXT_SCALE"
 msgstr "Text Scale"
 

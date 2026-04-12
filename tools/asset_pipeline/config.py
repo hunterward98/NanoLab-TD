@@ -110,3 +110,34 @@ ENEMY_TIERS = {
     "boss_cordyceps_colossus": 6, "boss_naegleria_devourer": 6,
     "boss_biofilm_leviathan": 6, "boss_patient_zero": 6,
 }
+
+# Tower mechanic mapping (must match TowerMechanic enum in game_systems.gd)
+# Used by derive_attack_animations.py to generate mechanic-specific attack frames
+TOWER_MECHANICS = {
+    "halogen_lamp": "PASSIVE_AOE",
+    "disinfectant_sprayer": "TARGETED_CONE",
+    "centrifuge": "KNOCKBACK_AURA",
+    "microscope_laser": "LOCK_ON_BEAM",
+    "autoclave": "BURST_AOE",
+    "pipette_dropper": "ZONE_DROP",
+    "magnetic_stirrer": "SLOW_AURA",
+    "bunsen_burner": "DIRECTIONAL",
+    "cryogenic_cooler": "SLOW_AURA",
+    "antibody_injector": "DART_SHOOTER",
+    "ph_modulator": "PASSIVE_AOE",
+    "solar_cell_array": "BATTERY_GEN",
+    "uv_c_sterilizer": "PASSIVE_AOE",
+    "phage_deployer": "DEPLOY_SWARM",
+    "sonic_disruptor": "BURST_AOE",
+    "cryo_jet": "DART_SHOOTER",
+    "photocatalytic_oxidizer": "DIRECTIONAL",
+    "enzyme_sprayer": "TARGETED_CONE",
+    "electroporation_array": "CHAIN_LIGHTNING",
+    "containment_drone": "TETHER_BEAM",
+}
+
+# 8 rotation directions for PixelLab character generation
+ROTATION_DIRECTIONS = [
+    "south", "south-west", "west", "north-west",
+    "north", "north-east", "east", "south-east",
+]

@@ -63,8 +63,15 @@ const ENEMY_MOVE_FPS := 6.7
 const ENEMY_DEATH_FPS := 10.0
 const ENEMY_SPECIAL_FPS := 8.3
 
+# 8 rotation directions matching PixelLab output (clockwise from south)
+const ROTATION_DIRS := [
+	"south", "south-west", "west", "north-west",
+	"north", "north-east", "east", "south-east",
+]
+
 var _tower_cache: Dictionary = {}  # "type_tier" -> SpriteFrames
 var _enemy_cache: Dictionary = {}  # "type" -> SpriteFrames
+var _rotation_cache: Dictionary = {}  # "type_tier_dir" -> Texture2D
 
 
 func get_tower_frames(tower_type: int, tier: int) -> SpriteFrames:
@@ -83,6 +90,44 @@ func get_enemy_frames(enemy_type: int) -> SpriteFrames:
 	var frames := _load_enemy_frames(enemy_type)
 	_enemy_cache[key] = frames
 	return frames
+
+
+func get_tower_rotation_texture(tower_type: int, tier: int, direction: String) -> Texture2D:
+	"""Load a pre-rendered rotation sprite for the given direction.
+
+	Returns null if the rotation sprite doesn't exist."""
+	var key := "%d_%d_%s" % [tower_type, tier, direction]
+	if _rotation_cache.has(key):
+		return _rotation_cache[key]
+
+	if tower_type < 0 or tower_type >= TOWER_DIRS.size():
+		return null
+	var dir_name: String = TOWER_DIRS[tower_type]
+	var tier_prefix: String = TIER_PREFIXES[mini(tier, TIER_PREFIXES.size() - 1)]
+	var path := "res://assets/sprites/towers/%s/%s_rotate_%s.png" % [dir_name, tier_prefix, direction]
+
+	if ResourceLoader.exists(path):
+		var tex: Texture2D = load(path)
+		_rotation_cache[key] = tex
+		return tex
+
+	_rotation_cache[key] = null
+	return null
+
+
+func get_nearest_rotation_texture(tower_type: int, tier: int, angle_rad: float) -> Texture2D:
+	"""Get the rotation texture closest to the given angle (radians, 0=east, CCW).
+
+	Snaps to the nearest of 8 pre-rendered directions."""
+	# Convert angle to direction index (0=south, clockwise)
+	# Game angle: 0=east, PI/2=south in Godot's coordinate system
+	var deg := fmod(rad_to_deg(angle_rad) + 360.0, 360.0)
+	# Map degrees to 8 directions: south=180, south-west=225, west=270, etc.
+	# Offset so south (180 deg) maps to index 0
+	var adjusted := fmod(deg + 90.0 + 22.5, 360.0)
+	var idx := int(adjusted / 45.0) % ROTATION_DIRS.size()
+	var direction: String = ROTATION_DIRS[idx]
+	return get_tower_rotation_texture(tower_type, tier, direction)
 
 
 func _load_tower_frames(tower_type: int, tier: int) -> SpriteFrames:

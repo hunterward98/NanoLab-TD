@@ -6,8 +6,8 @@ extends Control
 const _AchievementDef := preload("res://scripts/data/achievement_def.gd")
 
 const BG_COLOR := Color8(15, 18, 25)
-const BADGE_SIZE := Vector2(200, 90)
-const BADGE_SPACING := 10
+const BADGE_SIZE := Vector2(100, 45)
+const BADGE_SPACING := 5
 const COLUMNS := 5
 const CATEGORY_NAMES := [
 	"UI_ACH_PROGRESSION", "UI_ACH_RESEARCH", "UI_ACH_GAMEPLAY",
@@ -49,8 +49,8 @@ func _build_ui() -> void:
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	title.add_theme_font_size_override("font_size", 24)
 	title.add_theme_color_override("font_color", Color8(200, 220, 255))
-	title.position = Vector2(0, 10)
-	title.size = Vector2(1280, 36)
+	title.position = Vector2(0, 5)
+	title.size = Vector2(640, 18)
 	add_child(title)
 
 	# Stats
@@ -59,10 +59,10 @@ func _build_ui() -> void:
 	var total: int = AchievementManager.get_count()
 	stats.text = tr("UI_ACH_PROGRESS") % [unlocked, total]
 	stats.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	stats.add_theme_font_size_override("font_size", 14)
+	stats.add_theme_font_size_override("font_size", 12)
 	stats.add_theme_color_override("font_color", Color8(100, 200, 255))
-	stats.position = Vector2(0, 42)
-	stats.size = Vector2(1280, 20)
+	stats.position = Vector2(0, 21)
+	stats.size = Vector2(640, 10)
 	stats.name = "StatsLabel"
 	add_child(stats)
 
@@ -74,7 +74,7 @@ func _build_ui() -> void:
 	_back_btn.text = tr("UI_BACK")
 	_back_btn.position = Vector2(20, 10)
 	_back_btn.custom_minimum_size = Vector2(80, 30)
-	_back_btn.add_theme_font_size_override("font_size", 14)
+	_back_btn.add_theme_font_size_override("font_size", 30)
 	_back_btn.pressed.connect(_on_back)
 	add_child(_back_btn)
 
@@ -114,8 +114,9 @@ func _make_filter_button(text: String, filter_val: int) -> Button:
 	var btn := Button.new()
 	btn.text = text
 	btn.custom_minimum_size = Vector2(100, 28)
-	btn.add_theme_font_size_override("font_size", 12)
+	btn.add_theme_font_size_override("font_size", 24)
 	btn.pressed.connect(_on_filter.bind(filter_val))
+
 	return btn
 
 
@@ -168,8 +169,9 @@ func _create_badge(idx: int, d: Resource) -> PanelContainer:
 	var title := Label.new()
 	title.text = tr(d.title_key)
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	title.add_theme_font_size_override("font_size", 12)
-	var title_col := Color8(255, 220, 80) if unlocked else Color8(120, 120, 140)
+	title.add_theme_font_size_override("font_size", 24)
+	var title_col
+ := Color8(255, 220, 80) if unlocked else Color8(120, 120, 140)
 	title.add_theme_color_override("font_color", title_col)
 	title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	vbox.add_child(title)
@@ -178,7 +180,7 @@ func _create_badge(idx: int, d: Resource) -> PanelContainer:
 	var desc := Label.new()
 	desc.text = tr(d.desc_key)
 	desc.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	desc.add_theme_font_size_override("font_size", 10)
+	desc.add_theme_font_size_override("font_size", 18)
 	var desc_col := Color8(180, 180, 200) if unlocked else Color8(90, 90, 110)
 	desc.add_theme_color_override("font_color", desc_col)
 	desc.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -191,7 +193,7 @@ func _create_badge(idx: int, d: Resource) -> PanelContainer:
 		var rp_lbl := Label.new()
 		rp_lbl.text = "+%d RP" % d.rp_reward
 		rp_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		rp_lbl.add_theme_font_size_override("font_size", 10)
+		rp_lbl.add_theme_font_size_override("font_size", 18)
 		rp_lbl.add_theme_color_override("font_color", Color8(100, 200, 255))
 		vbox.add_child(rp_lbl)
 
@@ -211,7 +213,8 @@ func _add_progress_bar(parent: VBoxContainer, idx: int, d: Resource) -> void:
 	var lbl := Label.new()
 	lbl.text = "%d / %d" % [mini(progress, target), target]
 	lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	lbl.add_theme_font_size_override("font_size", 9)
+	lbl.add_theme_font_size_override("font_size", 18)
+
 	lbl.add_theme_color_override("font_color", Color8(140, 140, 160))
 	parent.add_child(lbl)
 

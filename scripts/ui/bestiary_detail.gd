@@ -52,24 +52,24 @@ func _build_header_section() -> void:
 	var name_col := VBoxContainer.new()
 	name_col.add_theme_constant_override("separation", 2)
 	header.add_child(name_col)
-	_name_label = _make_label("", 20, HEADER_COLOR)
+	_name_label = _make_label("", 40, HEADER_COLOR)
 	name_col.add_child(_name_label)
-	_tier_label = _make_label("", 14, MUTED_COLOR)
+	_tier_label = _make_label("", 28, MUTED_COLOR)
 	name_col.add_child(_tier_label)
-	_boss_status_label = _make_label("", 14, BOSS_COLOR)
+	_boss_status_label = _make_label("", 28, BOSS_COLOR)
 	name_col.add_child(_boss_status_label)
 
 
 func _build_stats_section() -> void:
 	var sep := HSeparator.new()
 	_content.add_child(sep)
-	_stats_label = _make_label("", 14, VALUE_COLOR)
+	_stats_label = _make_label("", 28, VALUE_COLOR)
 	_content.add_child(_stats_label)
-	_weakness_label = _make_label("", 14, VALUE_COLOR)
+	_weakness_label = _make_label("", 28, VALUE_COLOR)
 	_content.add_child(_weakness_label)
-	_resistance_label = _make_label("", 14, VALUE_COLOR)
+	_resistance_label = _make_label("", 28, VALUE_COLOR)
 	_content.add_child(_resistance_label)
-	_abilities_label = _make_label("", 14, VALUE_COLOR)
+	_abilities_label = _make_label("", 28, VALUE_COLOR)
 	_abilities_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_content.add_child(_abilities_label)
 
@@ -77,7 +77,7 @@ func _build_stats_section() -> void:
 func _build_flavor_section() -> void:
 	var sep2 := HSeparator.new()
 	_content.add_child(sep2)
-	_flavor_label = _make_label("", 14, MUTED_COLOR)
+	_flavor_label = _make_label("", 28, MUTED_COLOR)
 	_flavor_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_content.add_child(_flavor_label)
 
@@ -85,7 +85,7 @@ func _build_flavor_section() -> void:
 func _build_tracking_section() -> void:
 	var sep3 := HSeparator.new()
 	_content.add_child(sep3)
-	_defeat_label = _make_label("", 14, LABEL_COLOR)
+	_defeat_label = _make_label("", 28, LABEL_COLOR)
 	_content.add_child(_defeat_label)
 
 

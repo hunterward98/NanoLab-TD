@@ -7,9 +7,12 @@ const FREE_LEVEL_CAP := 10
 const FREE_CHAPTER_CAP := 1
 
 signal purchase_completed(success: bool)
+signal premium_state_changed
 
 ## Whether the player has the full game unlocked.
 var is_premium: bool = false
+## Session-only flag — true when debug build auto-granted premium.
+var dev_override_premium: bool = false
 ## True when running on Steam (paid app — always premium).
 var is_steam: bool = false
 ## True when running on Android or iOS.
@@ -18,6 +21,9 @@ var is_mobile: bool = false
 func _ready() -> void:
 	_detect_platform()
 	_load_premium_state()
+	if OS.is_debug_build() and not is_premium:
+		is_premium = true
+		dev_override_premium = true
 
 func _detect_platform() -> void:
 	# OS.has_feature("steam") would be set by Steamworks GDExtension.
@@ -81,12 +87,19 @@ func _stub_purchase() -> void:
 	else:
 		purchase_completed.emit(false)
 
+## Toggle premium state for dev testing. Debug builds only.
+func toggle_dev_premium() -> void:
+	is_premium = not is_premium
+	dev_override_premium = is_premium
+	premium_state_changed.emit()
+
 func _on_purchase_success() -> void:
 	is_premium = true
 	if SaveManager.save:
 		SaveManager.save.is_premium = true
 		SaveManager.save_progress()
 	purchase_completed.emit(true)
+	premium_state_changed.emit()
 
 func _on_purchase_failed() -> void:
 	purchase_completed.emit(false)

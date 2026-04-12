@@ -50,7 +50,7 @@ func _build_ui() -> void:
 	var font := load("res://assets/fonts/m3x6.ttf") as Font
 	if font:
 		_label.add_theme_font_override("font", font)
-		_label.add_theme_font_size_override("font_size", 24)
+		_label.add_theme_font_size_override("font_size", 48)
 	_label.add_theme_color_override("font_color", Color(0.0, 1.0, 0.0))
 	_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
 	_label.vertical_alignment = VERTICAL_ALIGNMENT_TOP

@@ -4,16 +4,16 @@ extends Control
 
 const BG_COLOR := Color8(18, 20, 28)
 const COLS := 5
-const BTN_W := 100.0
-const BTN_H := 80.0
-const GAP := 15.0
-const START_X := 60.0
-const START_Y := 120.0
-const TAB_W := 180.0
-const TAB_H := 30.0
-const TAB_Y := 50.0
-const STAR_FILLED := Color8(255, 220, 50)
-const STAR_EMPTY := Color8(50, 50, 55)
+const BTN_W := 50.0
+const BTN_H := 40.0
+const GAP := 8.0
+const START_X := 30.0
+const START_Y := 60.0
+const TAB_W := 90.0
+const TAB_H := 15.0
+const TAB_Y := 25.0
+const STAR_FILLED_TEX := preload("res://assets/sprites/ui/icon_star_filled.png")
+const STAR_EMPTY_TEX := preload("res://assets/sprites/ui/icon_star_empty.png")
 
 var selected_chapter: int = 0
 var _chapter_tabs: Array[Button] = []
@@ -25,6 +25,7 @@ var _back_button: Button
 func _ready() -> void:
 	_build_ui()
 	_refresh()
+	StoreManager.premium_state_changed.connect(_refresh)
 
 
 func _build_ui() -> void:
@@ -37,45 +38,44 @@ func _build_ui() -> void:
 	# Title
 	var title := Label.new()
 	title.text = tr("UI_SELECT_LEVEL")
-	title.add_theme_font_size_override("font_size", 28)
+	title.add_theme_font_size_override("font_size", 30)
 	title.add_theme_color_override("font_color", Color8(200, 200, 220))
-	title.position = Vector2(20, 10)
+	title.position = Vector2(10, 5)
 	add_child(title)
 
 	# RP display
 	_rp_label = Label.new()
-	_rp_label.add_theme_font_size_override("font_size", 16)
+	_rp_label.add_theme_font_size_override("font_size", 18)
 	_rp_label.add_theme_color_override("font_color", Color8(100, 200, 255))
-	_rp_label.position = Vector2(1160, 14)
-	_rp_label.size = Vector2(120, 24)
+	_rp_label.position = Vector2(580, 7)
+	_rp_label.size = Vector2(60, 12)
 	add_child(_rp_label)
 
-	# Chapter tabs
-	var chapters: Array = GameData.chapters
-	for c in chapters.size():
-		var tab := Button.new()
-		tab.text = tr("UI_CHAPTER") % [c + 1, chapters[c].name]
-		tab.custom_minimum_size = Vector2(TAB_W, TAB_H)
-		tab.position = Vector2(20 + c * (TAB_W + 10), TAB_Y)
-		tab.add_theme_font_size_override("font_size", 14)
-		tab.pressed.connect(_on_chapter_selected.bind(c))
-		add_child(tab)
-		_chapter_tabs.append(tab)
-
-	# Level grid (custom draw)
+	# Level grid (custom draw) — added before tabs so tabs sit on top for input
 	_level_grid = Control.new()
-	_level_grid.set_anchors_preset(PRESET_FULL_RECT)
+	_level_grid.size = Vector2(640, 360)
 	_level_grid.mouse_filter = Control.MOUSE_FILTER_STOP
 	_level_grid.gui_input.connect(_on_grid_input)
 	_level_grid.draw.connect(_draw_levels)
 	add_child(_level_grid)
 
+	# Chapter tabs
+	var chapters: Array = GameData.chapters
+	for c in chapters.size():
+		var tab := Button.new()
+		tab.custom_minimum_size = Vector2(TAB_W, TAB_H)
+		tab.position = Vector2(10 + c * (TAB_W + 5), TAB_Y)
+		tab.add_theme_font_size_override("font_size", 12)
+		tab.pressed.connect(_on_chapter_selected.bind(c))
+		add_child(tab)
+		_chapter_tabs.append(tab)
+
 	# Back button
 	_back_button = Button.new()
 	_back_button.text = tr("UI_BACK")
-	_back_button.custom_minimum_size = Vector2(100, 35)
-	_back_button.position = Vector2(20, 670)
-	_back_button.add_theme_font_size_override("font_size", 16)
+	_back_button.custom_minimum_size = Vector2(50, 18)
+	_back_button.position = Vector2(10, 335)
+	_back_button.add_theme_font_size_override("font_size", 18)
 	var btn_style := StyleBoxFlat.new()
 	btn_style.bg_color = Color8(35, 38, 48)
 	btn_style.border_color = Color8(70, 80, 100)
@@ -99,22 +99,42 @@ func _refresh() -> void:
 
 
 func _update_tab_styles() -> void:
+	var chapters: Array = GameData.chapters
 	for i in _chapter_tabs.size():
 		var tab := _chapter_tabs[i]
-		var is_sel := (i == selected_chapter)
+		var available := StoreManager.is_chapter_available(i)
+		var is_sel := (i == selected_chapter) and available
+
+		# Update tab text (may change when premium state toggles)
+		if available:
+			tab.text = tr("UI_CHAPTER") % [i + 1, chapters[i].name]
+		else:
+			tab.text = tr("UI_CHAPTER_LOCKED") % [i + 1, chapters[i].name]
+		# Keep enabled so pressed signal fires (triggers premium prompt for locked tabs)
+		tab.disabled = false
+
 		var normal := StyleBoxFlat.new()
-		normal.bg_color = Color8(50, 60, 80) if is_sel else Color8(28, 30, 38)
-		normal.border_color = Color8(100, 120, 180) if is_sel else Color8(50, 55, 65)
+		if not available:
+			normal.bg_color = Color8(20, 20, 25)
+			normal.border_color = Color8(35, 35, 40)
+		elif is_sel:
+			normal.bg_color = Color8(50, 60, 80)
+			normal.border_color = Color8(100, 120, 180)
+		else:
+			normal.bg_color = Color8(28, 30, 38)
+			normal.border_color = Color8(50, 55, 65)
 		normal.set_border_width_all(1)
 		tab.add_theme_stylebox_override("normal", normal)
 		var hover := StyleBoxFlat.new()
-		hover.bg_color = Color8(50, 60, 80) if is_sel else Color8(40, 45, 60)
+		hover.bg_color = normal.bg_color if not available else (
+			Color8(50, 60, 80) if is_sel else Color8(40, 45, 60))
 		hover.border_color = normal.border_color
 		hover.set_border_width_all(1)
 		tab.add_theme_stylebox_override("hover", hover)
 		tab.add_theme_stylebox_override("pressed", hover)
 		tab.add_theme_color_override("font_color",
-			Color8(220, 220, 255) if is_sel else Color8(130, 130, 150))
+			Color8(60, 60, 70) if not available else (
+			Color8(220, 220, 255) if is_sel else Color8(130, 130, 150)))
 
 
 func _draw_levels() -> void:
@@ -130,7 +150,8 @@ func _draw_levels() -> void:
 		var by := START_Y + row * (BTN_H + GAP)
 		var rect := Rect2(bx, by, BTN_W, BTN_H)
 
-		var unlocked := lvl <= SaveManager.save.highest_level_unlocked
+		var unlocked := lvl <= SaveManager.save.highest_level_unlocked \
+			and StoreManager.is_level_available(lvl)
 		var stars: int = SaveManager.save.level_stars[lvl - 1]
 
 		# Background
@@ -141,17 +162,17 @@ func _draw_levels() -> void:
 
 		# Level number
 		var num_color := Color8(200, 200, 220) if unlocked else Color8(60, 60, 70)
-		_draw_text_on(_level_grid, str(lvl), Vector2(bx + 10, by + 8), 20, num_color)
+		_draw_text_on(_level_grid, str(lvl), Vector2(bx + 5, by + 4), 18, num_color)
 
 		# Stars or LOCKED
 		if unlocked:
 			for s in 3:
-				var sx := bx + 15 + s * 22.0
-				var sy := by + 50.0
-				var sc := STAR_FILLED if s < stars else STAR_EMPTY
-				_level_grid.draw_rect(Rect2(sx, sy, 16, 16), sc)
+				var sx := bx + 8 + s * 11.0
+				var sy := by + 25.0
+				var tex := STAR_FILLED_TEX if s < stars else STAR_EMPTY_TEX
+				_level_grid.draw_texture_rect(tex, Rect2(sx, sy, 8, 8), false)
 		else:
-			_draw_text_on(_level_grid, tr("UI_LOCKED"), Vector2(bx + 15, by + 50), 14,
+			_draw_text_on(_level_grid, tr("UI_LOCKED"), Vector2(bx + 8, by + 25), 12,
 				Color8(60, 60, 70))
 
 
@@ -173,18 +194,28 @@ func _on_grid_input(event: InputEvent) -> void:
 			var bx: float = START_X + col * (BTN_W + GAP)
 			var by: float = START_Y + row * (BTN_H + GAP)
 			if Rect2(bx, by, BTN_W, BTN_H).has_point(mpos):
-				if lvl <= SaveManager.save.highest_level_unlocked:
+				if not StoreManager.is_level_available(lvl):
+					_show_premium_prompt()
+				elif lvl <= SaveManager.save.highest_level_unlocked:
 					_start_level(lvl)
 				return
 
 
 func _on_chapter_selected(chapter: int) -> void:
+	if not StoreManager.is_chapter_available(chapter):
+		_show_premium_prompt()
+		return
 	selected_chapter = chapter
 	_refresh()
 
 
 func _on_back_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/menu/menu.tscn")
+
+
+func _show_premium_prompt() -> void:
+	# Stub — triggers purchase flow. Debug builds auto-succeed via StoreManager.
+	StoreManager.purchase_premium()
 
 
 func _start_level(level_num: int) -> void:

@@ -26,8 +26,8 @@ const GAME_CENTER_X: float = GAME_AREA_X + GAME_AREA_W / 2.0  # 520
 const GAME_CENTER_Y: float = GAME_AREA_Y + GAME_AREA_H / 2.0  # 380
 
 # Viewport dimensions (game area only, excluding panel)
-const VIEW_W := 1040.0
-const VIEW_H := 720.0
+const VIEW_W := 520.0
+const VIEW_H := 360.0
 
 # --- State ---
 var _target_zoom: float = 1.0

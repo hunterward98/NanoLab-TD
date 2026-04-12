@@ -16,8 +16,8 @@ const TAB_WIDTH := 200.0
 const CONTENT_X := 220.0
 const CONTENT_W := 800.0
 const ROW_H := 50.0
-const FONT_SIZE := 16
-const TITLE_FONT_SIZE := 28
+const FONT_SIZE := 30
+const TITLE_FONT_SIZE := 54
 
 var _tab_buttons: Array[Button] = []
 var _tab_panels: Array[Control] = []
@@ -117,9 +117,18 @@ func _on_audio_slider(value: float, index: int) -> void:
 
 # --- Display Tab ---
 
+var _window_scale_dropdown: OptionButton
+
+
 func _build_display_tab() -> void:
 	var panel := _create_tab_panel()
 	var y := 10.0
+	# Window Mode dropdown
+	_add_window_mode_dropdown(panel, y)
+	y += ROW_H + 15
+	# Window Scale dropdown (only visible in windowed mode)
+	_add_window_scale_dropdown(panel, y)
+	y += ROW_H + 15
 	# Text Scale slider (1.0 - 2.0)
 	_add_slider_row(panel, y, tr("SETTINGS_TEXT_SCALE"),
 		SaveManager.settings.text_scale, 1.0, 2.0, 0.1,
@@ -147,6 +156,71 @@ func _on_screen_shake_changed(toggled_on: bool) -> void:
 
 func _on_show_fps_changed(toggled_on: bool) -> void:
 	SaveManager.settings.show_fps = toggled_on
+	SaveManager.save_settings()
+
+
+func _add_window_mode_dropdown(panel: Control, y: float) -> void:
+	var lbl := Label.new()
+	lbl.text = tr("SETTINGS_WINDOW_MODE")
+	lbl.add_theme_font_size_override("font_size", FONT_SIZE)
+	lbl.add_theme_color_override("font_color", LABEL_COLOR)
+	lbl.position = Vector2(20, y + 8)
+	panel.add_child(lbl)
+
+	var opt := OptionButton.new()
+	opt.add_item(tr("SETTINGS_WINDOWED"), 0)
+	opt.add_item(tr("SETTINGS_FULLSCREEN"), 1)
+	opt.add_item(tr("SETTINGS_BORDERLESS"), 2)
+	opt.position = Vector2(320, y + 4)
+	opt.custom_minimum_size = Vector2(200, 32)
+	opt.add_theme_font_size_override("font_size", FONT_SIZE)
+	for i in opt.item_count:
+		if opt.get_item_id(i) == SaveManager.settings.window_mode:
+			opt.select(i)
+			break
+	opt.item_selected.connect(_on_window_mode_selected.bind(opt))
+	panel.add_child(opt)
+
+
+func _add_window_scale_dropdown(panel: Control, y: float) -> void:
+	var lbl := Label.new()
+	lbl.text = tr("SETTINGS_WINDOW_SCALE")
+	lbl.add_theme_font_size_override("font_size", FONT_SIZE)
+	lbl.add_theme_color_override("font_color", LABEL_COLOR)
+	lbl.position = Vector2(20, y + 8)
+	panel.add_child(lbl)
+
+	_window_scale_dropdown = OptionButton.new()
+	_window_scale_dropdown.add_item("1x (640x360)", 1)
+	_window_scale_dropdown.add_item("2x (1280x720)", 2)
+	_window_scale_dropdown.add_item("3x (1920x1080)", 3)
+	_window_scale_dropdown.position = Vector2(320, y + 4)
+	_window_scale_dropdown.custom_minimum_size = Vector2(200, 32)
+	_window_scale_dropdown.add_theme_font_size_override("font_size", FONT_SIZE)
+	for i in _window_scale_dropdown.item_count:
+		if _window_scale_dropdown.get_item_id(i) == SaveManager.settings.window_scale:
+			_window_scale_dropdown.select(i)
+			break
+	_window_scale_dropdown.item_selected.connect(_on_window_scale_selected)
+	_window_scale_dropdown.visible = (SaveManager.settings.window_mode == 0)
+	panel.add_child(_window_scale_dropdown)
+
+
+func _on_window_mode_selected(index: int, opt: OptionButton) -> void:
+	var mode := opt.get_item_id(index)
+	SaveManager.settings.window_mode = mode
+	DisplayManager.set_window_mode(mode)
+	if mode == 0:
+		DisplayManager.set_window_scale(SaveManager.settings.window_scale)
+	if _window_scale_dropdown:
+		_window_scale_dropdown.visible = (mode == 0)
+	SaveManager.save_settings()
+
+
+func _on_window_scale_selected(index: int) -> void:
+	var scale := _window_scale_dropdown.get_item_id(index)
+	SaveManager.settings.window_scale = scale
+	DisplayManager.set_window_scale(scale)
 	SaveManager.save_settings()
 
 

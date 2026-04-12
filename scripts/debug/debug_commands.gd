@@ -23,6 +23,7 @@ func _unhandled_key_input(event: InputEvent) -> void:
 		KEY_F5: _toggle_invincible()
 		KEY_F6: _toggle_unlock_towers()
 		KEY_F7: _toggle_unlock_abilities()
+		KEY_F8: _toggle_premium()
 		KEY_F9: _toggle_unlock_research()
 		KEY_F10: _save_screenshot()
 		KEY_F11: _toggle_slow_motion()
@@ -102,6 +103,10 @@ func _toggle_unlock_abilities() -> void:
 		for i in save.ability_unlocked.size():
 			save.ability_unlocked[i] = true
 	_log_cmd("All abilities %s" % ("UNLOCKED" if _all_abilities_unlocked else "RESTORED (restart level)"))
+
+func _toggle_premium() -> void:
+	StoreManager.toggle_dev_premium()
+	_log_cmd("Premium %s (dev override)" % ("ON" if StoreManager.is_premium else "OFF"))
 
 func _toggle_unlock_research() -> void:
 	_all_research_unlocked = not _all_research_unlocked

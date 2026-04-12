@@ -8,8 +8,8 @@ const BG_COLOR := Color8(15, 18, 25)
 const TEXT_COLOR := Color8(200, 210, 230)
 const HEADING_COLOR := Color8(220, 230, 255)
 const ACCENT_COLOR := Color8(80, 150, 255)
-const PANEL_WIDTH := 600
-const PANEL_HEIGHT := 420
+const PANEL_WIDTH := 300
+const PANEL_HEIGHT := 210
 
 var _accept_btn: Button
 var _decline_btn: Button
@@ -39,8 +39,8 @@ func _build_background() -> void:
 
 func _build_panel() -> PanelContainer:
 	var panel := PanelContainer.new()
-	var px: float = (1280.0 - PANEL_WIDTH) / 2.0
-	var py: float = (720.0 - PANEL_HEIGHT) / 2.0
+	var px: float = (640.0 - PANEL_WIDTH) / 2.0
+	var py: float = (360.0 - PANEL_HEIGHT) / 2.0
 	panel.position = Vector2(px, py)
 	panel.size = Vector2(PANEL_WIDTH, PANEL_HEIGHT)
 	var sb := StyleBoxFlat.new()
@@ -62,7 +62,7 @@ func _build_heading(parent: PanelContainer) -> void:
 	var heading := Label.new()
 	heading.text = tr("UI_ANALYTICS_CONSENT")
 	heading.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	heading.add_theme_font_size_override("font_size", 22)
+	heading.add_theme_font_size_override("font_size", 42)
 	heading.add_theme_color_override("font_color", HEADING_COLOR)
 	vbox.add_child(heading)
 
@@ -75,7 +75,7 @@ func _build_description(parent: PanelContainer) -> void:
 	var desc := Label.new()
 	desc.text = tr("UI_ANALYTICS_CONSENT_DESC")
 	desc.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	desc.add_theme_font_size_override("font_size", 14)
+	desc.add_theme_font_size_override("font_size", 30)
 	desc.add_theme_color_override("font_color", TEXT_COLOR)
 	vbox.add_child(desc)
 
@@ -91,14 +91,14 @@ func _build_bullet_list(parent: PanelContainer) -> void:
 		"  - " + tr("UI_CONSENT_ITEM_CRASHES"),
 	])
 	bullets.text = "\n".join(items)
-	bullets.add_theme_font_size_override("font_size", 13)
+	bullets.add_theme_font_size_override("font_size", 24)
 	bullets.add_theme_color_override("font_color", Color8(160, 170, 190))
 	vbox.add_child(bullets)
 
 	var note := Label.new()
 	note.text = tr("UI_CONSENT_NO_PERSONAL")
 	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	note.add_theme_font_size_override("font_size", 13)
+	note.add_theme_font_size_override("font_size", 24)
 	note.add_theme_color_override("font_color", ACCENT_COLOR)
 	vbox.add_child(note)
 
@@ -108,7 +108,7 @@ func _build_privacy_link(parent: PanelContainer) -> void:
 	_privacy_btn = Button.new()
 	_privacy_btn.text = tr("UI_VIEW_PRIVACY_POLICY")
 	_privacy_btn.flat = true
-	_privacy_btn.add_theme_font_size_override("font_size", 12)
+	_privacy_btn.add_theme_font_size_override("font_size", 24)
 	_privacy_btn.add_theme_color_override("font_color", ACCENT_COLOR)
 	_privacy_btn.pressed.connect(_on_privacy_pressed)
 	vbox.add_child(_privacy_btn)
@@ -139,7 +139,7 @@ func _make_button(text: String, bg_color: Color) -> Button:
 	var btn := Button.new()
 	btn.text = text
 	btn.custom_minimum_size = Vector2(160, 40)
-	btn.add_theme_font_size_override("font_size", 16)
+	btn.add_theme_font_size_override("font_size", 30)
 	var sb := StyleBoxFlat.new()
 	sb.bg_color = bg_color
 	sb.set_corner_radius_all(4)

@@ -13,8 +13,16 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = []
 			lv.paths = [[[0,3],[6,3],[6,8],[18,8],[18,13],[25,13]]]
 			lv.waves = [
-				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 5, "interval": 1.5}]},
-				{"delay": 6.0, "groups": [{"type": E.RHINOVIRUS, "count": 8, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 5, "interval": 1.2}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 6, "interval": 1.1}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 6, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 8, "interval": 1.0}, {"type": E.DUST_MITE, "count": 8, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 9, "interval": 0.9}, {"type": E.E_COLI, "count": 6, "interval": 1.1}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 8, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 5, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 11, "interval": 0.8}, {"type": E.DUST_MITE, "count": 11, "interval": 0.8}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 12, "interval": 0.7}, {"type": E.E_COLI, "count": 8, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.RHINOVIRUS, "count": 9, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 7, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 13, "interval": 0.6}, {"type": E.DUST_MITE, "count": 18, "interval": 0.5}, {"type": E.E_COLI, "count": 13, "interval": 0.6}]},
 			]
 		2:
 			lv.id = 2; lv.level_name = "Petri Dish"
@@ -23,9 +31,18 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = []
 			lv.paths = [[[0,8],[7,8],[7,3],[18,3],[18,8],[25,8]]]
 			lv.waves = [
-				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 6, "interval": 1.4}]},
-				{"delay": 5.0, "groups": [{"type": E.E_COLI, "count": 5, "interval": 1.5}]},
-				{"delay": 6.0, "groups": [{"type": E.RHINOVIRUS, "count": 4, "interval": 1.2}, {"type": E.E_COLI, "count": 4, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 5, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 6, "interval": 1.1}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 7, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 8, "interval": 1.0}, {"type": E.DUST_MITE, "count": 8, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 9, "interval": 1.0}, {"type": E.E_COLI, "count": 6, "interval": 1.1}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 8, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 5, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 11, "interval": 0.9}, {"type": E.DUST_MITE, "count": 11, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 12, "interval": 0.8}, {"type": E.E_COLI, "count": 8, "interval": 1.0}]},
+				{"delay": 3.5, "groups": [{"type": E.RHINOVIRUS, "count": 10, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 6, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.E_COLI, "count": 12, "interval": 0.7}, {"type": E.DUST_MITE, "count": 17, "interval": 0.6}, {"type": E.E_COLI, "count": 12, "interval": 0.7}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 13, "interval": 0.7}, {"type": E.E_COLI, "count": 13, "interval": 0.7}, {"type": E.RHINOVIRUS, "count": 18, "interval": 0.6}]},
+				{"delay": 3.0, "groups": [{"type": E.DUST_MITE, "count": 11, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 8, "interval": 0.9}]},
 			]
 		3:
 			lv.id = 3; lv.level_name = "Dust Storm"
@@ -34,9 +51,20 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = []
 			lv.paths = [[[0,14],[8,14],[8,8],[17,8],[17,2],[25,2]]]
 			lv.waves = [
-				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 8, "interval": 1.0}]},
-				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 6, "interval": 0.8}, {"type": E.RHINOVIRUS, "count": 4, "interval": 1.2}]},
-				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 10, "interval": 0.7}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 6, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 7, "interval": 1.2}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 7, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.POLLEN_SPORE, "count": 5, "interval": 1.2}, {"type": E.RHINOVIRUS, "count": 8, "interval": 1.1}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 9, "interval": 1.0}, {"type": E.DUST_MITE, "count": 9, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 9, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.E_COLI, "count": 7, "interval": 1.1}, {"type": E.POLLEN_SPORE, "count": 7, "interval": 1.1}]},
+				{"delay": 4.0, "groups": [{"type": E.POLLEN_SPORE, "count": 8, "interval": 1.0}, {"type": E.RHINOVIRUS, "count": 11, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 10, "interval": 0.3}, {"type": E.DUST_MITE, "count": 6, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 13, "interval": 0.8}, {"type": E.E_COLI, "count": 9, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.E_COLI, "count": 10, "interval": 0.9}, {"type": E.POLLEN_SPORE, "count": 10, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 11, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 7, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 14, "interval": 0.7}, {"type": E.DUST_MITE, "count": 20, "interval": 0.5}, {"type": E.E_COLI, "count": 14, "interval": 0.7}]},
+				{"delay": 3.0, "groups": [{"type": E.POLLEN_SPORE, "count": 16, "interval": 0.6}, {"type": E.E_COLI, "count": 16, "interval": 0.6}, {"type": E.POLLEN_SPORE, "count": 16, "interval": 0.6}]},
 			]
 		4:
 			lv.id = 4; lv.level_name = "Culture Medium"
@@ -45,9 +73,23 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = []
 			lv.paths = [[[0,2],[12,2],[12,14],[25,14]]]
 			lv.waves = [
-				{"delay": 5.0, "groups": [{"type": E.E_COLI, "count": 6, "interval": 1.3}]},
-				{"delay": 5.0, "groups": [{"type": E.CANDIDA_YEAST, "count": 4, "interval": 2.0}]},
-				{"delay": 6.0, "groups": [{"type": E.E_COLI, "count": 5, "interval": 1.0}, {"type": E.RHINOVIRUS, "count": 5, "interval": 1.0}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 6, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 7, "interval": 1.2}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 8, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.POLLEN_SPORE, "count": 5, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 9, "interval": 1.1}, {"type": E.DUST_MITE, "count": 9, "interval": 1.1}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 9, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.E_COLI, "count": 7, "interval": 1.1}, {"type": E.POLLEN_SPORE, "count": 7, "interval": 1.1}]},
+				{"delay": 4.5, "groups": [{"type": E.POLLEN_SPORE, "count": 8, "interval": 1.1}, {"type": E.RHINOVIRUS, "count": 11, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 10, "interval": 0.3}, {"type": E.DUST_MITE, "count": 6, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 12, "interval": 0.9}, {"type": E.E_COLI, "count": 9, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.E_COLI, "count": 9, "interval": 1.0}, {"type": E.POLLEN_SPORE, "count": 9, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 11, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 7, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.RHINOVIRUS, "count": 15, "interval": 0.8}, {"type": E.DUST_MITE, "count": 15, "interval": 0.8}]},
+				{"delay": 3.5, "groups": [{"type": E.POLLEN_SPORE, "count": 14, "interval": 0.7}, {"type": E.E_COLI, "count": 14, "interval": 0.7}, {"type": E.POLLEN_SPORE, "count": 14, "interval": 0.7}]},
+				{"delay": 3.5, "groups": [{"type": E.RHINOVIRUS, "count": 13, "interval": 0.3}, {"type": E.POLLEN_SPORE, "count": 8, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.POLLEN_SPORE, "count": 16, "interval": 0.6}, {"type": E.RHINOVIRUS, "count": 22, "interval": 0.5}, {"type": E.DUST_MITE, "count": 22, "interval": 0.5}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 16, "interval": 0.6}, {"type": E.DUST_MITE, "count": 22, "interval": 0.5}, {"type": E.E_COLI, "count": 16, "interval": 0.6}]},
 			]
 		5:
 			lv.id = 5; lv.level_name = "Allergen Alert"
@@ -56,9 +98,25 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = []
 			lv.paths = [[[0,8],[5,8],[5,2],[13,2],[13,14],[20,14],[20,8],[25,8]]]
 			lv.waves = [
-				{"delay": 4.0, "groups": [{"type": E.POLLEN_SPORE, "count": 6, "interval": 1.2}]},
-				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 8, "interval": 0.9}]},
-				{"delay": 5.0, "groups": [{"type": E.POLLEN_SPORE, "count": 5, "interval": 1.0}, {"type": E.RHINOVIRUS, "count": 5, "interval": 1.0}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 7, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 7, "interval": 1.2}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 9, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.POLLEN_SPORE, "count": 5, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 9, "interval": 1.1}, {"type": E.DUST_MITE, "count": 9, "interval": 1.1}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 10, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.E_COLI, "count": 7, "interval": 1.2}, {"type": E.POLLEN_SPORE, "count": 7, "interval": 1.2}]},
+				{"delay": 4.5, "groups": [{"type": E.POLLEN_SPORE, "count": 8, "interval": 1.1}, {"type": E.RHINOVIRUS, "count": 11, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 11, "interval": 0.3}, {"type": E.DUST_MITE, "count": 6, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 13, "interval": 0.9}, {"type": E.E_COLI, "count": 9, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.E_COLI, "count": 9, "interval": 1.0}, {"type": E.POLLEN_SPORE, "count": 9, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 12, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 7, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 15, "interval": 0.8}, {"type": E.DUST_MITE, "count": 15, "interval": 0.8}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 15, "interval": 0.8}, {"type": E.E_COLI, "count": 11, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.RHINOVIRUS, "count": 13, "interval": 0.3}, {"type": E.POLLEN_SPORE, "count": 8, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.POLLEN_SPORE, "count": 16, "interval": 0.7}, {"type": E.RHINOVIRUS, "count": 21, "interval": 0.6}, {"type": E.DUST_MITE, "count": 21, "interval": 0.6}]},
+				{"delay": 3.5, "groups": [{"type": E.E_COLI, "count": 16, "interval": 0.7}, {"type": E.DUST_MITE, "count": 22, "interval": 0.6}, {"type": E.E_COLI, "count": 16, "interval": 0.7}]},
+				{"delay": 3.0, "groups": [{"type": E.DUST_MITE, "count": 14, "interval": 0.3}, {"type": E.E_COLI, "count": 9, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 17, "interval": 0.6}, {"type": E.POLLEN_SPORE, "count": 17, "interval": 0.6}, {"type": E.RHINOVIRUS, "count": 23, "interval": 0.5}]},
 			]
 		6:
 			lv.id = 6; lv.level_name = "Bacterial Basics"
@@ -67,9 +125,27 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = []
 			lv.paths = [[[0,12],[6,12],[6,5],[19,5],[19,12],[25,12]]]
 			lv.waves = [
-				{"delay": 4.0, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 5, "interval": 1.5}]},
-				{"delay": 5.0, "groups": [{"type": E.E_COLI, "count": 6, "interval": 1.2}, {"type": E.STAPHYLOCOCCUS, "count": 3, "interval": 1.5}]},
-				{"delay": 5.0, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 8, "interval": 1.0}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 7, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 8, "interval": 1.2}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 9, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.POLLEN_SPORE, "count": 6, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 6, "interval": 1.3}, {"type": E.RHINOVIRUS, "count": 10, "interval": 1.1}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 10, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 11, "interval": 1.0}, {"type": E.E_COLI, "count": 7, "interval": 1.2}]},
+				{"delay": 4.5, "groups": [{"type": E.E_COLI, "count": 8, "interval": 1.2}, {"type": E.POLLEN_SPORE, "count": 8, "interval": 1.2}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 11, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 9, "interval": 1.1}, {"type": E.RHINOVIRUS, "count": 13, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 13, "interval": 0.9}, {"type": E.DUST_MITE, "count": 13, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 12, "interval": 0.3}, {"type": E.E_COLI, "count": 7, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.E_COLI, "count": 10, "interval": 1.0}, {"type": E.POLLEN_SPORE, "count": 10, "interval": 1.0}, {"type": E.STAPHYLOCOCCUS, "count": 10, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.POLLEN_SPORE, "count": 11, "interval": 0.9}, {"type": E.STAPHYLOCOCCUS, "count": 11, "interval": 0.9}, {"type": E.RHINOVIRUS, "count": 15, "interval": 0.8}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 13, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 8, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.RHINOVIRUS, "count": 16, "interval": 0.8}, {"type": E.DUST_MITE, "count": 16, "interval": 0.8}, {"type": E.E_COLI, "count": 12, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.POLLEN_SPORE, "count": 16, "interval": 0.7}, {"type": E.E_COLI, "count": 16, "interval": 0.7}, {"type": E.POLLEN_SPORE, "count": 16, "interval": 0.7}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 14, "interval": 0.3}, {"type": E.POLLEN_SPORE, "count": 9, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 17, "interval": 0.7}, {"type": E.STAPHYLOCOCCUS, "count": 17, "interval": 0.7}, {"type": E.RHINOVIRUS, "count": 23, "interval": 0.6}]},
+				{"delay": 3.0, "groups": [{"type": E.POLLEN_SPORE, "count": 18, "interval": 0.6}, {"type": E.RHINOVIRUS, "count": 25, "interval": 0.5}, {"type": E.DUST_MITE, "count": 25, "interval": 0.5}]},
+				{"delay": 3.0, "groups": [{"type": E.RHINOVIRUS, "count": 16, "interval": 0.3}, {"type": E.DUST_MITE, "count": 10, "interval": 0.9}]},
 			]
 		7:
 			lv.id = 7; lv.level_name = "Spore Cloud"
@@ -78,10 +154,29 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = []
 			lv.paths = [[[0,1],[10,1],[10,8],[3,8],[3,15],[25,15]]]
 			lv.waves = [
-				{"delay": 4.0, "groups": [{"type": E.POLLEN_SPORE, "count": 8, "interval": 1.0}]},
-				{"delay": 5.0, "groups": [{"type": E.CANDIDA_YEAST, "count": 5, "interval": 1.8}]},
-				{"delay": 5.0, "groups": [{"type": E.POLLEN_SPORE, "count": 6, "interval": 0.8}, {"type": E.DUST_MITE, "count": 6, "interval": 0.8}]},
-				{"delay": 6.0, "groups": [{"type": E.CANDIDA_YEAST, "count": 6, "interval": 1.5}, {"type": E.RHINOVIRUS, "count": 4, "interval": 1.0}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 7, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 8, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 10, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.POLLEN_SPORE, "count": 6, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 6, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 11, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 11, "interval": 1.0}, {"type": E.E_COLI, "count": 7, "interval": 1.2}]},
+				{"delay": 4.5, "groups": [{"type": E.E_COLI, "count": 8, "interval": 1.2}, {"type": E.POLLEN_SPORE, "count": 8, "interval": 1.2}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 12, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 9, "interval": 1.1}, {"type": E.RHINOVIRUS, "count": 13, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 13, "interval": 0.9}, {"type": E.DUST_MITE, "count": 13, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 13, "interval": 0.3}, {"type": E.E_COLI, "count": 7, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.E_COLI, "count": 10, "interval": 1.0}, {"type": E.POLLEN_SPORE, "count": 10, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.POLLEN_SPORE, "count": 11, "interval": 1.0}, {"type": E.STAPHYLOCOCCUS, "count": 11, "interval": 1.0}, {"type": E.RHINOVIRUS, "count": 15, "interval": 0.8}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 14, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 8, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 16, "interval": 0.8}, {"type": E.DUST_MITE, "count": 16, "interval": 0.8}, {"type": E.E_COLI, "count": 12, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 17, "interval": 0.8}, {"type": E.E_COLI, "count": 12, "interval": 0.9}, {"type": E.POLLEN_SPORE, "count": 12, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 15, "interval": 0.3}, {"type": E.POLLEN_SPORE, "count": 9, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.E_COLI, "count": 17, "interval": 0.7}, {"type": E.STAPHYLOCOCCUS, "count": 17, "interval": 0.7}, {"type": E.RHINOVIRUS, "count": 23, "interval": 0.6}]},
+				{"delay": 3.5, "groups": [{"type": E.POLLEN_SPORE, "count": 17, "interval": 0.7}, {"type": E.RHINOVIRUS, "count": 25, "interval": 0.6}, {"type": E.DUST_MITE, "count": 25, "interval": 0.6}]},
+				{"delay": 3.0, "groups": [{"type": E.RHINOVIRUS, "count": 16, "interval": 0.3}, {"type": E.DUST_MITE, "count": 10, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 18, "interval": 0.6}, {"type": E.E_COLI, "count": 18, "interval": 0.6}, {"type": E.POLLEN_SPORE, "count": 18, "interval": 0.6}]},
+				{"delay": 3.0, "groups": [{"type": E.POLLEN_SPORE, "count": 20, "interval": 0.6}, {"type": E.POLLEN_SPORE, "count": 20, "interval": 0.6}, {"type": E.STAPHYLOCOCCUS, "count": 20, "interval": 0.6}]},
 			]
 		8:
 			lv.id = 8; lv.level_name = "Mixed Culture"
@@ -90,10 +185,32 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = [[24,1]]
 			lv.paths = [[[0,8],[4,8],[4,2],[12,2],[12,14],[20,14],[20,8],[25,8]]]
 			lv.waves = [
-				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 6, "interval": 1.2}, {"type": E.E_COLI, "count": 4, "interval": 1.4}]},
-				{"delay": 5.0, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 6, "interval": 1.2}, {"type": E.DUST_MITE, "count": 6, "interval": 0.8}]},
-				{"delay": 5.0, "groups": [{"type": E.CANDIDA_YEAST, "count": 5, "interval": 1.5}, {"type": E.POLLEN_SPORE, "count": 5, "interval": 1.0}]},
-				{"delay": 6.0, "groups": [{"type": E.RHINOVIRUS, "count": 8, "interval": 0.8}, {"type": E.E_COLI, "count": 6, "interval": 1.0}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 8, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 8, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 11, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.POLLEN_SPORE, "count": 6, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 6, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 11, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 11, "interval": 1.1}, {"type": E.E_COLI, "count": 7, "interval": 1.2}]},
+				{"delay": 5.0, "groups": [{"type": E.E_COLI, "count": 8, "interval": 1.2}, {"type": E.POLLEN_SPORE, "count": 8, "interval": 1.2}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 12, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 9, "interval": 1.1}, {"type": E.RHINOVIRUS, "count": 13, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 13, "interval": 1.0}, {"type": E.DUST_MITE, "count": 13, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 13, "interval": 0.3}, {"type": E.E_COLI, "count": 7, "interval": 0.9}]},
+				{"delay": 4.5, "groups": [{"type": E.E_COLI, "count": 10, "interval": 1.1}, {"type": E.POLLEN_SPORE, "count": 10, "interval": 1.1}]},
+				{"delay": 4.0, "groups": [{"type": E.POLLEN_SPORE, "count": 10, "interval": 1.0}, {"type": E.STAPHYLOCOCCUS, "count": 10, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 14, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 8, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 16, "interval": 0.8}, {"type": E.DUST_MITE, "count": 16, "interval": 0.8}, {"type": E.E_COLI, "count": 11, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 17, "interval": 0.8}, {"type": E.E_COLI, "count": 12, "interval": 1.0}, {"type": E.POLLEN_SPORE, "count": 12, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 15, "interval": 0.3}, {"type": E.POLLEN_SPORE, "count": 9, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.POLLEN_SPORE, "count": 13, "interval": 0.9}, {"type": E.STAPHYLOCOCCUS, "count": 13, "interval": 0.9}, {"type": E.RHINOVIRUS, "count": 18, "interval": 0.8}]},
+				{"delay": 3.5, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 13, "interval": 0.9}, {"type": E.RHINOVIRUS, "count": 18, "interval": 0.7}, {"type": E.DUST_MITE, "count": 18, "interval": 0.7}]},
+				{"delay": 3.5, "groups": [{"type": E.RHINOVIRUS, "count": 16, "interval": 0.3}, {"type": E.DUST_MITE, "count": 10, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.E_COLI, "count": 18, "interval": 0.7}, {"type": E.E_COLI, "count": 18, "interval": 0.7}, {"type": E.POLLEN_SPORE, "count": 18, "interval": 0.7}]},
+				{"delay": 3.5, "groups": [{"type": E.POLLEN_SPORE, "count": 18, "interval": 0.7}, {"type": E.POLLEN_SPORE, "count": 18, "interval": 0.7}, {"type": E.STAPHYLOCOCCUS, "count": 18, "interval": 0.7}]},
+				{"delay": 3.0, "groups": [{"type": E.DUST_MITE, "count": 17, "interval": 0.3}, {"type": E.STAPHYLOCOCCUS, "count": 10, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 20, "interval": 0.6}, {"type": E.RHINOVIRUS, "count": 27, "interval": 0.5}, {"type": E.DUST_MITE, "count": 27, "interval": 0.5}]},
+				{"delay": 3.0, "groups": [{"type": E.POLLEN_SPORE, "count": 21, "interval": 0.6}, {"type": E.DUST_MITE, "count": 29, "interval": 0.5}, {"type": E.E_COLI, "count": 21, "interval": 0.6}]},
 			]
 		9:
 			lv.id = 9; lv.level_name = "Contamination"
@@ -102,10 +219,34 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = [[1,14],[2,2]]
 			lv.paths = [[[0,4],[8,4],[8,12],[17,12],[17,4],[25,4]]]
 			lv.waves = [
-				{"delay": 4.0, "groups": [{"type": E.E_COLI, "count": 8, "interval": 1.0}]},
-				{"delay": 4.0, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 6, "interval": 1.2}, {"type": E.CANDIDA_YEAST, "count": 3, "interval": 2.0}]},
-				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 12, "interval": 0.6}]},
-				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 6, "interval": 0.8}, {"type": E.E_COLI, "count": 6, "interval": 0.8}, {"type": E.STAPHYLOCOCCUS, "count": 4, "interval": 1.0}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 8, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 9, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 11, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.POLLEN_SPORE, "count": 6, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 7, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 12, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 11, "interval": 1.1}, {"type": E.DUST_MITE, "count": 11, "interval": 1.1}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 12, "interval": 1.0}, {"type": E.E_COLI, "count": 8, "interval": 1.2}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 13, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.POLLEN_SPORE, "count": 9, "interval": 1.2}, {"type": E.STAPHYLOCOCCUS, "count": 9, "interval": 1.2}]},
+				{"delay": 4.5, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 9, "interval": 1.1}, {"type": E.CANDIDA_YEAST, "count": 6, "interval": 1.5}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 14, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 8, "interval": 0.9}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 15, "interval": 0.9}, {"type": E.DUST_MITE, "count": 15, "interval": 0.9}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 15, "interval": 0.9}, {"type": E.E_COLI, "count": 10, "interval": 1.1}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 15, "interval": 0.3}, {"type": E.POLLEN_SPORE, "count": 8, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.POLLEN_SPORE, "count": 11, "interval": 1.0}, {"type": E.STAPHYLOCOCCUS, "count": 11, "interval": 1.0}, {"type": E.CANDIDA_YEAST, "count": 7, "interval": 1.4}]},
+				{"delay": 4.0, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 12, "interval": 1.0}, {"type": E.CANDIDA_YEAST, "count": 7, "interval": 1.3}, {"type": E.RHINOVIRUS, "count": 17, "interval": 0.8}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 16, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 9, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 18, "interval": 0.8}, {"type": E.DUST_MITE, "count": 18, "interval": 0.8}, {"type": E.E_COLI, "count": 13, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 19, "interval": 0.8}, {"type": E.E_COLI, "count": 13, "interval": 0.9}, {"type": E.POLLEN_SPORE, "count": 13, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.RHINOVIRUS, "count": 17, "interval": 0.3}, {"type": E.POLLEN_SPORE, "count": 10, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.POLLEN_SPORE, "count": 14, "interval": 0.9}, {"type": E.STAPHYLOCOCCUS, "count": 14, "interval": 0.9}, {"type": E.CANDIDA_YEAST, "count": 8, "interval": 1.2}]},
+				{"delay": 3.5, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 18, "interval": 0.7}, {"type": E.CANDIDA_YEAST, "count": 12, "interval": 1.0}, {"type": E.RHINOVIRUS, "count": 26, "interval": 0.6}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 18, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 11, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.E_COLI, "count": 20, "interval": 0.7}, {"type": E.DUST_MITE, "count": 27, "interval": 0.6}, {"type": E.E_COLI, "count": 20, "interval": 0.7}]},
+				{"delay": 3.0, "groups": [{"type": E.POLLEN_SPORE, "count": 21, "interval": 0.7}, {"type": E.E_COLI, "count": 21, "interval": 0.7}, {"type": E.POLLEN_SPORE, "count": 21, "interval": 0.7}]},
+				{"delay": 3.0, "groups": [{"type": E.RHINOVIRUS, "count": 18, "interval": 0.3}, {"type": E.POLLEN_SPORE, "count": 11, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.CANDIDA_YEAST, "count": 13, "interval": 0.9}, {"type": E.STAPHYLOCOCCUS, "count": 21, "interval": 0.6}, {"type": E.CANDIDA_YEAST, "count": 13, "interval": 0.9}]},
 			]
 		10:
 			lv.id = 10; lv.level_name = "Orientation Exam"
@@ -114,11 +255,36 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = [[2,1],[24,1],[23,15]]
 			lv.paths = [[[0,8],[6,8],[6,2],[13,2],[13,14],[20,14],[20,6],[25,6]]]
 			lv.waves = [
-				{"delay": 3.0, "groups": [{"type": E.DUST_MITE, "count": 10, "interval": 0.7}]},
-				{"delay": 4.0, "groups": [{"type": E.E_COLI, "count": 8, "interval": 1.0}, {"type": E.RHINOVIRUS, "count": 8, "interval": 1.0}]},
-				{"delay": 4.0, "groups": [{"type": E.CANDIDA_YEAST, "count": 6, "interval": 1.5}, {"type": E.STAPHYLOCOCCUS, "count": 6, "interval": 1.2}]},
-				{"delay": 5.0, "groups": [{"type": E.POLLEN_SPORE, "count": 8, "interval": 0.8}, {"type": E.E_COLI, "count": 8, "interval": 0.8}]},
-				{"delay": 5.0, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 10, "interval": 0.8}, {"type": E.CANDIDA_YEAST, "count": 5, "interval": 1.2}, {"type": E.RHINOVIRUS, "count": 5, "interval": 0.7}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 9, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 9, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 12, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.POLLEN_SPORE, "count": 6, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 7, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 13, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 12, "interval": 1.1}, {"type": E.DUST_MITE, "count": 12, "interval": 1.1}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 12, "interval": 1.1}, {"type": E.E_COLI, "count": 8, "interval": 1.2}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 14, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.POLLEN_SPORE, "count": 9, "interval": 1.2}, {"type": E.STAPHYLOCOCCUS, "count": 9, "interval": 1.2}]},
+				{"delay": 4.5, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 9, "interval": 1.2}, {"type": E.CANDIDA_YEAST, "count": 6, "interval": 1.5}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 15, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 15, "interval": 1.0}, {"type": E.DUST_MITE, "count": 15, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 16, "interval": 0.9}, {"type": E.E_COLI, "count": 11, "interval": 1.1}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 15, "interval": 0.3}, {"type": E.POLLEN_SPORE, "count": 8, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.POLLEN_SPORE, "count": 11, "interval": 1.0}, {"type": E.STAPHYLOCOCCUS, "count": 11, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 12, "interval": 1.0}, {"type": E.CANDIDA_YEAST, "count": 7, "interval": 1.4}, {"type": E.RHINOVIRUS, "count": 17, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 16, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 9, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 18, "interval": 0.8}, {"type": E.DUST_MITE, "count": 18, "interval": 0.8}, {"type": E.E_COLI, "count": 13, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 19, "interval": 0.8}, {"type": E.E_COLI, "count": 13, "interval": 0.9}, {"type": E.POLLEN_SPORE, "count": 13, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 17, "interval": 0.3}, {"type": E.POLLEN_SPORE, "count": 10, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.POLLEN_SPORE, "count": 14, "interval": 0.9}, {"type": E.STAPHYLOCOCCUS, "count": 14, "interval": 0.9}, {"type": E.CANDIDA_YEAST, "count": 8, "interval": 1.2}]},
+				{"delay": 3.5, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 14, "interval": 0.9}, {"type": E.CANDIDA_YEAST, "count": 9, "interval": 1.2}, {"type": E.RHINOVIRUS, "count": 20, "interval": 0.7}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 18, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 11, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.E_COLI, "count": 20, "interval": 0.7}, {"type": E.DUST_MITE, "count": 27, "interval": 0.6}, {"type": E.E_COLI, "count": 20, "interval": 0.7}]},
+				{"delay": 3.5, "groups": [{"type": E.POLLEN_SPORE, "count": 21, "interval": 0.7}, {"type": E.E_COLI, "count": 21, "interval": 0.7}, {"type": E.POLLEN_SPORE, "count": 21, "interval": 0.7}]},
+				{"delay": 3.5, "groups": [{"type": E.RHINOVIRUS, "count": 19, "interval": 0.3}, {"type": E.POLLEN_SPORE, "count": 11, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.CANDIDA_YEAST, "count": 13, "interval": 1.0}, {"type": E.STAPHYLOCOCCUS, "count": 21, "interval": 0.6}, {"type": E.CANDIDA_YEAST, "count": 13, "interval": 1.0}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 22, "interval": 0.6}, {"type": E.CANDIDA_YEAST, "count": 13, "interval": 0.9}, {"type": E.RHINOVIRUS, "count": 31, "interval": 0.5}]},
+				{"delay": 3.0, "groups": [{"type": E.DUST_MITE, "count": 20, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 12, "interval": 0.9}]},
 			]
 		11:
 			lv.id = 11; lv.level_name = "Viral Load"
@@ -127,10 +293,16 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = [[3,1],[4,4],[9,9]]
 			lv.paths = [[[0,2],[5,2],[5,8],[10,8],[10,2],[16,2],[16,14],[25,14]]]
 			lv.waves = [
-				{"delay": 4.0, "groups": [{"type": E.INFLUENZA, "count": 4, "interval": 1.8}]},
-				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 8, "interval": 1.0}, {"type": E.INFLUENZA, "count": 3, "interval": 1.8}]},
-				{"delay": 5.0, "groups": [{"type": E.INFLUENZA, "count": 6, "interval": 1.4}]},
-				{"delay": 6.0, "groups": [{"type": E.INFLUENZA, "count": 5, "interval": 1.2}, {"type": E.E_COLI, "count": 6, "interval": 1.0}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 6, "interval": 1.2}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 7, "interval": 1.1}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 7, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 9, "interval": 1.0}, {"type": E.DUST_MITE, "count": 9, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 10, "interval": 0.9}, {"type": E.STREP_CHAIN, "count": 10, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 9, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 6, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 13, "interval": 0.8}, {"type": E.DUST_MITE, "count": 13, "interval": 0.8}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 14, "interval": 0.7}, {"type": E.STREP_CHAIN, "count": 14, "interval": 0.7}]},
+				{"delay": 3.5, "groups": [{"type": E.STREP_CHAIN, "count": 11, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 8, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.RHINOVIRUS, "count": 21, "interval": 0.5}, {"type": E.DUST_MITE, "count": 21, "interval": 0.5}, {"type": E.STREP_CHAIN, "count": 21, "interval": 0.5}]},
 			]
 		12:
 			lv.id = 12; lv.level_name = "Salmonella Surge"
@@ -139,10 +311,18 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = [[21,1],[19,4],[22,12],[19,7]]
 			lv.paths = [[[0,14],[7,14],[7,8],[14,8],[14,2],[21,2],[21,14],[25,14]]]
 			lv.waves = [
-				{"delay": 4.0, "groups": [{"type": E.SALMONELLA, "count": 4, "interval": 1.6}]},
-				{"delay": 5.0, "groups": [{"type": E.E_COLI, "count": 8, "interval": 1.0}, {"type": E.SALMONELLA, "count": 3, "interval": 1.6}]},
-				{"delay": 5.0, "groups": [{"type": E.SALMONELLA, "count": 6, "interval": 1.3}, {"type": E.STAPHYLOCOCCUS, "count": 4, "interval": 1.2}]},
-				{"delay": 5.0, "groups": [{"type": E.SALMONELLA, "count": 5, "interval": 1.0}, {"type": E.INFLUENZA, "count": 4, "interval": 1.4}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 6, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 7, "interval": 1.1}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 8, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.E_COLI, "count": 6, "interval": 1.2}, {"type": E.RHINOVIRUS, "count": 9, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 10, "interval": 1.0}, {"type": E.DUST_MITE, "count": 10, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 9, "interval": 0.3}, {"type": E.STREP_CHAIN, "count": 6, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.STREP_CHAIN, "count": 12, "interval": 0.9}, {"type": E.E_COLI, "count": 8, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.E_COLI, "count": 9, "interval": 1.0}, {"type": E.RHINOVIRUS, "count": 13, "interval": 0.8}]},
+				{"delay": 3.5, "groups": [{"type": E.STREP_CHAIN, "count": 11, "interval": 0.3}, {"type": E.DUST_MITE, "count": 7, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.E_COLI, "count": 14, "interval": 0.7}, {"type": E.STREP_CHAIN, "count": 20, "interval": 0.6}, {"type": E.E_COLI, "count": 14, "interval": 0.7}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 16, "interval": 0.7}, {"type": E.E_COLI, "count": 16, "interval": 0.7}, {"type": E.RHINOVIRUS, "count": 21, "interval": 0.6}]},
+				{"delay": 3.0, "groups": [{"type": E.RHINOVIRUS, "count": 13, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 9, "interval": 0.9}]},
 			]
 		13:
 			lv.id = 13; lv.level_name = "Chain Reaction"
@@ -151,11 +331,20 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = [[9,8],[20,5],[2,13],[7,12],[15,6]]
 			lv.paths = [[[0,8],[4,8],[4,3],[10,3],[10,13],[16,13],[16,3],[22,3],[22,8],[25,8]]]
 			lv.waves = [
-				{"delay": 4.0, "groups": [{"type": E.STREP_CHAIN, "count": 6, "interval": 1.0}]},
-				{"delay": 5.0, "groups": [{"type": E.STREP_CHAIN, "count": 8, "interval": 0.8}]},
-				{"delay": 5.0, "groups": [{"type": E.STREP_CHAIN, "count": 6, "interval": 0.8}, {"type": E.RHINOVIRUS, "count": 6, "interval": 1.0}]},
-				{"delay": 5.0, "groups": [{"type": E.STREP_CHAIN, "count": 10, "interval": 0.6}, {"type": E.E_COLI, "count": 5, "interval": 1.0}]},
-				{"delay": 6.0, "groups": [{"type": E.STREP_CHAIN, "count": 12, "interval": 0.5}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 7, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 7, "interval": 1.2}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 8, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.E_COLI, "count": 6, "interval": 1.2}, {"type": E.INFLUENZA, "count": 6, "interval": 1.2}]},
+				{"delay": 4.5, "groups": [{"type": E.INFLUENZA, "count": 7, "interval": 1.2}, {"type": E.RHINOVIRUS, "count": 10, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 10, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 12, "interval": 0.9}, {"type": E.STREP_CHAIN, "count": 12, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.STREP_CHAIN, "count": 13, "interval": 0.9}, {"type": E.E_COLI, "count": 9, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.STREP_CHAIN, "count": 11, "interval": 0.3}, {"type": E.INFLUENZA, "count": 7, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.INFLUENZA, "count": 10, "interval": 0.9}, {"type": E.RHINOVIRUS, "count": 15, "interval": 0.8}]},
+				{"delay": 3.5, "groups": [{"type": E.RHINOVIRUS, "count": 16, "interval": 0.7}, {"type": E.DUST_MITE, "count": 16, "interval": 0.7}]},
+				{"delay": 3.5, "groups": [{"type": E.RHINOVIRUS, "count": 13, "interval": 0.3}, {"type": E.STREP_CHAIN, "count": 8, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 16, "interval": 0.7}, {"type": E.E_COLI, "count": 16, "interval": 0.7}, {"type": E.INFLUENZA, "count": 16, "interval": 0.7}]},
+				{"delay": 3.0, "groups": [{"type": E.INFLUENZA, "count": 17, "interval": 0.6}, {"type": E.INFLUENZA, "count": 17, "interval": 0.6}, {"type": E.RHINOVIRUS, "count": 23, "interval": 0.5}]},
 			]
 		14:
 			lv.id = 14; lv.level_name = "Fungal Bloom"
@@ -164,11 +353,23 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = [[10,3],[8,13],[12,2],[4,7],[5,6],[13,10]]
 			lv.paths = [[[0,4],[8,4],[8,12],[16,12],[16,4],[25,4]]]
 			lv.waves = [
-				{"delay": 4.0, "groups": [{"type": E.ASPERGILLUS, "count": 3, "interval": 2.0}]},
-				{"delay": 5.0, "groups": [{"type": E.CANDIDA_YEAST, "count": 5, "interval": 1.5}, {"type": E.ASPERGILLUS, "count": 3, "interval": 2.0}]},
-				{"delay": 5.0, "groups": [{"type": E.ASPERGILLUS, "count": 5, "interval": 1.6}, {"type": E.POLLEN_SPORE, "count": 6, "interval": 1.0}]},
-				{"delay": 5.0, "groups": [{"type": E.ASPERGILLUS, "count": 4, "interval": 1.4}, {"type": E.CANDIDA_YEAST, "count": 4, "interval": 1.4}]},
-				{"delay": 6.0, "groups": [{"type": E.ASPERGILLUS, "count": 6, "interval": 1.2}, {"type": E.INFLUENZA, "count": 3, "interval": 1.4}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 7, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 8, "interval": 1.2}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 9, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.E_COLI, "count": 6, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.INFLUENZA, "count": 7, "interval": 1.2}, {"type": E.RHINOVIRUS, "count": 10, "interval": 1.1}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 10, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 12, "interval": 1.0}, {"type": E.STREP_CHAIN, "count": 12, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.STREP_CHAIN, "count": 12, "interval": 0.9}, {"type": E.E_COLI, "count": 8, "interval": 1.1}]},
+				{"delay": 4.0, "groups": [{"type": E.STREP_CHAIN, "count": 11, "interval": 0.3}, {"type": E.INFLUENZA, "count": 7, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.INFLUENZA, "count": 10, "interval": 1.0}, {"type": E.RHINOVIRUS, "count": 14, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 15, "interval": 0.8}, {"type": E.DUST_MITE, "count": 15, "interval": 0.8}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 13, "interval": 0.3}, {"type": E.STREP_CHAIN, "count": 8, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.STREP_CHAIN, "count": 16, "interval": 0.8}, {"type": E.E_COLI, "count": 11, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.INFLUENZA, "count": 16, "interval": 0.7}, {"type": E.INFLUENZA, "count": 16, "interval": 0.7}, {"type": E.RHINOVIRUS, "count": 22, "interval": 0.6}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 14, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 9, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.INFLUENZA, "count": 17, "interval": 0.6}, {"type": E.DUST_MITE, "count": 25, "interval": 0.5}, {"type": E.STREP_CHAIN, "count": 25, "interval": 0.5}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 18, "interval": 0.6}, {"type": E.STREP_CHAIN, "count": 25, "interval": 0.5}, {"type": E.E_COLI, "count": 18, "interval": 0.6}]},
 			]
 		15:
 			lv.id = 15; lv.level_name = "Spinning Wheels"
@@ -177,11 +378,25 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = [[10,13],[3,12],[16,9],[5,15],[14,2],[19,5],[22,10]]
 			lv.paths = [[[0,8],[3,8],[3,2],[9,2],[9,14],[15,14],[15,2],[21,2],[21,8],[25,8]]]
 			lv.waves = [
-				{"delay": 4.0, "groups": [{"type": E.ROTAVIRUS, "count": 4, "interval": 1.5}]},
-				{"delay": 5.0, "groups": [{"type": E.ROTAVIRUS, "count": 5, "interval": 1.3}, {"type": E.DUST_MITE, "count": 8, "interval": 0.7}]},
-				{"delay": 5.0, "groups": [{"type": E.ROTAVIRUS, "count": 6, "interval": 1.0}, {"type": E.RHINOVIRUS, "count": 8, "interval": 0.8}]},
-				{"delay": 5.0, "groups": [{"type": E.ROTAVIRUS, "count": 4, "interval": 1.2}, {"type": E.INFLUENZA, "count": 4, "interval": 1.4}, {"type": E.STREP_CHAIN, "count": 4, "interval": 1.0}]},
-				{"delay": 6.0, "groups": [{"type": E.ROTAVIRUS, "count": 8, "interval": 0.8}, {"type": E.SALMONELLA, "count": 4, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 7, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 8, "interval": 1.2}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 9, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.E_COLI, "count": 6, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.INFLUENZA, "count": 7, "interval": 1.2}, {"type": E.SALMONELLA, "count": 7, "interval": 1.2}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 11, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 12, "interval": 1.0}, {"type": E.DUST_MITE, "count": 12, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 12, "interval": 1.0}, {"type": E.STREP_CHAIN, "count": 12, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.STREP_CHAIN, "count": 12, "interval": 0.3}, {"type": E.E_COLI, "count": 7, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.E_COLI, "count": 10, "interval": 1.0}, {"type": E.INFLUENZA, "count": 10, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.INFLUENZA, "count": 10, "interval": 1.0}, {"type": E.SALMONELLA, "count": 10, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 13, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 8, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 16, "interval": 0.8}, {"type": E.DUST_MITE, "count": 16, "interval": 0.8}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 17, "interval": 0.8}, {"type": E.STREP_CHAIN, "count": 17, "interval": 0.8}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 14, "interval": 0.3}, {"type": E.E_COLI, "count": 9, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.E_COLI, "count": 17, "interval": 0.7}, {"type": E.INFLUENZA, "count": 17, "interval": 0.7}, {"type": E.SALMONELLA, "count": 17, "interval": 0.7}]},
+				{"delay": 3.5, "groups": [{"type": E.INFLUENZA, "count": 18, "interval": 0.7}, {"type": E.SALMONELLA, "count": 18, "interval": 0.7}, {"type": E.RHINOVIRUS, "count": 25, "interval": 0.6}]},
+				{"delay": 3.0, "groups": [{"type": E.STREP_CHAIN, "count": 15, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 10, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 20, "interval": 0.6}, {"type": E.DUST_MITE, "count": 27, "interval": 0.5}, {"type": E.STREP_CHAIN, "count": 27, "interval": 0.5}]},
 			]
 		16:
 			lv.id = 16; lv.level_name = "Armored Advance"
@@ -190,12 +405,27 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = [[13,10],[8,12],[4,1],[23,4],[11,2],[9,14],[5,7],[10,8]]
 			lv.paths = [[[0,14],[6,14],[6,8],[12,8],[12,2],[20,2],[20,14],[25,14]]]
 			lv.waves = [
-				{"delay": 4.0, "groups": [{"type": E.GIARDIA, "count": 3, "interval": 2.0}]},
-				{"delay": 4.0, "groups": [{"type": E.STAPHYLOCOCCUS, "count": 8, "interval": 1.0}, {"type": E.GIARDIA, "count": 2, "interval": 2.0}]},
-				{"delay": 5.0, "groups": [{"type": E.GIARDIA, "count": 4, "interval": 1.8}, {"type": E.E_COLI, "count": 6, "interval": 1.0}]},
-				{"delay": 5.0, "groups": [{"type": E.GIARDIA, "count": 5, "interval": 1.5}, {"type": E.SALMONELLA, "count": 4, "interval": 1.2}]},
-				{"delay": 5.0, "groups": [{"type": E.GIARDIA, "count": 4, "interval": 1.4}, {"type": E.INFLUENZA, "count": 5, "interval": 1.2}]},
-				{"delay": 6.0, "groups": [{"type": E.GIARDIA, "count": 6, "interval": 1.2}, {"type": E.STAPHYLOCOCCUS, "count": 6, "interval": 1.0}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 8, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 8, "interval": 1.2}]},
+				{"delay": 5.0, "groups": [{"type": E.RHINOVIRUS, "count": 10, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.E_COLI, "count": 6, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.INFLUENZA, "count": 7, "interval": 1.3}, {"type": E.SALMONELLA, "count": 7, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 11, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.ROTAVIRUS, "count": 8, "interval": 1.2}, {"type": E.RHINOVIRUS, "count": 12, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 13, "interval": 1.0}, {"type": E.DUST_MITE, "count": 13, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.STREP_CHAIN, "count": 12, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.STREP_CHAIN, "count": 14, "interval": 0.9}, {"type": E.E_COLI, "count": 10, "interval": 1.1}]},
+				{"delay": 4.0, "groups": [{"type": E.E_COLI, "count": 10, "interval": 1.0}, {"type": E.INFLUENZA, "count": 10, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 14, "interval": 0.3}, {"type": E.SALMONELLA, "count": 8, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.SALMONELLA, "count": 11, "interval": 1.0}, {"type": E.ROTAVIRUS, "count": 11, "interval": 1.0}, {"type": E.RHINOVIRUS, "count": 16, "interval": 0.8}]},
+				{"delay": 4.0, "groups": [{"type": E.ROTAVIRUS, "count": 12, "interval": 0.9}, {"type": E.RHINOVIRUS, "count": 17, "interval": 0.8}, {"type": E.DUST_MITE, "count": 17, "interval": 0.8}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 15, "interval": 0.3}, {"type": E.DUST_MITE, "count": 9, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 18, "interval": 0.8}, {"type": E.STREP_CHAIN, "count": 18, "interval": 0.8}, {"type": E.E_COLI, "count": 13, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.E_COLI, "count": 17, "interval": 0.7}, {"type": E.E_COLI, "count": 17, "interval": 0.7}, {"type": E.INFLUENZA, "count": 17, "interval": 0.7}]},
+				{"delay": 3.5, "groups": [{"type": E.STREP_CHAIN, "count": 16, "interval": 0.3}, {"type": E.INFLUENZA, "count": 10, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.SALMONELLA, "count": 18, "interval": 0.7}, {"type": E.SALMONELLA, "count": 18, "interval": 0.7}, {"type": E.ROTAVIRUS, "count": 18, "interval": 0.7}]},
+				{"delay": 3.0, "groups": [{"type": E.ROTAVIRUS, "count": 20, "interval": 0.6}, {"type": E.ROTAVIRUS, "count": 20, "interval": 0.6}, {"type": E.RHINOVIRUS, "count": 27, "interval": 0.5}]},
+				{"delay": 3.0, "groups": [{"type": E.RHINOVIRUS, "count": 17, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 11, "interval": 0.9}]},
 			]
 		17:
 			lv.id = 17; lv.level_name = "Toxic Trails"
@@ -204,12 +434,29 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = [[22,14],[13,3],[13,6],[8,11],[10,12],[23,11],[4,10],[22,3]]
 			lv.paths = [[[0,2],[7,2],[7,10],[14,10],[14,2],[21,2],[21,14],[25,14]]]
 			lv.waves = [
-				{"delay": 4.0, "groups": [{"type": E.SALMONELLA, "count": 5, "interval": 1.4}]},
-				{"delay": 4.0, "groups": [{"type": E.SALMONELLA, "count": 4, "interval": 1.2}, {"type": E.ROTAVIRUS, "count": 4, "interval": 1.2}]},
-				{"delay": 5.0, "groups": [{"type": E.SALMONELLA, "count": 6, "interval": 1.0}, {"type": E.INFLUENZA, "count": 4, "interval": 1.4}]},
-				{"delay": 5.0, "groups": [{"type": E.STREP_CHAIN, "count": 10, "interval": 0.6}, {"type": E.SALMONELLA, "count": 4, "interval": 1.2}]},
-				{"delay": 5.0, "groups": [{"type": E.SALMONELLA, "count": 6, "interval": 0.8}, {"type": E.ASPERGILLUS, "count": 4, "interval": 1.4}]},
-				{"delay": 6.0, "groups": [{"type": E.SALMONELLA, "count": 8, "interval": 0.8}, {"type": E.GIARDIA, "count": 3, "interval": 1.6}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 8, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 9, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 11, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.E_COLI, "count": 6, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.INFLUENZA, "count": 7, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 12, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.ROTAVIRUS, "count": 8, "interval": 1.2}, {"type": E.ASPERGILLUS, "count": 5, "interval": 1.6}]},
+				{"delay": 4.5, "groups": [{"type": E.ASPERGILLUS, "count": 5, "interval": 1.5}, {"type": E.RHINOVIRUS, "count": 13, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.STREP_CHAIN, "count": 13, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 14, "interval": 1.0}, {"type": E.STREP_CHAIN, "count": 14, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.STREP_CHAIN, "count": 15, "interval": 0.9}, {"type": E.E_COLI, "count": 10, "interval": 1.1}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 14, "interval": 0.3}, {"type": E.INFLUENZA, "count": 8, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.INFLUENZA, "count": 11, "interval": 1.0}, {"type": E.SALMONELLA, "count": 11, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.SALMONELLA, "count": 12, "interval": 1.0}, {"type": E.ROTAVIRUS, "count": 12, "interval": 1.0}, {"type": E.ASPERGILLUS, "count": 7, "interval": 1.3}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 15, "interval": 0.3}, {"type": E.ASPERGILLUS, "count": 9, "interval": 1.2}]},
+				{"delay": 4.0, "groups": [{"type": E.ASPERGILLUS, "count": 8, "interval": 1.3}, {"type": E.RHINOVIRUS, "count": 18, "interval": 0.8}, {"type": E.DUST_MITE, "count": 18, "interval": 0.8}]},
+				{"delay": 3.5, "groups": [{"type": E.RHINOVIRUS, "count": 19, "interval": 0.8}, {"type": E.DUST_MITE, "count": 19, "interval": 0.8}, {"type": E.STREP_CHAIN, "count": 19, "interval": 0.8}]},
+				{"delay": 3.5, "groups": [{"type": E.STREP_CHAIN, "count": 16, "interval": 0.3}, {"type": E.STREP_CHAIN, "count": 10, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.ROTAVIRUS, "count": 18, "interval": 0.7}, {"type": E.E_COLI, "count": 18, "interval": 0.7}, {"type": E.INFLUENZA, "count": 18, "interval": 0.7}]},
+				{"delay": 3.5, "groups": [{"type": E.ASPERGILLUS, "count": 12, "interval": 1.0}, {"type": E.INFLUENZA, "count": 20, "interval": 0.7}, {"type": E.SALMONELLA, "count": 20, "interval": 0.7}]},
+				{"delay": 3.0, "groups": [{"type": E.RHINOVIRUS, "count": 17, "interval": 0.3}, {"type": E.SALMONELLA, "count": 11, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.INFLUENZA, "count": 21, "interval": 0.6}, {"type": E.ROTAVIRUS, "count": 21, "interval": 0.6}, {"type": E.ASPERGILLUS, "count": 12, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.SALMONELLA, "count": 21, "interval": 0.6}, {"type": E.ASPERGILLUS, "count": 13, "interval": 0.9}, {"type": E.RHINOVIRUS, "count": 30, "interval": 0.5}]},
 			]
 		18:
 			lv.id = 18; lv.level_name = "Contagion"
@@ -218,12 +465,32 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = [[19,12],[9,3],[16,7],[10,15],[22,12],[19,4],[23,6],[3,4]]
 			lv.paths = [[[0,8],[4,8],[4,2],[10,2],[10,14],[18,14],[18,4],[25,4]]]
 			lv.waves = [
-				{"delay": 3.0, "groups": [{"type": E.INFLUENZA, "count": 6, "interval": 1.2}]},
-				{"delay": 4.0, "groups": [{"type": E.ASPERGILLUS, "count": 4, "interval": 1.5}, {"type": E.ROTAVIRUS, "count": 5, "interval": 1.2}]},
-				{"delay": 4.0, "groups": [{"type": E.STREP_CHAIN, "count": 10, "interval": 0.6}, {"type": E.CANDIDA_YEAST, "count": 4, "interval": 1.5}]},
-				{"delay": 5.0, "groups": [{"type": E.INFLUENZA, "count": 8, "interval": 0.8}, {"type": E.SALMONELLA, "count": 5, "interval": 1.0}]},
-				{"delay": 5.0, "groups": [{"type": E.GIARDIA, "count": 4, "interval": 1.4}, {"type": E.ASPERGILLUS, "count": 4, "interval": 1.4}]},
-				{"delay": 5.0, "groups": [{"type": E.ROTAVIRUS, "count": 6, "interval": 0.8}, {"type": E.STREP_CHAIN, "count": 8, "interval": 0.6}, {"type": E.INFLUENZA, "count": 4, "interval": 1.0}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 9, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 9, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 11, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.E_COLI, "count": 7, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.INFLUENZA, "count": 7, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 12, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.ROTAVIRUS, "count": 8, "interval": 1.2}, {"type": E.ASPERGILLUS, "count": 5, "interval": 1.6}]},
+				{"delay": 5.0, "groups": [{"type": E.ASPERGILLUS, "count": 5, "interval": 1.6}, {"type": E.RHINOVIRUS, "count": 13, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.STREP_CHAIN, "count": 13, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 14, "interval": 1.0}, {"type": E.STREP_CHAIN, "count": 14, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.STREP_CHAIN, "count": 15, "interval": 1.0}, {"type": E.E_COLI, "count": 10, "interval": 1.1}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 14, "interval": 0.3}, {"type": E.INFLUENZA, "count": 8, "interval": 0.9}]},
+				{"delay": 4.5, "groups": [{"type": E.INFLUENZA, "count": 11, "interval": 1.1}, {"type": E.SALMONELLA, "count": 11, "interval": 1.1}]},
+				{"delay": 4.0, "groups": [{"type": E.SALMONELLA, "count": 11, "interval": 1.0}, {"type": E.ROTAVIRUS, "count": 11, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 15, "interval": 0.3}, {"type": E.ASPERGILLUS, "count": 9, "interval": 1.2}]},
+				{"delay": 4.0, "groups": [{"type": E.ASPERGILLUS, "count": 8, "interval": 1.3}, {"type": E.RHINOVIRUS, "count": 18, "interval": 0.8}, {"type": E.DUST_MITE, "count": 18, "interval": 0.8}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 18, "interval": 0.8}, {"type": E.DUST_MITE, "count": 18, "interval": 0.8}, {"type": E.STREP_CHAIN, "count": 18, "interval": 0.8}]},
+				{"delay": 4.0, "groups": [{"type": E.STREP_CHAIN, "count": 16, "interval": 0.3}, {"type": E.STREP_CHAIN, "count": 10, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.STREP_CHAIN, "count": 20, "interval": 0.8}, {"type": E.E_COLI, "count": 14, "interval": 0.9}, {"type": E.INFLUENZA, "count": 14, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.E_COLI, "count": 14, "interval": 0.9}, {"type": E.INFLUENZA, "count": 14, "interval": 0.9}, {"type": E.SALMONELLA, "count": 14, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.RHINOVIRUS, "count": 17, "interval": 0.3}, {"type": E.SALMONELLA, "count": 11, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.INFLUENZA, "count": 20, "interval": 0.7}, {"type": E.ROTAVIRUS, "count": 20, "interval": 0.7}, {"type": E.ASPERGILLUS, "count": 12, "interval": 1.0}]},
+				{"delay": 3.5, "groups": [{"type": E.SALMONELLA, "count": 21, "interval": 0.7}, {"type": E.ASPERGILLUS, "count": 12, "interval": 1.0}, {"type": E.RHINOVIRUS, "count": 29, "interval": 0.6}]},
+				{"delay": 3.0, "groups": [{"type": E.DUST_MITE, "count": 19, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 11, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.ASPERGILLUS, "count": 13, "interval": 0.9}, {"type": E.DUST_MITE, "count": 30, "interval": 0.5}, {"type": E.STREP_CHAIN, "count": 30, "interval": 0.5}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 22, "interval": 0.6}, {"type": E.STREP_CHAIN, "count": 31, "interval": 0.5}, {"type": E.E_COLI, "count": 22, "interval": 0.6}]},
 			]
 		19:
 			lv.id = 19; lv.level_name = "Outbreak Ward"
@@ -232,13 +499,34 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = [[3,13],[12,7],[10,2],[8,15],[20,15],[12,4],[22,8],[14,15]]
 			lv.paths = [[[0,4],[5,4],[5,12],[11,12],[11,4],[17,4],[17,12],[22,12],[22,4],[25,4]]]
 			lv.waves = [
-				{"delay": 3.0, "groups": [{"type": E.RHINOVIRUS, "count": 10, "interval": 0.7}, {"type": E.DUST_MITE, "count": 10, "interval": 0.6}]},
-				{"delay": 4.0, "groups": [{"type": E.INFLUENZA, "count": 6, "interval": 1.0}, {"type": E.SALMONELLA, "count": 5, "interval": 1.2}]},
-				{"delay": 4.0, "groups": [{"type": E.ASPERGILLUS, "count": 5, "interval": 1.4}, {"type": E.CANDIDA_YEAST, "count": 6, "interval": 1.2}]},
-				{"delay": 5.0, "groups": [{"type": E.ROTAVIRUS, "count": 6, "interval": 1.0}, {"type": E.STREP_CHAIN, "count": 8, "interval": 0.7}]},
-				{"delay": 5.0, "groups": [{"type": E.GIARDIA, "count": 4, "interval": 1.4}, {"type": E.INFLUENZA, "count": 6, "interval": 0.8}]},
-				{"delay": 5.0, "groups": [{"type": E.SALMONELLA, "count": 6, "interval": 0.8}, {"type": E.ASPERGILLUS, "count": 4, "interval": 1.2}, {"type": E.ROTAVIRUS, "count": 4, "interval": 1.0}]},
-				{"delay": 6.0, "groups": [{"type": E.GIARDIA, "count": 5, "interval": 1.2}, {"type": E.INFLUENZA, "count": 8, "interval": 0.7}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 9, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 10, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 12, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.E_COLI, "count": 7, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.INFLUENZA, "count": 7, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 13, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.ROTAVIRUS, "count": 8, "interval": 1.2}, {"type": E.ASPERGILLUS, "count": 5, "interval": 1.6}]},
+				{"delay": 5.0, "groups": [{"type": E.ASPERGILLUS, "count": 5, "interval": 1.6}, {"type": E.GIARDIA, "count": 5, "interval": 1.6}]},
+				{"delay": 5.0, "groups": [{"type": E.STREP_CHAIN, "count": 14, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 14, "interval": 1.0}, {"type": E.DUST_MITE, "count": 14, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 15, "interval": 1.0}, {"type": E.STREP_CHAIN, "count": 15, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 15, "interval": 0.3}, {"type": E.E_COLI, "count": 8, "interval": 0.9}]},
+				{"delay": 4.5, "groups": [{"type": E.E_COLI, "count": 11, "interval": 1.1}, {"type": E.INFLUENZA, "count": 11, "interval": 1.1}]},
+				{"delay": 4.5, "groups": [{"type": E.INFLUENZA, "count": 11, "interval": 1.1}, {"type": E.SALMONELLA, "count": 11, "interval": 1.1}]},
+				{"delay": 4.0, "groups": [{"type": E.DUST_MITE, "count": 16, "interval": 0.3}, {"type": E.ROTAVIRUS, "count": 9, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.ROTAVIRUS, "count": 12, "interval": 1.0}, {"type": E.ASPERGILLUS, "count": 8, "interval": 1.4}, {"type": E.GIARDIA, "count": 8, "interval": 1.4}]},
+				{"delay": 4.0, "groups": [{"type": E.ASPERGILLUS, "count": 8, "interval": 1.3}, {"type": E.GIARDIA, "count": 8, "interval": 1.3}, {"type": E.RHINOVIRUS, "count": 18, "interval": 0.8}]},
+				{"delay": 4.0, "groups": [{"type": E.STREP_CHAIN, "count": 17, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 10, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 20, "interval": 0.8}, {"type": E.DUST_MITE, "count": 20, "interval": 0.8}, {"type": E.STREP_CHAIN, "count": 20, "interval": 0.8}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 20, "interval": 0.8}, {"type": E.STREP_CHAIN, "count": 20, "interval": 0.8}, {"type": E.E_COLI, "count": 14, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.RHINOVIRUS, "count": 18, "interval": 0.3}, {"type": E.E_COLI, "count": 11, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.E_COLI, "count": 15, "interval": 0.9}, {"type": E.INFLUENZA, "count": 15, "interval": 0.9}, {"type": E.SALMONELLA, "count": 15, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.ASPERGILLUS, "count": 12, "interval": 1.0}, {"type": E.SALMONELLA, "count": 21, "interval": 0.7}, {"type": E.ROTAVIRUS, "count": 21, "interval": 0.7}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 19, "interval": 0.3}, {"type": E.ROTAVIRUS, "count": 11, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.E_COLI, "count": 22, "interval": 0.7}, {"type": E.ASPERGILLUS, "count": 13, "interval": 1.0}, {"type": E.GIARDIA, "count": 13, "interval": 1.0}]},
+				{"delay": 3.0, "groups": [{"type": E.INFLUENZA, "count": 22, "interval": 0.7}, {"type": E.GIARDIA, "count": 13, "interval": 1.0}, {"type": E.RHINOVIRUS, "count": 31, "interval": 0.5}]},
+				{"delay": 3.0, "groups": [{"type": E.STREP_CHAIN, "count": 20, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 12, "interval": 0.9}]},
+				{"delay": 3.0, "groups": [{"type": E.ROTAVIRUS, "count": 23, "interval": 0.6}, {"type": E.DUST_MITE, "count": 32, "interval": 0.5}, {"type": E.STREP_CHAIN, "count": 32, "interval": 0.5}]},
 			]
 		20:
 			lv.id = 20; lv.level_name = "Escalation Finale"
@@ -247,14 +535,36 @@ static func get_level(level_num: int) -> LevelDef:
 			lv.blocked_cells = [[22,8],[6,5],[6,4],[19,9],[10,12],[20,7],[13,4]]
 			lv.paths = [[[0,8],[3,8],[3,2],[8,2],[8,14],[14,14],[14,2],[20,2],[20,14],[25,14]]]
 			lv.waves = [
-				{"delay": 3.0, "groups": [{"type": E.DUST_MITE, "count": 15, "interval": 0.5}]},
-				{"delay": 4.0, "groups": [{"type": E.INFLUENZA, "count": 8, "interval": 0.8}, {"type": E.E_COLI, "count": 8, "interval": 0.8}]},
-				{"delay": 4.0, "groups": [{"type": E.STREP_CHAIN, "count": 12, "interval": 0.5}, {"type": E.SALMONELLA, "count": 6, "interval": 1.0}]},
-				{"delay": 4.0, "groups": [{"type": E.ASPERGILLUS, "count": 5, "interval": 1.2}, {"type": E.ROTAVIRUS, "count": 5, "interval": 1.0}]},
-				{"delay": 5.0, "groups": [{"type": E.CANDIDA_YEAST, "count": 8, "interval": 1.0}, {"type": E.GIARDIA, "count": 4, "interval": 1.4}]},
-				{"delay": 5.0, "groups": [{"type": E.INFLUENZA, "count": 6, "interval": 0.7}, {"type": E.SALMONELLA, "count": 6, "interval": 0.7}, {"type": E.STREP_CHAIN, "count": 8, "interval": 0.6}]},
-				{"delay": 5.0, "groups": [{"type": E.ASPERGILLUS, "count": 6, "interval": 1.0}, {"type": E.ROTAVIRUS, "count": 6, "interval": 0.8}, {"type": E.GIARDIA, "count": 4, "interval": 1.0}]},
-				{"delay": 6.0, "groups": [{"type": E.GIARDIA, "count": 6, "interval": 1.0}, {"type": E.INFLUENZA, "count": 8, "interval": 0.6}, {"type": E.SALMONELLA, "count": 6, "interval": 0.6}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 9, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.DUST_MITE, "count": 10, "interval": 1.2}]},
+				{"delay": 5.5, "groups": [{"type": E.RHINOVIRUS, "count": 13, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.E_COLI, "count": 7, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.INFLUENZA, "count": 7, "interval": 1.3}]},
+				{"delay": 5.0, "groups": [{"type": E.DUST_MITE, "count": 14, "interval": 0.3}]},
+				{"delay": 5.0, "groups": [{"type": E.ROTAVIRUS, "count": 8, "interval": 1.3}, {"type": E.ASPERGILLUS, "count": 5, "interval": 1.6}]},
+				{"delay": 5.0, "groups": [{"type": E.ASPERGILLUS, "count": 6, "interval": 1.6}, {"type": E.GIARDIA, "count": 6, "interval": 1.6}]},
+				{"delay": 5.0, "groups": [{"type": E.STREP_CHAIN, "count": 15, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.CANDIDA_YEAST, "count": 6, "interval": 1.6}, {"type": E.RHINOVIRUS, "count": 15, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 15, "interval": 1.0}, {"type": E.DUST_MITE, "count": 15, "interval": 1.0}]},
+				{"delay": 4.5, "groups": [{"type": E.RHINOVIRUS, "count": 16, "interval": 0.3}]},
+				{"delay": 4.5, "groups": [{"type": E.STREP_CHAIN, "count": 16, "interval": 1.0}, {"type": E.E_COLI, "count": 11, "interval": 1.1}]},
+				{"delay": 4.5, "groups": [{"type": E.E_COLI, "count": 11, "interval": 1.1}, {"type": E.INFLUENZA, "count": 11, "interval": 1.1}]},
+				{"delay": 4.5, "groups": [{"type": E.DUST_MITE, "count": 17, "interval": 0.3}, {"type": E.SALMONELLA, "count": 9, "interval": 0.9}]},
+				{"delay": 4.0, "groups": [{"type": E.SALMONELLA, "count": 12, "interval": 1.0}, {"type": E.ROTAVIRUS, "count": 12, "interval": 1.0}]},
+				{"delay": 4.0, "groups": [{"type": E.ROTAVIRUS, "count": 13, "interval": 1.0}, {"type": E.ASPERGILLUS, "count": 8, "interval": 1.4}, {"type": E.GIARDIA, "count": 8, "interval": 1.4}]},
+				{"delay": 4.0, "groups": [{"type": E.STREP_CHAIN, "count": 18, "interval": 0.3}, {"type": E.GIARDIA, "count": 10, "interval": 1.2}]},
+				{"delay": 4.0, "groups": [{"type": E.GIARDIA, "count": 8, "interval": 1.3}, {"type": E.CANDIDA_YEAST, "count": 8, "interval": 1.3}, {"type": E.RHINOVIRUS, "count": 20, "interval": 0.8}]},
+				{"delay": 4.0, "groups": [{"type": E.CANDIDA_YEAST, "count": 9, "interval": 1.3}, {"type": E.RHINOVIRUS, "count": 20, "interval": 0.8}, {"type": E.DUST_MITE, "count": 20, "interval": 0.8}]},
+				{"delay": 4.0, "groups": [{"type": E.RHINOVIRUS, "count": 18, "interval": 0.3}, {"type": E.DUST_MITE, "count": 11, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 22, "interval": 0.8}, {"type": E.STREP_CHAIN, "count": 22, "interval": 0.8}, {"type": E.E_COLI, "count": 15, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.STREP_CHAIN, "count": 22, "interval": 0.7}, {"type": E.E_COLI, "count": 16, "interval": 0.9}, {"type": E.INFLUENZA, "count": 16, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.DUST_MITE, "count": 19, "interval": 0.3}, {"type": E.INFLUENZA, "count": 12, "interval": 0.9}]},
+				{"delay": 3.5, "groups": [{"type": E.ROTAVIRUS, "count": 21, "interval": 0.7}, {"type": E.SALMONELLA, "count": 21, "interval": 0.7}, {"type": E.ROTAVIRUS, "count": 21, "interval": 0.7}]},
+				{"delay": 3.5, "groups": [{"type": E.ASPERGILLUS, "count": 13, "interval": 1.0}, {"type": E.ROTAVIRUS, "count": 22, "interval": 0.7}, {"type": E.ASPERGILLUS, "count": 13, "interval": 1.0}]},
+				{"delay": 3.5, "groups": [{"type": E.STREP_CHAIN, "count": 20, "interval": 0.3}, {"type": E.ASPERGILLUS, "count": 12, "interval": 1.2}]},
+				{"delay": 3.0, "groups": [{"type": E.CANDIDA_YEAST, "count": 14, "interval": 1.0}, {"type": E.GIARDIA, "count": 14, "interval": 1.0}, {"type": E.CANDIDA_YEAST, "count": 14, "interval": 1.0}]},
+				{"delay": 3.0, "groups": [{"type": E.E_COLI, "count": 23, "interval": 0.6}, {"type": E.CANDIDA_YEAST, "count": 14, "interval": 0.9}, {"type": E.RHINOVIRUS, "count": 34, "interval": 0.5}]},
+				{"delay": 3.0, "groups": [{"type": E.RHINOVIRUS, "count": 21, "interval": 0.3}, {"type": E.RHINOVIRUS, "count": 13, "interval": 0.9}]},
 			]
 		21:
 			lv.id = 21; lv.level_name = "Resistance"

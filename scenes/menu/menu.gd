@@ -60,8 +60,8 @@ func _build_ui() -> void:
 	_title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_title_label.add_theme_font_size_override("font_size", 36)
 	_title_label.add_theme_color_override("font_color", Color8(200, 220, 255))
-	_title_label.position = Vector2(0, 100)
-	_title_label.size = Vector2(1280, 50)
+	_title_label.position = Vector2(0, 50)
+	_title_label.size = Vector2(640, 25)
 	add_child(_title_label)
 
 	# Subtitle
@@ -70,39 +70,39 @@ func _build_ui() -> void:
 	_subtitle_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_subtitle_label.add_theme_font_size_override("font_size", 18)
 	_subtitle_label.add_theme_color_override("font_color", Color8(120, 140, 180))
-	_subtitle_label.position = Vector2(0, 145)
-	_subtitle_label.size = Vector2(1280, 30)
+	_subtitle_label.position = Vector2(0, 73)
+	_subtitle_label.size = Vector2(640, 15)
 	add_child(_subtitle_label)
 
 	# RP display
 	_rp_label = Label.new()
 	_rp_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_rp_label.add_theme_font_size_override("font_size", 16)
+	_rp_label.add_theme_font_size_override("font_size", 18)
 	_rp_label.add_theme_color_override("font_color", Color8(100, 200, 255))
-	_rp_label.position = Vector2(0, 200)
-	_rp_label.size = Vector2(1280, 24)
+	_rp_label.position = Vector2(0, 100)
+	_rp_label.size = Vector2(640, 12)
 	add_child(_rp_label)
 
 	# Stars display
 	_stars_label = Label.new()
 	_stars_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_stars_label.add_theme_font_size_override("font_size", 16)
+	_stars_label.add_theme_font_size_override("font_size", 18)
 	_stars_label.add_theme_color_override("font_color", Color8(255, 220, 80))
-	_stars_label.position = Vector2(0, 224)
-	_stars_label.size = Vector2(1280, 24)
+	_stars_label.position = Vector2(0, 112)
+	_stars_label.size = Vector2(640, 12)
 	add_child(_stars_label)
 
 	# Button container
 	_button_container = VBoxContainer.new()
-	_button_container.position = Vector2(520, 280)
-	_button_container.size = Vector2(240, 280)
-	_button_container.add_theme_constant_override("separation", 15)
+	_button_container.position = Vector2(260, 140)
+	_button_container.size = Vector2(120, 140)
+	_button_container.add_theme_constant_override("separation", 8)
 	add_child(_button_container)
 
 	for i in BUTTON_KEYS.size():
 		var btn := Button.new()
 		btn.text = tr(BUTTON_KEYS[i])
-		btn.custom_minimum_size = Vector2(240, 50)
+		btn.custom_minimum_size = Vector2(120, 25)
 		btn.add_theme_font_size_override("font_size", 18)
 		_style_button(btn, BUTTON_COLORS[i].color, BUTTON_COLORS[i].hover)
 		btn.pressed.connect(_on_button_pressed.bind(i))
@@ -113,11 +113,11 @@ func _build_ui() -> void:
 	_version_label = Label.new()
 	_version_label.text = "v0.3 - Phase E"
 	_version_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_version_label.add_theme_font_size_override("font_size", 14)
+	_version_label.add_theme_font_size_override("font_size", 12)
 	_version_label.add_theme_color_override("font_color", Color8(60, 65, 80))
 	_version_label.set_anchors_preset(PRESET_BOTTOM_WIDE)
-	_version_label.position = Vector2(0, -30)
-	_version_label.size = Vector2(1280, 24)
+	_version_label.position = Vector2(0, -15)
+	_version_label.size = Vector2(640, 12)
 	add_child(_version_label)
 
 
@@ -144,8 +144,8 @@ func _style_button(btn: Button, base_color: Color, hover_color: Color) -> void:
 
 
 func _draw_grid(node: Control) -> void:
-	var win_size := get_viewport_rect().size
-	for x in range(0, int(win_size.x), 40):
+	var win_size := Vector2(640, 360)  # Fixed design resolution
+	for x in range(0, int(win_size.x), 20):
 		node.draw_rect(Rect2(x, 0, 1, win_size.y), GRID_LINE_COLOR)
 	for y in range(0, int(win_size.y), 40):
 		node.draw_rect(Rect2(0, y, win_size.x, 1), GRID_LINE_COLOR)

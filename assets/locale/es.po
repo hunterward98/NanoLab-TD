@@ -207,6 +207,9 @@ msgstr "PI: %d"
 msgid "UI_CHAPTER"
 msgstr "Cap.%d: %s"
 
+msgid "UI_CHAPTER_LOCKED"
+msgstr "Cap.%d: %s (Bloqueado)"
+
 #. Results screen
 msgid "UI_LEVEL_COMPLETE"
 msgstr "NIVEL COMPLETADO!"
@@ -293,6 +296,21 @@ msgid "SETTINGS_AMBIENT_VOLUME"
 msgstr "Volumen Ambiental"
 
 #. Settings — display
+msgid "SETTINGS_WINDOW_MODE"
+msgstr "Modo de Ventana"
+
+msgid "SETTINGS_WINDOWED"
+msgstr "Ventana"
+
+msgid "SETTINGS_FULLSCREEN"
+msgstr "Pantalla Completa"
+
+msgid "SETTINGS_BORDERLESS"
+msgstr "Sin Bordes"
+
+msgid "SETTINGS_WINDOW_SCALE"
+msgstr "Escala de Ventana"
+
 msgid "SETTINGS_TEXT_SCALE"
 msgstr "Escala de Texto"
 

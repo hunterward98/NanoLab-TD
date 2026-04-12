@@ -11,6 +11,8 @@ extends Resource
 @export var text_scale: float = 1.0
 @export var screen_shake: bool = false
 @export var show_fps: bool = false
+@export var window_mode: int = 0  # 0=windowed, 1=fullscreen, 2=borderless
+@export var window_scale: int = 0  # 0=auto-detect, 1=640x360, 2=1280x720, 3=1920x1080
 
 # Gameplay
 @export var default_game_speed: int = 1

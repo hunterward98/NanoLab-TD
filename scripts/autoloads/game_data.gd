@@ -211,30 +211,30 @@ func _init_enemies_t1_t3() -> void:
 	var A := Enums.EnemyAbility
 	var NN := D.NONE
 	# Tier 1
-	enemy_defs[E.RHINOVIRUS]     = _ed(E.RHINOVIRUS,     "Rhinovirus",       30,  60, 0, 1, 5, D.CHEMICAL, NN, Color(.47,.78,.47), 1)
-	enemy_defs[E.E_COLI]         = _ed(E.E_COLI,         "E. coli",          40,  45, 0, 1, 4, D.HEAT,     NN, Color(.55,.82,.39), 1)
-	enemy_defs[E.DUST_MITE]      = _ed(E.DUST_MITE,      "Dust Mite",        15,  80, 0, 1, 3, NN,         NN, Color(.71,.71,.63), 1)
-	enemy_defs[E.CANDIDA_YEAST]  = _ed(E.CANDIDA_YEAST,  "Candida Yeast",    60,  30, 0, 1, 6, D.CHEMICAL, D.COLD, Color(.86,.78,.55), 1, A.SPLIT_ON_DEATH, E.MINI_YEAST, 2)
-	enemy_defs[E.POLLEN_SPORE]   = _ed(E.POLLEN_SPORE,   "Pollen Spore",     25,  65, 0, 1, 4, D.COLD,     NN, Color(.78,.78,.31), 1, A.RANGE_DEBUFF, E.POLLEN_SPORE, 0, 0, 60)
-	enemy_defs[E.STAPHYLOCOCCUS] = _ed(E.STAPHYLOCOCCUS, "Staphylococcus",   50,  50, 2, 1, 5, D.CHEMICAL, NN, Color(.71,.63,.39), 1)
+	enemy_defs[E.RHINOVIRUS]     = _ed(E.RHINOVIRUS,     "Rhinovirus",       60,  60, 0, 1, 5, D.CHEMICAL, NN, Color(.47,.78,.47), 1)
+	enemy_defs[E.E_COLI]         = _ed(E.E_COLI,         "E. coli",          80,  45, 0, 1, 4, D.HEAT,     NN, Color(.55,.82,.39), 1)
+	enemy_defs[E.DUST_MITE]      = _ed(E.DUST_MITE,      "Dust Mite",        30,  80, 0, 1, 3, NN,         NN, Color(.71,.71,.63), 1)
+	enemy_defs[E.CANDIDA_YEAST]  = _ed(E.CANDIDA_YEAST,  "Candida Yeast",   120,  30, 0, 1, 6, D.CHEMICAL, D.COLD, Color(.86,.78,.55), 1, A.SPLIT_ON_DEATH, E.MINI_YEAST, 2)
+	enemy_defs[E.POLLEN_SPORE]   = _ed(E.POLLEN_SPORE,   "Pollen Spore",     50,  65, 0, 1, 4, D.COLD,     NN, Color(.78,.78,.31), 1, A.RANGE_DEBUFF, E.POLLEN_SPORE, 0, 0, 60)
+	enemy_defs[E.STAPHYLOCOCCUS] = _ed(E.STAPHYLOCOCCUS, "Staphylococcus",  100,  50, 2, 1, 5, D.CHEMICAL, NN, Color(.71,.63,.39), 1)
 	# Tier 2
-	enemy_defs[E.INFLUENZA]   = _ed(E.INFLUENZA,   "Influenza",     80,  50, 0, 2, 8, NN,         D.LIGHT,    Color(.39,.59,.86), 2, A.MUTATE_AT_HALF)
-	enemy_defs[E.SALMONELLA]  = _ed(E.SALMONELLA,  "Salmonella",    70,  60, 0, 2, 7, D.HEAT,     NN,         Color(.47,.71,.78), 2, A.TOXIN_TRAIL, E.SALMONELLA, 0, 0, 40)
-	enemy_defs[E.STREP_CHAIN] = _ed(E.STREP_CHAIN, "Strep Chain",   45,  40, 0, 2, 6, D.CHEMICAL, NN,         Color(.55,.55,.86), 2, A.CHAIN_LINK, E.STREP_CHAIN, 0, 0, 0.15)
-	enemy_defs[E.ASPERGILLUS] = _ed(E.ASPERGILLUS, "Aspergillus",   90,  35, 0, 2, 9, D.HEAT,     D.CHEMICAL, Color(.39,.51,.39), 2, A.SPAWN_ON_DEATH, E.TINY_SPORE, 3)
-	enemy_defs[E.ROTAVIRUS]   = _ed(E.ROTAVIRUS,   "Rotavirus",     75,  50, 0, 2, 7, D.CHEMICAL, NN,         Color(.47,.47,.78), 2, A.SPEED_BUFF, E.ROTAVIRUS, 0, 0, 80)
-	enemy_defs[E.GIARDIA]     = _ed(E.GIARDIA,     "Giardia",      120,  30, 8, 2,10, D.CHEMICAL, NN,         Color(.39,.63,.71), 2)
-	enemy_defs[E.RINGWORM]    = _ed(E.RINGWORM,    "Ringworm",      85,  50, 3, 1, 8, D.PHYSICAL, NN,         Color(.78,.63,.47), 2)
-	enemy_defs[E.AMOEBA]      = _ed(E.AMOEBA,      "Amoeba",        70,  40, 0, 1, 7, D.BIO,      NN,         Color(.47,.71,.63), 2, A.REGENERATION, 0, 0, 3.0)
+	enemy_defs[E.INFLUENZA]   = _ed(E.INFLUENZA,   "Influenza",    160,  50, 0, 2, 8, NN,         D.LIGHT,    Color(.39,.59,.86), 2, A.MUTATE_AT_HALF)
+	enemy_defs[E.SALMONELLA]  = _ed(E.SALMONELLA,  "Salmonella",   140,  60, 0, 2, 7, D.HEAT,     NN,         Color(.47,.71,.78), 2, A.TOXIN_TRAIL, E.SALMONELLA, 0, 0, 40)
+	enemy_defs[E.STREP_CHAIN] = _ed(E.STREP_CHAIN, "Strep Chain",   90,  40, 0, 2, 6, D.CHEMICAL, NN,         Color(.55,.55,.86), 2, A.CHAIN_LINK, E.STREP_CHAIN, 0, 0, 0.15)
+	enemy_defs[E.ASPERGILLUS] = _ed(E.ASPERGILLUS, "Aspergillus",  180,  35, 0, 2, 9, D.HEAT,     D.CHEMICAL, Color(.39,.51,.39), 2, A.SPAWN_ON_DEATH, E.TINY_SPORE, 3)
+	enemy_defs[E.ROTAVIRUS]   = _ed(E.ROTAVIRUS,   "Rotavirus",    150,  50, 0, 2, 7, D.CHEMICAL, NN,         Color(.47,.47,.78), 2, A.SPEED_BUFF, E.ROTAVIRUS, 0, 0, 80)
+	enemy_defs[E.GIARDIA]     = _ed(E.GIARDIA,     "Giardia",      240,  30, 8, 2,10, D.CHEMICAL, NN,         Color(.39,.63,.71), 2)
+	enemy_defs[E.RINGWORM]    = _ed(E.RINGWORM,    "Ringworm",     170,  50, 3, 1, 8, D.PHYSICAL, NN,         Color(.78,.63,.47), 2)
+	enemy_defs[E.AMOEBA]      = _ed(E.AMOEBA,      "Amoeba",       140,  40, 0, 1, 7, D.BIO,      NN,         Color(.47,.71,.63), 2, A.REGENERATION, 0, 0, 3.0)
 	# Tier 3
-	enemy_defs[E.MRSA]         = _ed(E.MRSA,         "MRSA",         200, 45,12, 3,15, D.HEAT,     D.CHEMICAL, Color(.71,.39,.78), 3)
-	enemy_defs[E.NOROVIRUS]    = _ed(E.NOROVIRUS,    "Norovirus",    100, 65, 0, 2,10, D.COLD,     NN,         Color(.67,.47,.86), 3)
-	enemy_defs[E.TUBERCULOSIS] = _ed(E.TUBERCULOSIS, "Tuberculosis", 350, 20,20, 4,25, D.HEAT,     D.CHEMICAL, Color(.63,.51,.71), 3)
-	enemy_defs[E.PLASMODIUM]   = _ed(E.PLASMODIUM,   "Plasmodium",   150, 50, 0, 3,15, D.CHEMICAL, NN,         Color(.78,.39,.39), 3, A.PERIODIC_SHIELD, E.PLASMODIUM, 0, 0, 4.0)
-	enemy_defs[E.HOOKWORM]     = _ed(E.HOOKWORM,     "Hookworm",     180, 45, 5, 3,15, D.COLD,     NN,         Color(.71,.55,.63), 3, A.REGENERATION, E.HOOKWORM, 0, 5.0)
-	enemy_defs[E.H_PYLORI]     = _ed(E.H_PYLORI,     "H. pylori",    160, 45, 5, 3,12, D.HEAT,     D.CHEMICAL, Color(.59,.63,.51), 3)
-	enemy_defs[E.TAPEWORM]     = _ed(E.TAPEWORM,     "Tapeworm",     280, 35, 8, 3,15, D.PHYSICAL, D.CHEMICAL, Color(.82,.71,.55), 3, A.CHAIN_LINK, 0, 0, 0, 0.15)
-	enemy_defs[E.TOXOPLASMA]   = _ed(E.TOXOPLASMA,   "Toxoplasma",   160, 55, 0, 3,12, D.BIO,      D.HEAT,     Color(.55,.78,.63), 3, A.PHASE_SHIFT, 0, 0, 0, 8.0)
+	enemy_defs[E.MRSA]         = _ed(E.MRSA,         "MRSA",         400, 45,12, 3,15, D.HEAT,     D.CHEMICAL, Color(.71,.39,.78), 3)
+	enemy_defs[E.NOROVIRUS]    = _ed(E.NOROVIRUS,    "Norovirus",    200, 65, 0, 2,10, D.COLD,     NN,         Color(.67,.47,.86), 3)
+	enemy_defs[E.TUBERCULOSIS] = _ed(E.TUBERCULOSIS, "Tuberculosis", 700, 20,20, 4,25, D.HEAT,     D.CHEMICAL, Color(.63,.51,.71), 3)
+	enemy_defs[E.PLASMODIUM]   = _ed(E.PLASMODIUM,   "Plasmodium",   300, 50, 0, 3,15, D.CHEMICAL, NN,         Color(.78,.39,.39), 3, A.PERIODIC_SHIELD, E.PLASMODIUM, 0, 0, 4.0)
+	enemy_defs[E.HOOKWORM]     = _ed(E.HOOKWORM,     "Hookworm",     360, 45, 5, 3,15, D.COLD,     NN,         Color(.71,.55,.63), 3, A.REGENERATION, E.HOOKWORM, 0, 5.0)
+	enemy_defs[E.H_PYLORI]     = _ed(E.H_PYLORI,     "H. pylori",    320, 45, 5, 3,12, D.HEAT,     D.CHEMICAL, Color(.59,.63,.51), 3)
+	enemy_defs[E.TAPEWORM]     = _ed(E.TAPEWORM,     "Tapeworm",     560, 35, 8, 3,15, D.PHYSICAL, D.CHEMICAL, Color(.82,.71,.55), 3, A.CHAIN_LINK, 0, 0, 0, 0.15)
+	enemy_defs[E.TOXOPLASMA]   = _ed(E.TOXOPLASMA,   "Toxoplasma",   320, 55, 0, 3,12, D.BIO,      D.HEAT,     Color(.55,.78,.63), 3, A.PHASE_SHIFT, 0, 0, 0, 8.0)
 
 func _init_enemies_t4_t5() -> void:
 	var E := Enums.EnemyType
@@ -242,33 +242,33 @@ func _init_enemies_t4_t5() -> void:
 	var A := Enums.EnemyAbility
 	var NN := D.NONE
 	# Tier 4
-	enemy_defs[E.HIV]                    = _ed(E.HIV,                    "HIV",             250, 40, 0, 5,20, D.LIGHT,    D.BIO,      Color(.86,.31,.31), 4, A.DISABLE_TOWER, E.HIV, 0, 0, 50)
-	enemy_defs[E.RABIES_VIRUS]           = _ed(E.RABIES_VIRUS,           "Rabies Virus",    200, 70, 0, 4,18, D.COLD,     D.HEAT,     Color(.94,.39,.39), 4, A.ENRAGE_AURA, E.RABIES_VIRUS, 0, 0, 100)
-	enemy_defs[E.ANTHRAX_SPORE]          = _ed(E.ANTHRAX_SPORE,          "Anthrax Spore",   400, 25,15, 5,30, D.CHEMICAL, NN,         Color(.78,.31,.24), 4, A.TOXIC_DEATH, E.ANTHRAX_SPORE, 0, 0, 60)
-	enemy_defs[E.C_DIFFICILE]            = _ed(E.C_DIFFICILE,            "C. difficile",    280, 40, 5, 4,22, D.HEAT,     D.CHEMICAL, Color(.71,.39,.31), 4, A.REGENERATION | A.CHEMICAL_HEALS, E.C_DIFFICILE, 0, 10.0)
-	enemy_defs[E.PRION]                  = _ed(E.PRION,                  "Prion",           100, 50, 0, 8,40, NN,         NN,         Color(1,.24,.24), 4, A.UNKILLABLE, E.PRION, 0, 0, 3.0)
-	enemy_defs[E.NECROTIZING_FASCIITIS]  = _ed(E.NECROTIZING_FASCIITIS,  "Nec. Fasciitis",  220, 65, 0, 5,25, D.LIGHT,    NN,         Color(.90,.27,.27), 4, A.POWER_SCALING)
-	enemy_defs[E.BOTULINUM]  = _ed(E.BOTULINUM, "Botulinum", 350, 30,10, 4,25, D.PHYSICAL, D.COLD,     Color(.71,.47,.39), 4, A.TOXIC_DEATH | A.SPEED_BUFF, 0, 0, 0, 60)
-	enemy_defs[E.CORDYCEPS]  = _ed(E.CORDYCEPS, "Cordyceps", 240, 50, 0, 4,20, D.BIO,      D.PHYSICAL, Color(.47,.63,.39), 4, A.INFECT_TOWER | A.SPAWN_ON_DEATH, E.CORDYCEPS_SPORELING, 3, 0, 40)
+	enemy_defs[E.HIV]                    = _ed(E.HIV,                    "HIV",             500, 40, 0, 5,20, D.LIGHT,    D.BIO,      Color(.86,.31,.31), 4, A.DISABLE_TOWER, E.HIV, 0, 0, 50)
+	enemy_defs[E.RABIES_VIRUS]           = _ed(E.RABIES_VIRUS,           "Rabies Virus",    400, 70, 0, 4,18, D.COLD,     D.HEAT,     Color(.94,.39,.39), 4, A.ENRAGE_AURA, E.RABIES_VIRUS, 0, 0, 100)
+	enemy_defs[E.ANTHRAX_SPORE]          = _ed(E.ANTHRAX_SPORE,          "Anthrax Spore",   800, 25,15, 5,30, D.CHEMICAL, NN,         Color(.78,.31,.24), 4, A.TOXIC_DEATH, E.ANTHRAX_SPORE, 0, 0, 60)
+	enemy_defs[E.C_DIFFICILE]            = _ed(E.C_DIFFICILE,            "C. difficile",    560, 40, 5, 4,22, D.HEAT,     D.CHEMICAL, Color(.71,.39,.31), 4, A.REGENERATION | A.CHEMICAL_HEALS, E.C_DIFFICILE, 0, 10.0)
+	enemy_defs[E.PRION]                  = _ed(E.PRION,                  "Prion",           200, 50, 0, 8,40, NN,         NN,         Color(1,.24,.24), 4, A.UNKILLABLE, E.PRION, 0, 0, 3.0)
+	enemy_defs[E.NECROTIZING_FASCIITIS]  = _ed(E.NECROTIZING_FASCIITIS,  "Nec. Fasciitis",  440, 65, 0, 5,25, D.LIGHT,    NN,         Color(.90,.27,.27), 4, A.POWER_SCALING)
+	enemy_defs[E.BOTULINUM]  = _ed(E.BOTULINUM, "Botulinum", 700, 30,10, 4,25, D.PHYSICAL, D.COLD,     Color(.71,.47,.39), 4, A.TOXIC_DEATH | A.SPEED_BUFF, 0, 0, 0, 60)
+	enemy_defs[E.CORDYCEPS]  = _ed(E.CORDYCEPS, "Cordyceps", 480, 50, 0, 4,20, D.BIO,      D.PHYSICAL, Color(.47,.63,.39), 4, A.INFECT_TOWER | A.SPAWN_ON_DEATH, E.CORDYCEPS_SPORELING, 3, 0, 40)
 	# Tier 5
-	enemy_defs[E.EBOLA_VIRUS]    = _ed(E.EBOLA_VIRUS,    "Ebola Virus",    800, 40, 5, 8, 50, D.COLD,     NN,    Color(1,.71,.20), 5, A.HEMORRHAGE, E.RHINOVIRUS, 1, 0, 200)
-	enemy_defs[E.BUBONIC_PLAGUE] = _ed(E.BUBONIC_PLAGUE,  "Bubonic Plague", 1200, 20,10,10, 80, D.HEAT,    D.COLD, Color(1,.78,.24), 5, A.INFECT_TOWER, E.BUBONIC_PLAGUE, 0, 0, 40)
-	enemy_defs[E.SMALLPOX]       = _ed(E.SMALLPOX,       "Smallpox",       1000, 30, 5, 8, 60, D.LIGHT,   NN,    Color(1,.75,.27), 5, A.CREATE_NODES, E.POX_NODE, 1, 0, 200)
-	enemy_defs[E.BIOFILM_COLONY] = _ed(E.BIOFILM_COLONY, "Biofilm Colony",  600, 25, 0,10, 70, NN,        NN,    Color(1,.82,.31), 5, A.SHIELD_AURA, E.BIOFILM_COLONY, 0, 0, 100)
-	enemy_defs[E.SUPERBUG]       = _ed(E.SUPERBUG,       "Superbug",       1500, 35,25,15,100, NN,        NN,    Color(1,.86,.39), 5, A.REQUIRE_DEBUFF, E.SUPERBUG, 0, 0, 8.0)
-	enemy_defs[E.PANDEMIC_OMEGA] = _ed(E.PANDEMIC_OMEGA, "Pandemic Omega", 3000, 30,15,20,200, NN,        NN,    Color(1,.20,.20), 5, A.PHASE_SHIFT, E.RHINOVIRUS, 2, 15.0)
-	enemy_defs[E.NAEGLERIA]      = _ed(E.NAEGLERIA,      "Naegleria",       900, 45, 5, 8, 50, D.PHYSICAL, D.BIO, Color(.86,.39,.47), 5, A.DISABLE_TOWER | A.REGENERATION, 0, 0, 15.0, 50)
-	enemy_defs[E.PRION_SPRINTER] = _ed(E.PRION_SPRINTER, "Prion Sprinter",   60, 95, 0, 2, 10, D.PHYSICAL, NN,   Color(1,.39,.39), 5)
+	enemy_defs[E.EBOLA_VIRUS]    = _ed(E.EBOLA_VIRUS,    "Ebola Virus",   1600, 40, 5, 8, 50, D.COLD,     NN,    Color(1,.71,.20), 5, A.HEMORRHAGE, E.RHINOVIRUS, 1, 0, 200)
+	enemy_defs[E.BUBONIC_PLAGUE] = _ed(E.BUBONIC_PLAGUE,  "Bubonic Plague", 2400, 20,10,10, 80, D.HEAT,    D.COLD, Color(1,.78,.24), 5, A.INFECT_TOWER, E.BUBONIC_PLAGUE, 0, 0, 40)
+	enemy_defs[E.SMALLPOX]       = _ed(E.SMALLPOX,       "Smallpox",       2000, 30, 5, 8, 60, D.LIGHT,   NN,    Color(1,.75,.27), 5, A.CREATE_NODES, E.POX_NODE, 1, 0, 200)
+	enemy_defs[E.BIOFILM_COLONY] = _ed(E.BIOFILM_COLONY, "Biofilm Colony", 1200, 25, 0,10, 70, NN,        NN,    Color(1,.82,.31), 5, A.SHIELD_AURA, E.BIOFILM_COLONY, 0, 0, 100)
+	enemy_defs[E.SUPERBUG]       = _ed(E.SUPERBUG,       "Superbug",       3000, 35,25,15,100, NN,        NN,    Color(1,.86,.39), 5, A.REQUIRE_DEBUFF, E.SUPERBUG, 0, 0, 8.0)
+	enemy_defs[E.PANDEMIC_OMEGA] = _ed(E.PANDEMIC_OMEGA, "Pandemic Omega", 6000, 30,15,20,200, NN,        NN,    Color(1,.20,.20), 5, A.PHASE_SHIFT, E.RHINOVIRUS, 2, 15.0)
+	enemy_defs[E.NAEGLERIA]      = _ed(E.NAEGLERIA,      "Naegleria",      1800, 45, 5, 8, 50, D.PHYSICAL, D.BIO, Color(.86,.39,.47), 5, A.DISABLE_TOWER | A.REGENERATION, 0, 0, 15.0, 50)
+	enemy_defs[E.PRION_SPRINTER] = _ed(E.PRION_SPRINTER, "Prion Sprinter",  120, 95, 0, 2, 10, D.PHYSICAL, NN,   Color(1,.39,.39), 5)
 	enemy_defs[E.PRION_SPRINTER].weakness2 = Enums.DamageCategory.LIGHT
 
 func _init_enemies_spawned() -> void:
 	var E := Enums.EnemyType
 	var D := Enums.DamageCategory
 	var NN := D.NONE
-	enemy_defs[E.MINI_YEAST] = _ed(E.MINI_YEAST, "Mini Yeast",  20, 35, 0, 1, 2, D.CHEMICAL, NN, Color(.86,.78,.55), 1)
-	enemy_defs[E.TINY_SPORE] = _ed(E.TINY_SPORE, "Tiny Spore",  10, 70, 0, 1, 1, D.HEAT,     NN, Color(.39,.51,.39), 1)
-	enemy_defs[E.POX_NODE]   = _ed(E.POX_NODE,   "Pox Node",   100,  0, 0, 0,10, D.LIGHT,    NN, Color(.78,.39,.39), 3, 0, E.DUST_MITE, 1, 0, 5.0)
-	enemy_defs[E.CORDYCEPS_SPORELING] = _ed(E.CORDYCEPS_SPORELING, "Cordyceps Sporeling", 20, 70, 0, 1, 1, D.BIO, NN, Color(.55,.71,.47), 1)
+	enemy_defs[E.MINI_YEAST] = _ed(E.MINI_YEAST, "Mini Yeast",  40, 35, 0, 1, 2, D.CHEMICAL, NN, Color(.86,.78,.55), 1)
+	enemy_defs[E.TINY_SPORE] = _ed(E.TINY_SPORE, "Tiny Spore",  20, 70, 0, 1, 1, D.HEAT,     NN, Color(.39,.51,.39), 1)
+	enemy_defs[E.POX_NODE]   = _ed(E.POX_NODE,   "Pox Node",   200,  0, 0, 0,10, D.LIGHT,    NN, Color(.78,.39,.39), 3, 0, E.DUST_MITE, 1, 0, 5.0)
+	enemy_defs[E.CORDYCEPS_SPORELING] = _ed(E.CORDYCEPS_SPORELING, "Cordyceps Sporeling", 40, 70, 0, 1, 1, D.BIO, NN, Color(.55,.71,.47), 1)
 	# Dual weakness updates for existing enemies
 	enemy_defs[E.STAPHYLOCOCCUS].weakness2 = Enums.DamageCategory.PHYSICAL
 	enemy_defs[E.CANDIDA_YEAST].weakness2 = Enums.DamageCategory.BIO
@@ -288,16 +288,16 @@ func _init_bosses() -> void:
 	var NN := Enums.DamageCategory.NONE
 	var mb := _make_boss
 
-	enemy_defs[E.BOSS_MEGA_RHINOVIRUS] = mb.call(E.BOSS_MEGA_RHINOVIRUS, "MEGA-RHINOVIRUS", 500, 30, 0, 5, 50, NN, NN, Color(.55,.94,.55), A.SPAWN_ON_DEATH, E.RHINOVIRUS, 6, 0, 0, 1)
-	enemy_defs[E.BOSS_ULTRA_SALMONELLA] = mb.call(E.BOSS_ULTRA_SALMONELLA, "ULTRA-SALMONELLA REX", 1500, 35, 0, 10, 100, NN, NN, Color(.55,.82,.90), A.TOXIN_TRAIL | A.REGENERATION | A.ENRAGE_AURA, 0, 0, 5.0, 100, 2)
-	enemy_defs[E.BOSS_OMEGA_TUBERCULOSIS] = mb.call(E.BOSS_OMEGA_TUBERCULOSIS, "OMEGA TUBERCULOSIS", 3000, 15, 30, 15, 200, NN, NN, Color(.71,.59,.82), A.PERIODIC_SHIELD | A.CHEMICAL_HEALS, 0, 0, 0, 4.0, 3)
-	enemy_defs[E.BOSS_PRION_PRIME] = mb.call(E.BOSS_PRION_PRIME, "PRION PRIME", 2000, 40, 0, 20, 300, NN, NN, Color(1,.31,.31), A.UNKILLABLE | A.PHASE_SHIFT | A.POWER_SCALING, 0, 0, 0, 8.0, 4)
-	enemy_defs[E.BOSS_SUPERBUG_SUPREME] = mb.call(E.BOSS_SUPERBUG_SUPREME, "THE SUPERBUG SUPREME", 5000, 30, 25, 25, 400, NN, NN, Color(1,.94,.47), A.REQUIRE_DEBUFF | A.SHIELD_AURA | A.REGENERATION, 0, 0, 10.0, 100, 5)
-	enemy_defs[E.BOSS_PANDEMIC_OMEGA] = mb.call(E.BOSS_PANDEMIC_OMEGA, "PANDEMIC OMEGA PRIME", 8000, 25, 15, 30, 500, NN, NN, Color(1,.27,.27), A.PHASE_SHIFT | A.CREATE_NODES | A.SPAWN_ON_DEATH, E.RHINOVIRUS, 4, 0, 200, 6)
-	enemy_defs[E.BOSS_CORDYCEPS_COLOSSUS] = mb.call(E.BOSS_CORDYCEPS_COLOSSUS, "CORDYCEPS COLOSSUS", 6000, 35, 0, 30, 500, NN, NN, Color(.55,.78,.47), A.INFECT_TOWER | A.SPAWN_ON_DEATH | A.ENRAGE_AURA, E.CORDYCEPS_SPORELING, 6, 0, 100, 7)
-	enemy_defs[E.BOSS_NAEGLERIA_DEVOURER] = mb.call(E.BOSS_NAEGLERIA_DEVOURER, "NAEGLERIA THE DEVOURER", 10000, 40, 5, 40, 600, NN, NN, Color(.94,.47,.55), A.DISABLE_TOWER | A.HEMORRHAGE | A.REGENERATION, 0, 0, 20.0, 200, 8)
-	enemy_defs[E.BOSS_BIOFILM_LEVIATHAN] = mb.call(E.BOSS_BIOFILM_LEVIATHAN, "BIOFILM LEVIATHAN", 12000, 20, 0, 50, 800, NN, NN, Color(1,.90,.39), A.SHIELD_AURA | A.CREATE_NODES | A.SPEED_BUFF, E.POX_NODE, 2, 0, 150, 9)
-	enemy_defs[E.BOSS_PATIENT_ZERO] = mb.call(E.BOSS_PATIENT_ZERO, "PATIENT ZERO", 20000, 30, 15, 99, 1000, NN, NN, Color(1,.16,.16), A.PHASE_SHIFT | A.CREATE_NODES | A.SPAWN_ON_DEATH | A.REGENERATION | A.SHIELD_AURA | A.DISABLE_TOWER, E.RHINOVIRUS, 6, 25.0, 200, 10)
+	enemy_defs[E.BOSS_MEGA_RHINOVIRUS] = mb.call(E.BOSS_MEGA_RHINOVIRUS, "MEGA-RHINOVIRUS", 1000, 30, 0, 5, 50, NN, NN, Color(.55,.94,.55), A.SPAWN_ON_DEATH, E.RHINOVIRUS, 6, 0, 0, 1)
+	enemy_defs[E.BOSS_ULTRA_SALMONELLA] = mb.call(E.BOSS_ULTRA_SALMONELLA, "ULTRA-SALMONELLA REX", 3000, 35, 0, 10, 100, NN, NN, Color(.55,.82,.90), A.TOXIN_TRAIL | A.REGENERATION | A.ENRAGE_AURA, 0, 0, 5.0, 100, 2)
+	enemy_defs[E.BOSS_OMEGA_TUBERCULOSIS] = mb.call(E.BOSS_OMEGA_TUBERCULOSIS, "OMEGA TUBERCULOSIS", 6000, 15, 30, 15, 200, NN, NN, Color(.71,.59,.82), A.PERIODIC_SHIELD | A.CHEMICAL_HEALS, 0, 0, 0, 4.0, 3)
+	enemy_defs[E.BOSS_PRION_PRIME] = mb.call(E.BOSS_PRION_PRIME, "PRION PRIME", 4000, 40, 0, 20, 300, NN, NN, Color(1,.31,.31), A.UNKILLABLE | A.PHASE_SHIFT | A.POWER_SCALING, 0, 0, 0, 8.0, 4)
+	enemy_defs[E.BOSS_SUPERBUG_SUPREME] = mb.call(E.BOSS_SUPERBUG_SUPREME, "THE SUPERBUG SUPREME", 10000, 30, 25, 25, 400, NN, NN, Color(1,.94,.47), A.REQUIRE_DEBUFF | A.SHIELD_AURA | A.REGENERATION, 0, 0, 10.0, 100, 5)
+	enemy_defs[E.BOSS_PANDEMIC_OMEGA] = mb.call(E.BOSS_PANDEMIC_OMEGA, "PANDEMIC OMEGA PRIME", 16000, 25, 15, 30, 500, NN, NN, Color(1,.27,.27), A.PHASE_SHIFT | A.CREATE_NODES | A.SPAWN_ON_DEATH, E.RHINOVIRUS, 4, 0, 200, 6)
+	enemy_defs[E.BOSS_CORDYCEPS_COLOSSUS] = mb.call(E.BOSS_CORDYCEPS_COLOSSUS, "CORDYCEPS COLOSSUS", 12000, 35, 0, 30, 500, NN, NN, Color(.55,.78,.47), A.INFECT_TOWER | A.SPAWN_ON_DEATH | A.ENRAGE_AURA, E.CORDYCEPS_SPORELING, 6, 0, 100, 7)
+	enemy_defs[E.BOSS_NAEGLERIA_DEVOURER] = mb.call(E.BOSS_NAEGLERIA_DEVOURER, "NAEGLERIA THE DEVOURER", 20000, 40, 5, 40, 600, NN, NN, Color(.94,.47,.55), A.DISABLE_TOWER | A.HEMORRHAGE | A.REGENERATION, 0, 0, 20.0, 200, 8)
+	enemy_defs[E.BOSS_BIOFILM_LEVIATHAN] = mb.call(E.BOSS_BIOFILM_LEVIATHAN, "BIOFILM LEVIATHAN", 24000, 20, 0, 50, 800, NN, NN, Color(1,.90,.39), A.SHIELD_AURA | A.CREATE_NODES | A.SPEED_BUFF, E.POX_NODE, 2, 0, 150, 9)
+	enemy_defs[E.BOSS_PATIENT_ZERO] = mb.call(E.BOSS_PATIENT_ZERO, "PATIENT ZERO", 40000, 30, 15, 99, 1000, NN, NN, Color(1,.16,.16), A.PHASE_SHIFT | A.CREATE_NODES | A.SPAWN_ON_DEATH | A.REGENERATION | A.SHIELD_AURA | A.DISABLE_TOWER, E.RHINOVIRUS, 6, 25.0, 200, 10)
 
 func _init_research() -> void:
 	research_nodes = []

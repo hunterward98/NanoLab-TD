@@ -55,7 +55,7 @@ func _build_grid() -> void:
 func _build_side_panel() -> void:
 	var panel := PanelContainer.new()
 	panel.position = Vector2(GameState.GRID_COLS * GameState.CELL_SIZE + 4, 0)
-	panel.size = Vector2(GameState.PANEL_WIDTH - 8, 720)
+	panel.size = Vector2(GameState.PANEL_WIDTH - 4, 360)
 	var sb := StyleBoxFlat.new()
 	sb.bg_color = Color8(22, 26, 35)
 	sb.set_content_margin_all(8)
@@ -203,7 +203,7 @@ func _update_tool_buttons() -> void:
 func _build_status_bar() -> void:
 	_status_label = Label.new()
 	_status_label.position = Vector2(4, 700)
-	_status_label.add_theme_font_size_override("font_size", 12)
+	_status_label.add_theme_font_size_override("font_size", 24)
 	_status_label.add_theme_color_override("font_color", Color8(150, 160, 180))
 	add_child(_status_label)
 	_set_status("Ready. Select a tool and click the grid.")

@@ -15,8 +15,8 @@ const GAME_AREA_W := GRID_COLS * CELL_SIZE  # 1040
 const GAME_AREA_H := GRID_ROWS * CELL_SIZE  # 680
 const PANEL_X := GAME_AREA_W  # 1040
 
-const TOWER_BTN_SIZE := 50
-const TOWER_BTN_PAD := 8
+const TOWER_BTN_SIZE := 25
+const TOWER_BTN_PAD := 4
 const TOWER_BTNS_PER_ROW := 2
 const SPEED_VALUES := [1.0, 2.0, 3.0]
 
@@ -39,6 +39,10 @@ var speed_index: int = 0
 var inspected_tower: Node2D = null
 var inspected_gx: int = -1
 var inspected_gy: int = -1
+
+# Grid redraw tracking
+var _prev_hover_gx: int = -1
+var _prev_hover_gy: int = -1
 
 # End game
 var end_timer: float = 0.0
@@ -172,7 +176,12 @@ func _process(dt: float) -> void:
 	_update_hud()
 	_update_tower_panel()
 	_update_pause_menu()
-	grid_renderer.queue_redraw()
+
+	# Only redraw grid when hover cell changes
+	if gs.hover_gx != _prev_hover_gx or gs.hover_gy != _prev_hover_gy:
+		_prev_hover_gx = gs.hover_gx
+		_prev_hover_gy = gs.hover_gy
+		grid_renderer.queue_redraw()
 
 
 func _setup_camera() -> void:
@@ -218,6 +227,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			inspected_tower = null
 			inspected_gx = -1
 			inspected_gy = -1
+			grid_renderer.queue_redraw()
 		else:
 			paused = true
 		return
@@ -276,6 +286,7 @@ func _handle_click(mpos: Vector2) -> void:
 		inspected_tower = null
 		inspected_gx = -1
 		inspected_gy = -1
+		grid_renderer.queue_redraw()
 
 
 func _handle_right_click(mpos: Vector2) -> void:
@@ -307,6 +318,7 @@ func _place_tower(gx: int, gy: int, type: int) -> void:
 	tower.grid_y = gy
 	tower.position = GameState.grid_to_world(gx, gy)
 	tower_container.add_child(tower)
+	grid_renderer.queue_redraw()
 
 
 func _inspect_tower_at(gx: int, gy: int) -> void:
@@ -317,6 +329,7 @@ func _inspect_tower_at(gx: int, gy: int) -> void:
 			inspected_tower = tower
 			inspected_gx = gx
 			inspected_gy = gy
+			grid_renderer.queue_redraw()
 			return
 
 
@@ -331,6 +344,7 @@ func _sell_tower_at(gx: int, gy: int) -> void:
 				inspected_gx = -1
 				inspected_gy = -1
 			tower.queue_free()
+			grid_renderer.queue_redraw()
 			return
 
 
@@ -343,6 +357,7 @@ func _upgrade_tower(tower: Node2D, to_tier: int) -> void:
 	gs.gold -= cost
 	tower.tier = to_tier
 	tower.on_upgrade()
+	grid_renderer.queue_redraw()
 
 
 func _cycle_speed() -> void:
@@ -453,10 +468,10 @@ func _draw_grid() -> void:
 			Rect2(0, HUD_HEIGHT, GAME_AREA_W, GAME_AREA_H), Color(0.3, 0, 0, 0.4))
 		var font := ThemeDB.fallback_font
 		grid_renderer.draw_string(font,
-			Vector2(GAME_AREA_W / 2.0 - 100, 360), tr("UI_DEFEAT"),
-			HORIZONTAL_ALIGNMENT_LEFT, -1, 40, Color8(255, 80, 80))
+			Vector2(GAME_AREA_W / 2.0 - 50, 180), tr("UI_DEFEAT"),
+			HORIZONTAL_ALIGNMENT_LEFT, -1, 42, Color8(255, 80, 80))
 		grid_renderer.draw_string(font,
-			Vector2(GAME_AREA_W / 2.0 - 80, 400), tr("UI_CLICK_CONTINUE"),
+			Vector2(GAME_AREA_W / 2.0 - 40, 200), tr("UI_CLICK_CONTINUE"),
 			HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color8(200, 150, 150))
 
 
@@ -465,51 +480,51 @@ func _draw_grid() -> void:
 # ================================================================
 func _build_hud() -> void:
 	_hud_panel = Control.new()
-	_hud_panel.size = Vector2(1280, HUD_HEIGHT)
+	_hud_panel.size = Vector2(640, HUD_HEIGHT)
 	_hud_panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	hud_layer.add_child(_hud_panel)
 
 	# Background
 	var bg := ColorRect.new()
 	bg.color = Color8(20, 22, 30)
-	bg.size = Vector2(1280, HUD_HEIGHT)
+	bg.size = Vector2(640, HUD_HEIGHT)
 	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_hud_panel.add_child(bg)
 
-	_gold_label = _make_hud_label(Vector2(10, 8), 16, Color8(255, 220, 80))
+	_gold_label = _make_hud_label(Vector2(5, 2), 12, Color8(255, 220, 80))
 	_battery_bar = Control.new()
-	_battery_bar.position = Vector2(200, 8)
-	_battery_bar.size = Vector2(150, 20)
+	_battery_bar.position = Vector2(100, 3)
+	_battery_bar.size = Vector2(75, 14)
 	_battery_bar.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_battery_bar.draw.connect(_draw_battery_bar)
 	_hud_panel.add_child(_battery_bar)
 
-	_battery_label = _make_hud_label(Vector2(200, 8), 12, Color8(180, 200, 255))
-	_battery_label.size = Vector2(150, 20)
+	_battery_label = _make_hud_label(Vector2(100, 2), 12, Color8(180, 200, 255))
+	_battery_label.size = Vector2(75, 14)
 	_battery_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 
-	_lives_label = _make_hud_label(Vector2(380, 8), 16, Color8(220, 100, 100))
-	_wave_label = _make_hud_label(Vector2(550, 8), 16, Color8(180, 180, 200))
+	_lives_label = _make_hud_label(Vector2(190, 2), 12, Color8(220, 100, 100))
+	_wave_label = _make_hud_label(Vector2(275, 2), 12, Color8(180, 180, 200))
 
 	_speed_button = Button.new()
 	_speed_button.text = tr("UI_SPEED") % 1
-	_speed_button.custom_minimum_size = Vector2(50, 28)
-	_speed_button.position = Vector2(750, 4)
-	_speed_button.add_theme_font_size_override("font_size", 14)
+	_speed_button.custom_minimum_size = Vector2(30, 18)
+	_speed_button.position = Vector2(375, 1)
+	_speed_button.add_theme_font_size_override("font_size", 12)
 	_speed_button.pressed.connect(_cycle_speed)
 	_style_hud_button(_speed_button)
 	_hud_panel.add_child(_speed_button)
 
 	_pause_button = Button.new()
 	_pause_button.text = "II"
-	_pause_button.custom_minimum_size = Vector2(40, 28)
-	_pause_button.position = Vector2(810, 4)
-	_pause_button.add_theme_font_size_override("font_size", 14)
+	_pause_button.custom_minimum_size = Vector2(24, 18)
+	_pause_button.position = Vector2(410, 1)
+	_pause_button.add_theme_font_size_override("font_size", 12)
 	_pause_button.pressed.connect(func(): paused = !paused)
 	_style_hud_button(_pause_button)
 	_hud_panel.add_child(_pause_button)
 
-	var level_lbl := _make_hud_label(Vector2(870, 10), 14, Color8(120, 120, 150))
+	var level_lbl := _make_hud_label(Vector2(440, 3), 12, Color8(120, 120, 150))
 	level_lbl.text = tr("UI_LV") % level_num
 
 
@@ -525,10 +540,10 @@ func _make_hud_label(pos: Vector2, font_size: int, color: Color) -> Label:
 func _draw_battery_bar() -> void:
 	var frac := gs.battery / maxf(gs.battery_max, 1.0)
 	frac = clampf(frac, 0.0, 1.0)
-	_battery_bar.draw_rect(Rect2(0, 0, 150, 20), Color8(30, 30, 40))
+	_battery_bar.draw_rect(Rect2(0, 0, 75, 14), Color8(30, 30, 40))
 	var bar_c := Color8(100, 200, 255) if frac > 0.3 else Color8(255, 100, 60)
-	_battery_bar.draw_rect(Rect2(0, 0, 150 * frac, 20), bar_c)
-	_battery_bar.draw_rect(Rect2(0, 0, 150, 20), Color8(60, 80, 120), false, 1.0)
+	_battery_bar.draw_rect(Rect2(0, 0, 75 * frac, 14), bar_c)
+	_battery_bar.draw_rect(Rect2(0, 0, 75, 14), Color8(60, 80, 120), false, 1.0)
 
 
 func _update_hud() -> void:
@@ -570,23 +585,23 @@ func _style_hud_button(btn: Button) -> void:
 func _build_tower_panel() -> void:
 	_tower_panel_bg = Control.new()
 	_tower_panel_bg.position = Vector2(PANEL_X, 0)
-	_tower_panel_bg.size = Vector2(PANEL_WIDTH, 720)
+	_tower_panel_bg.size = Vector2(PANEL_WIDTH, 360)
 	panel_layer.add_child(_tower_panel_bg)
 
 	var bg := ColorRect.new()
 	bg.color = Color8(22, 24, 32)
-	bg.size = Vector2(PANEL_WIDTH, 720)
+	bg.size = Vector2(PANEL_WIDTH, 360)
 	_tower_panel_bg.add_child(bg)
 
 	var title := Label.new()
 	title.text = tr("UI_TOWERS")
-	title.add_theme_font_size_override("font_size", 16)
+	title.add_theme_font_size_override("font_size", 12)
 	title.add_theme_color_override("font_color", Color8(160, 160, 180))
-	title.position = Vector2(10, 10)
+	title.position = Vector2(5, 5)
 	_tower_panel_bg.add_child(title)
 
 	# Tower buttons
-	var by_start := 40.0
+	var by_start := 20.0
 	var idx := 0
 	for t in Enums.TowerType.COUNT:
 		var row := idx / TOWER_BTNS_PER_ROW
@@ -610,11 +625,11 @@ func _build_tower_panel() -> void:
 	var info_y := by_start + ceili(float(Enums.TowerType.COUNT) / TOWER_BTNS_PER_ROW) \
 		* (TOWER_BTN_SIZE + TOWER_BTN_PAD) + 10
 	_info_label = RichTextLabel.new()
-	_info_label.position = Vector2(5, info_y)
-	_info_label.size = Vector2(PANEL_WIDTH - 10, 200)
+	_info_label.position = Vector2(3, info_y)
+	_info_label.size = Vector2(PANEL_WIDTH - 6, 100)
 	_info_label.bbcode_enabled = true
 	_info_label.scroll_active = false
-	_info_label.add_theme_font_size_override("normal_font_size", 13)
+	_info_label.add_theme_font_size_override("normal_font_size", 12)
 	_info_label.add_theme_color_override("default_color", Color8(180, 180, 200))
 	_tower_panel_bg.add_child(_info_label)
 
@@ -623,8 +638,8 @@ func _build_tower_panel() -> void:
 		var ubtn := Button.new()
 		ubtn.visible = false
 		ubtn.add_theme_font_size_override("font_size", 12)
-		ubtn.position = Vector2(10, info_y + 210 + i * 30)
-		ubtn.custom_minimum_size = Vector2(PANEL_WIDTH - 20, 26)
+		ubtn.position = Vector2(5, info_y + 105 + i * 15)
+		ubtn.custom_minimum_size = Vector2(PANEL_WIDTH - 10, 13)
 		ubtn.pressed.connect(_on_upgrade_btn_pressed.bind(i))
 		_style_hud_button(ubtn)
 		_tower_panel_bg.add_child(ubtn)
@@ -634,9 +649,9 @@ func _build_tower_panel() -> void:
 	_sell_button = Button.new()
 	_sell_button.text = tr("UI_SELL")
 	_sell_button.visible = false
-	_sell_button.custom_minimum_size = Vector2(PANEL_WIDTH - 20, 28)
-	_sell_button.position = Vector2(10, 680)
-	_sell_button.add_theme_font_size_override("font_size", 14)
+	_sell_button.custom_minimum_size = Vector2(PANEL_WIDTH - 10, 14)
+	_sell_button.position = Vector2(5, 340)
+	_sell_button.add_theme_font_size_override("font_size", 12)
 	var sell_n := StyleBoxFlat.new()
 	sell_n.bg_color = Color8(100, 40, 40)
 	sell_n.border_color = Color8(160, 60, 60)
@@ -813,6 +828,7 @@ func _on_tower_btn_pressed(type: int) -> void:
 	inspected_tower = null
 	inspected_gx = -1
 	inspected_gy = -1
+	grid_renderer.queue_redraw()
 
 
 func _on_upgrade_btn_pressed(index: int) -> void:
@@ -840,15 +856,15 @@ func _build_pause_menu() -> void:
 	pause_layer.add_child(_pause_bg)
 
 	var vbox := VBoxContainer.new()
-	vbox.position = Vector2(490, 250)
-	vbox.size = Vector2(300, 250)
-	vbox.add_theme_constant_override("separation", 12)
+	vbox.position = Vector2(245, 125)
+	vbox.size = Vector2(150, 125)
+	vbox.add_theme_constant_override("separation", 6)
 	_pause_bg.add_child(vbox)
 
 	var title := Label.new()
 	title.text = tr("UI_PAUSED")
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	title.add_theme_font_size_override("font_size", 28)
+	title.add_theme_font_size_override("font_size", 30)
 	title.add_theme_color_override("font_color", Color8(200, 200, 220))
 	vbox.add_child(title)
 
@@ -865,7 +881,7 @@ func _build_pause_menu() -> void:
 func _add_pause_btn(parent: Control, text: String, callback: Callable) -> void:
 	var btn := Button.new()
 	btn.text = text
-	btn.custom_minimum_size = Vector2(300, 40)
+	btn.custom_minimum_size = Vector2(150, 20)
 	btn.add_theme_font_size_override("font_size", 18)
 	_style_hud_button(btn)
 	btn.pressed.connect(callback)
@@ -882,10 +898,10 @@ func _update_pause_menu() -> void:
 func _build_wave_announce() -> void:
 	_wave_announce_label = Label.new()
 	_wave_announce_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_wave_announce_label.add_theme_font_size_override("font_size", 28)
+	_wave_announce_label.add_theme_font_size_override("font_size", 30)
 	_wave_announce_label.add_theme_color_override("font_color", Color8(255, 200, 100))
-	_wave_announce_label.position = Vector2(0, 300)
-	_wave_announce_label.size = Vector2(GAME_AREA_W, 40)
+	_wave_announce_label.position = Vector2(0, 150)
+	_wave_announce_label.size = Vector2(GAME_AREA_W, 20)
 	_wave_announce_label.visible = false
 	hud_layer.add_child(_wave_announce_label)
 

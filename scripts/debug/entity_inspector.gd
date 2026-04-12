@@ -36,7 +36,7 @@ func _build_popup() -> void:
 	var font := load("res://assets/fonts/m3x6.ttf") as Font
 	if font:
 		_label.add_theme_font_override("font", font)
-		_label.add_theme_font_size_override("font_size", 20)
+		_label.add_theme_font_size_override("font_size", 42)
 	_label.add_theme_color_override("font_color", Color(0.85, 0.92, 1.0))
 	_label.autowrap_mode = TextServer.AUTOWRAP_WORD
 	_popup.add_child(_label)

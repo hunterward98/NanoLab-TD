@@ -76,6 +76,7 @@ func _setup_sprite() -> void:
 	_sprite = AnimatedSprite2D.new()
 	_sprite.sprite_frames = SpriteLoader.get_enemy_frames(enemy_type)
 	_sprite.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+	_sprite.scale = Vector2(0.5, 0.5)
 	add_child(_sprite)
 	if _sprite.sprite_frames.has_animation("move"):
 		_sprite.play("move")

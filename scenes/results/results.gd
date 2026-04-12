@@ -3,10 +3,12 @@ extends Control
 ## Results scene — shows stars earned, stats, and navigation buttons.
 
 const BG_COLOR := Color8(18, 20, 28)
-const BTN_W := 220.0
-const BTN_H := 32.0
-const BTN_GAP := 8.0
-const BTN_START_Y := 390.0
+const STAR_FILLED_TEX := preload("res://assets/sprites/ui/icon_star_filled.png")
+const STAR_EMPTY_TEX := preload("res://assets/sprites/ui/icon_star_empty.png")
+const BTN_W := 110.0
+const BTN_H := 16.0
+const BTN_GAP := 4.0
+const BTN_START_Y := 260.0
 
 var level_num: int = 1
 var stars: int = 0
@@ -70,10 +72,10 @@ func _build_ui() -> void:
 		var btn := Button.new()
 		btn.text = labels[i]
 		btn.custom_minimum_size = Vector2(BTN_W, BTN_H)
-		var bx := 640.0 - BTN_W / 2.0
+		var bx := 320.0 - BTN_W / 2.0
 		var by := BTN_START_Y + i * (BTN_H + BTN_GAP)
 		btn.position = Vector2(bx, by)
-		btn.add_theme_font_size_override("font_size", 16)
+		btn.add_theme_font_size_override("font_size", 18)
 		btn.visible = false
 		_style_result_button(btn, i == 0 and (stars == 0 or level_num >= SaveData.MAX_LEVELS))
 		btn.pressed.connect(_on_button_pressed.bind(i))
@@ -82,66 +84,62 @@ func _build_ui() -> void:
 
 
 func _on_canvas_draw() -> void:
-	var win_w := 1280.0
+	var win_w := 640.0
 	var font := ThemeDB.fallback_font
 
 	# Title
 	var victory := stars > 0
 	var title_text := tr("UI_LEVEL_COMPLETE") if victory else tr("UI_LEVEL_FAILED")
 	var title_color := Color8(100, 255, 150) if victory else Color8(255, 100, 100)
-	_canvas.draw_string(font, Vector2(win_w / 2.0 - 120, 70), title_text,
-		HORIZONTAL_ALIGNMENT_LEFT, -1, 28, title_color)
+	_canvas.draw_string(font, Vector2(win_w / 2.0 - 60, 35), title_text,
+		HORIZONTAL_ALIGNMENT_LEFT, -1, 30, title_color)
 
 	# Level label
-	_canvas.draw_string(font, Vector2(win_w / 2.0 - 40, 100), tr("UI_LEVEL") % level_num,
+	_canvas.draw_string(font, Vector2(win_w / 2.0 - 20, 50), tr("UI_LEVEL") % level_num,
 		HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color8(150, 150, 170))
 
 	# Stars (animated reveal)
-	var star_size := 50.0
-	var star_gap := 20.0
+	var star_size := 25.0
+	var star_gap := 10.0
 	var total_star_w := 3 * star_size + 2 * star_gap
 	var star_start_x := win_w / 2.0 - total_star_w / 2.0
-	var star_y := 120.0
+	var star_y := 60.0
 
 	for i in 3:
 		var reveal_time := 0.3 + i * 0.3
 		var earned := i < stars and anim_timer > reveal_time
 		var sx := star_start_x + i * (star_size + star_gap)
-		_canvas.draw_rect(Rect2(sx, star_y, star_size, star_size), Color8(40, 40, 50))
-		_canvas.draw_rect(Rect2(sx, star_y, star_size, star_size), Color8(60, 60, 70), false, 1.0)
-		if earned:
-			_canvas.draw_rect(
-				Rect2(sx + 5, star_y + 5, star_size - 10, star_size - 10),
-				Color8(255, 220, 50))
+		var tex := STAR_FILLED_TEX if earned else STAR_EMPTY_TEX
+		_canvas.draw_texture_rect(tex, Rect2(sx, star_y, star_size, star_size), false)
 
 	# Stats box
-	var box_x := win_w / 2.0 - 150
-	var box_y := 200.0
-	_canvas.draw_rect(Rect2(box_x, box_y, 300, 160), Color8(28, 30, 38))
-	_canvas.draw_rect(Rect2(box_x, box_y, 300, 160), Color8(60, 65, 80), false, 1.0)
+	var box_x := win_w / 2.0 - 75
+	var box_y := 100.0
+	_canvas.draw_rect(Rect2(box_x, box_y, 150, 140), Color8(28, 30, 38))
+	_canvas.draw_rect(Rect2(box_x, box_y, 150, 140), Color8(60, 65, 80), false, 1.0)
 
-	var sy := box_y + 30
-	_canvas.draw_string(font, Vector2(box_x + 20, sy),
+	var sy := box_y + 15
+	_canvas.draw_string(font, Vector2(box_x + 10, sy),
 		tr("UI_LIVES_STAT") % [lives, lives_max],
-		HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color8(220, 100, 100))
-	sy += 26
-	_canvas.draw_string(font, Vector2(box_x + 20, sy),
+		HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color8(220, 100, 100))
+	sy += 20
+	_canvas.draw_string(font, Vector2(box_x + 10, sy),
 		tr("UI_ENEMIES_KILLED") % kills,
-		HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color8(200, 200, 220))
-	sy += 26
-	_canvas.draw_string(font, Vector2(box_x + 20, sy),
+		HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color8(200, 200, 220))
+	sy += 20
+	_canvas.draw_string(font, Vector2(box_x + 10, sy),
 		tr("UI_GOLD_EARNED") % gold_earned,
-		HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color8(255, 220, 80))
-	sy += 26
+		HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color8(255, 220, 80))
+	sy += 20
 
 	if rp_awarded:
-		_canvas.draw_string(font, Vector2(box_x + 20, sy),
+		_canvas.draw_string(font, Vector2(box_x + 10, sy),
 			tr("UI_RP_EARNED") % rp_earned,
-			HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color8(100, 200, 255))
-		sy += 26
-		_canvas.draw_string(font, Vector2(box_x + 20, sy),
+			HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color8(100, 200, 255))
+		sy += 20
+		_canvas.draw_string(font, Vector2(box_x + 10, sy),
 			tr("UI_TOTAL_RP") % SaveManager.save.rp_available,
-			HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color8(80, 180, 255))
+			HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color8(80, 180, 255))
 
 
 func _award_rp() -> void:

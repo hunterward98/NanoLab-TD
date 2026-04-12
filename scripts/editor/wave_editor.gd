@@ -32,7 +32,7 @@ func _cache_enemy_names() -> void:
 func _build_ui() -> void:
 	var title := Label.new()
 	title.text = tr("UI_EDITOR_WAVES")
-	title.add_theme_font_size_override("font_size", 16)
+	title.add_theme_font_size_override("font_size", 30)
 	add_child(title)
 
 	var scroll := ScrollContainer.new()

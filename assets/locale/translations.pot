@@ -207,6 +207,9 @@ msgstr ""
 msgid "UI_CHAPTER"
 msgstr ""
 
+msgid "UI_CHAPTER_LOCKED"
+msgstr ""
+
 #. Results screen
 msgid "UI_LEVEL_COMPLETE"
 msgstr ""

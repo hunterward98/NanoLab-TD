@@ -29,7 +29,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from config import (
     ASSET_DIR, TOWER_TYPES, TOWER_TIERS, ENEMY_TYPES,
     TOWER_SPRITE_SIZE, ENEMY_SPRITE_SIZE, BOSS_SPRITE_SIZE,
-    ENEMY_SPAWNED_SIZE,
+    ENEMY_SPAWNED_SIZE, ROTATION_DIRECTIONS,
     TOWER_IDLE_FRAMES, TOWER_ATTACK_FRAMES,
     TOWER_PLACEMENT_FRAMES, TOWER_DESTRUCTION_FRAMES, TOWER_POWERDOWN_FRAMES,
     ENEMY_MOVE_FRAMES, ENEMY_DEATH_FRAMES, ENEMY_SPECIAL_FRAMES,
@@ -39,6 +39,8 @@ CHARACTERS_DIR = os.path.join(os.path.dirname(__file__), "characters")
 API_BASE = "https://api.pixellab.ai/mcp/characters"
 
 # PixelLab animation name -> game animation name + frame count
+# Template animations (breathing-idle, fireball) are consistent because they
+# transform the existing character — no cross-call inconsistency.
 TOWER_ANIM_MAP = {
     "breathing-idle": ("idle", TOWER_IDLE_FRAMES),
     "fireball": ("attack", TOWER_ATTACK_FRAMES),
@@ -134,13 +136,26 @@ def integrate_tower(tower_name, character_id, tier="base"):
         saved += _copy_frames(frames, tower_dir, tier, game_anim,
                               target_frames, TOWER_SPRITE_SIZE)
 
-    # Also copy the rotation south image as the base sprite if no idle exists
-    rotation_south = os.path.join(extract_dir, "rotations", "south.png")
+    # Extract all 8 rotation direction images
+    rotations_dir = os.path.join(extract_dir, "rotations")
+    for direction in ROTATION_DIRECTIONS:
+        rot_path = os.path.join(rotations_dir, f"{direction}.png")
+        if os.path.exists(rot_path):
+            dest_path = os.path.join(tower_dir, f"{tier}_rotate_{direction}.png")
+            _resize_and_save(rot_path, dest_path, TOWER_SPRITE_SIZE)
+            saved += 1
+
+    # Copy south rotation as the base sprite (used by derive_animations.py)
+    rotation_south = os.path.join(rotations_dir, "south.png")
     if os.path.exists(rotation_south):
         base_path = os.path.join(tower_dir, f"{tier}_base.png")
         _resize_and_save(rotation_south, base_path, TOWER_SPRITE_SIZE)
-        print(f"    Saved base rotation: {base_path}")
         saved += 1
+
+    if saved > 0:
+        rot_count = sum(1 for d in ROTATION_DIRECTIONS
+                        if os.path.exists(os.path.join(rotations_dir, f"{d}.png")))
+        print(f"    Saved {rot_count} rotation sprites for {tier}")
 
     return saved
 
@@ -239,6 +254,18 @@ def process_manifest(manifest_path):
     return total
 
 
+def auto_derive_animations(tower_name=None, enemy_name=None):
+    """Run derive_animations.py to fill in attack/placement/destruction frames."""
+    script = os.path.join(os.path.dirname(__file__), "derive_animations.py")
+    cmd = [sys.executable, script, "--force"]
+    if tower_name:
+        cmd.append("--towers")
+    if enemy_name:
+        cmd.append("--enemies")
+    print(f"\n  Auto-deriving animation frames...")
+    subprocess.run(cmd, cwd=os.path.dirname(__file__))
+
+
 def main():
     parser = argparse.ArgumentParser(
         description="Integrate PixelLab characters into game sprites")
@@ -246,22 +273,43 @@ def main():
     parser.add_argument("--enemy", type=str, help="Enemy directory name")
     parser.add_argument("--tier", type=str, default="base", help="Tower tier prefix")
     parser.add_argument("--manifest", type=str, help="JSON manifest file")
+    parser.add_argument("--retry", type=int, default=1,
+                        help="Number of download attempts (default: 1)")
+    parser.add_argument("--derive", action="store_true",
+                        help="Auto-run derive_animations.py after integration")
     parser.add_argument("character_id", nargs="?", help="PixelLab character UUID")
     args = parser.parse_args()
 
+    total = 0
     if args.manifest:
         total = process_manifest(args.manifest)
     elif args.tower and args.character_id:
         print(f"Integrating tower: {args.tower}")
-        total = integrate_tower(args.tower, args.character_id, args.tier)
+        for attempt in range(args.retry):
+            total = integrate_tower(args.tower, args.character_id, args.tier)
+            if total > 0:
+                break
+            if attempt < args.retry - 1:
+                print(f"  Retry {attempt + 2}/{args.retry}...")
     elif args.enemy and args.character_id:
         print(f"Integrating enemy: {args.enemy}")
-        total = integrate_enemy(args.enemy, args.character_id)
+        for attempt in range(args.retry):
+            total = integrate_enemy(args.enemy, args.character_id)
+            if total > 0:
+                break
+            if attempt < args.retry - 1:
+                print(f"  Retry {attempt + 2}/{args.retry}...")
     else:
         parser.print_help()
         return
 
     print(f"\nTotal: {total} files saved")
+
+    if args.derive and total > 0:
+        auto_derive_animations(
+            tower_name=args.tower,
+            enemy_name=args.enemy,
+        )
 
 
 if __name__ == "__main__":

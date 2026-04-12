@@ -25,7 +25,7 @@ func _draw() -> void:
 		return
 
 	var hud_h := GameState.HUD_HEIGHT
-	var w := 1280.0
+	var w := 640.0
 
 	# Background
 	draw_rect(Rect2(0, 0, w, hud_h), Color(0.08, 0.09, 0.14))
@@ -37,7 +37,7 @@ func _draw() -> void:
 	var y := 26.0
 
 	# Gold
-	draw_string(font, Vector2(10, y), tr("UI_GOLD") % gs.gold, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(1.0, 0.86, 0.2))
+	draw_string(font, Vector2(10, y), tr("UI_GOLD") % gs.gold, HORIZONTAL_ALIGNMENT_LEFT, -1, 28, Color(1.0, 0.86, 0.2))
 	gold_rect = Rect2(10, 4, 100, hud_h - 8)
 
 	# Battery bar
@@ -50,12 +50,12 @@ func _draw() -> void:
 	var bat_col := Color(0.2, 0.8, 1.0) if bat_frac > 0.3 else Color(1.0, 0.3, 0.2)
 	draw_rect(Rect2(bat_x, bat_y, bat_w * bat_frac, bat_h), bat_col)
 	draw_string(font, Vector2(bat_x + 4, y), "%d/%d" % [int(gs.battery), int(gs.battery_max)],
-		HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color.WHITE)
+		HORIZONTAL_ALIGNMENT_LEFT, -1, 24, Color.WHITE)
 	battery_rect = Rect2(bat_x, bat_y, bat_w, bat_h)
 
 	# Lives
 	draw_string(font, Vector2(310, y), tr("UI_LIVES") % [gs.lives, gs.lives_max],
-		HORIZONTAL_ALIGNMENT_LEFT, -1, 14,
+		HORIZONTAL_ALIGNMENT_LEFT, -1, 28,
 		Color(0.2, 1.0, 0.2) if gs.lives > gs.lives_max / 2 else Color(1.0, 0.3, 0.2))
 	lives_rect = Rect2(310, 4, 120, hud_h - 8)
 
@@ -67,7 +67,7 @@ func _draw() -> void:
 		wave_text = tr("UI_VICTORY")
 	elif gs.phase == Enums.GamePhase.LOST:
 		wave_text = tr("UI_DEFEATED")
-	draw_string(font, Vector2(460, y), wave_text, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(0.8, 0.85, 1.0))
+	draw_string(font, Vector2(460, y), wave_text, HORIZONTAL_ALIGNMENT_LEFT, -1, 28, Color(0.8, 0.85, 1.0))
 	wave_rect = Rect2(460, 4, 120, hud_h - 8)
 
 	# Speed button
@@ -76,7 +76,7 @@ func _draw() -> void:
 	draw_rect(speed_rect, Color(0.15, 0.18, 0.28))
 	draw_rect(speed_rect, Color(0.3, 0.35, 0.5), false, 1.0)
 	draw_string(font, Vector2(spd_x + 10, y), tr("UI_SPEED") % speed_multiplier,
-		HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(0.8, 0.9, 1.0))
+		HORIZONTAL_ALIGNMENT_LEFT, -1, 28, Color(0.8, 0.9, 1.0))
 
 	# Pause button
 	var pause_x := 970.0
@@ -84,7 +84,7 @@ func _draw() -> void:
 	draw_rect(pause_rect, Color(0.15, 0.18, 0.28))
 	draw_rect(pause_rect, Color(0.3, 0.35, 0.5), false, 1.0)
 	draw_string(font, Vector2(pause_x + 8, y), tr("UI_PAUSE"),
-		HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color(0.8, 0.9, 1.0))
+		HORIZONTAL_ALIGNMENT_LEFT, -1, 24, Color(0.8, 0.9, 1.0))
 
 func _process(_dt: float) -> void:
 	queue_redraw()

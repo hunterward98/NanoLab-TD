@@ -31,7 +31,7 @@ func _build_ui() -> void:
 	# Title
 	var title := Label.new()
 	title.text = tr("SETTINGS_TITLE")
-	title.add_theme_font_size_override("font_size", 28)
+	title.add_theme_font_size_override("font_size", 54)
 	title.add_theme_color_override("font_color", Color8(200, 200, 220))
 	title.position = Vector2(20, 10)
 	add_child(title)
@@ -50,7 +50,7 @@ func _build_ui() -> void:
 		# Label
 		var lbl := Label.new()
 		lbl.text = labels[i]
-		lbl.add_theme_font_size_override("font_size", 16)
+		lbl.add_theme_font_size_override("font_size", 30)
 		lbl.add_theme_color_override("font_color", LABEL_COLOR)
 		lbl.position = Vector2(40, sy)
 		add_child(lbl)
@@ -70,7 +70,7 @@ func _build_ui() -> void:
 
 		# Value label
 		var val_lbl := Label.new()
-		val_lbl.add_theme_font_size_override("font_size", 16)
+		val_lbl.add_theme_font_size_override("font_size", 30)
 		val_lbl.add_theme_color_override("font_color", Color8(150, 150, 170))
 		val_lbl.position = Vector2(SLIDER_X + SLIDER_W + 15, sy)
 		val_lbl.size = Vector2(60, 24)
@@ -83,7 +83,7 @@ func _build_ui() -> void:
 	_back_button.text = tr("UI_BACK")
 	_back_button.custom_minimum_size = Vector2(100, 35)
 	_back_button.position = Vector2(20, 670)
-	_back_button.add_theme_font_size_override("font_size", 16)
+	_back_button.add_theme_font_size_override("font_size", 30)
 	_style_back_button(_back_button)
 	_back_button.pressed.connect(_on_back_pressed)
 	add_child(_back_button)

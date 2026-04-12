@@ -20,16 +20,20 @@ from PIL import Image
 # Add parent dir so we can import sibling modules
 sys.path.insert(0, os.path.dirname(__file__))
 
-from pixel_utils import create_sprite, copy_frame, glow_circle, tint, desaturate
+from pixel_utils import (
+    create_sprite, copy_frame, glow_circle, tint, desaturate,
+    white_flash, scatter_pixels,
+)
 from config import (
     ASSET_DIR,
-    TOWER_TYPES, TOWER_TIERS, ENEMY_TYPES,
+    TOWER_TYPES, TOWER_TIERS, TOWER_MECHANICS, ENEMY_TYPES,
     TOWER_SPRITE_SIZE, ENEMY_SPRITE_SIZE, BOSS_SPRITE_SIZE,
     ENEMY_SPAWNED_SIZE,
     TOWER_IDLE_FRAMES, TOWER_ATTACK_FRAMES, TOWER_PLACEMENT_FRAMES,
     TOWER_DESTRUCTION_FRAMES, TOWER_POWERDOWN_FRAMES,
     ENEMY_MOVE_FRAMES, ENEMY_DEATH_FRAMES, ENEMY_SPECIAL_FRAMES,
 )
+from derive_attack_animations import get_attack_frames
 
 # Previously skipped towers that had old Pillow frames — now empty so ALL
 # towers go through the same PixelLab-base derivation pipeline.
@@ -64,20 +68,6 @@ def extract_glow_color(img):
 # Tower animation derivation
 # ---------------------------------------------------------------------------
 
-def make_attack_frames(base_img, glow_color, frame_count):
-    """Generic attack: decaying glow circle flash (matches _default_attack)."""
-    cx = base_img.width // 2
-    cy = base_img.height // 2
-    frames = []
-    for i in range(frame_count):
-        f = copy_frame(base_img)
-        intensity = 1.0 - (i / frame_count)
-        alpha = int(glow_color[3] * intensity * 2)
-        gc = (glow_color[0], glow_color[1], glow_color[2], min(255, alpha))
-        glow_circle(f, cx, cy - 4, 12, gc)
-        frames.append(f)
-    return frames
-
 
 def make_idle_pulse(base_img, frame_count, glow_color):
     """Generate idle frames by pulsing a glow effect."""
@@ -96,8 +86,9 @@ def make_idle_pulse(base_img, frame_count, glow_color):
 
 
 def make_placement_frames(base_img, frame_count):
-    """Generate placement animation: scale up from small to full size."""
+    """Generate placement animation: scale up with white flash at peak."""
     frames = []
+    peak_frame = frame_count // 2
     for i in range(frame_count):
         frac = (i + 1) / frame_count
         new_w = max(1, int(base_img.width * frac))
@@ -107,30 +98,28 @@ def make_placement_frames(base_img, frame_count):
         ox = (base_img.width - new_w) // 2
         oy = (base_img.height - new_h) // 2
         frame.paste(scaled, (ox, oy), scaled)
+        # White flash peaks at middle frame then fades
+        dist_from_peak = abs(i - peak_frame) / max(1, frame_count - 1)
+        flash_intensity = max(0.0, 0.35 * (1.0 - dist_from_peak * 2))
+        if flash_intensity > 0:
+            frame = white_flash(frame, flash_intensity)
         frames.append(frame)
     return frames
 
 
 def make_destruction_frames(base_img, frame_count):
-    """Generate destruction: flash white then fade to scattered pixels."""
-    import random
+    """Generate destruction: white flash then velocity-based pixel scatter."""
     frames = []
     for i in range(frame_count):
         frac = i / max(1, frame_count - 1)
         if frac < 0.3:
-            frame = tint(base_img, (255, 255, 255, 255), frac * 2)
+            # White flash phase
+            frame = white_flash(base_img, frac * 2)
         else:
-            fade = 1.0 - (frac - 0.3) / 0.7
-            frame = base_img.copy()
-            pixels = frame.load()
-            random.seed(42 + i)
-            for y in range(frame.height):
-                for x in range(frame.width):
-                    r, g, b, a = pixels[x, y]
-                    if a > 0 and random.random() > fade:
-                        pixels[x, y] = (0, 0, 0, 0)
-                    elif a > 0:
-                        pixels[x, y] = (r, g, b, int(a * fade))
+            # Velocity-based pixel scatter outward from center
+            scatter_frac = (frac - 0.3) / 0.7
+            frame = scatter_pixels(base_img, scatter_frac,
+                                   seed=42 + i, fade=True)
         frames.append(frame)
     return frames
 
@@ -145,7 +134,8 @@ def make_powerdown_frames(base_img, frame_count):
     return frames
 
 
-def process_tower_tier(tower_dir, tier_prefix, dry_run, force=False):
+def process_tower_tier(tower_dir, tier_prefix, dry_run, force=False,
+                       tower_name=""):
     """Derive all animation frames for a single tower tier."""
     base_path = os.path.join(tower_dir, f"{tier_prefix}_idle_0.png")
     if not os.path.exists(base_path):
@@ -160,16 +150,23 @@ def process_tower_tier(tower_dir, tier_prefix, dry_run, force=False):
         count = (TOWER_IDLE_FRAMES + TOWER_ATTACK_FRAMES +
                  TOWER_PLACEMENT_FRAMES + TOWER_DESTRUCTION_FRAMES +
                  TOWER_POWERDOWN_FRAMES)
-        print(f"  [dry-run] Would create {count} frames for {tier_prefix}")
+        mechanic = TOWER_MECHANICS.get(tower_name, "PASSIVE_AOE")
+        print(f"  [dry-run] Would create {count} frames for "
+              f"{tier_prefix} (mechanic: {mechanic})")
         return count
 
     base_img = Image.open(base_path).convert("RGBA")
     glow = extract_glow_color(base_img)
     created = 0
 
+    # Use mechanic-specific attack generator
+    mechanic = TOWER_MECHANICS.get(tower_name, "PASSIVE_AOE")
+    attack_frames = get_attack_frames(
+        base_img, mechanic, glow, TOWER_ATTACK_FRAMES)
+
     anims = {
         "idle": make_idle_pulse(base_img, TOWER_IDLE_FRAMES, glow),
-        "attack": make_attack_frames(base_img, glow, TOWER_ATTACK_FRAMES),
+        "attack": attack_frames,
         "placement": make_placement_frames(base_img, TOWER_PLACEMENT_FRAMES),
         "destruction": make_destruction_frames(base_img, TOWER_DESTRUCTION_FRAMES),
         "power_down": make_powerdown_frames(base_img, TOWER_POWERDOWN_FRAMES),
@@ -199,7 +196,8 @@ def process_all_towers(dry_run, force=False):
         # animated but be missing path_c
         tower_count = 0
         for tier in TIER_PREFIXES:
-            count = process_tower_tier(tower_dir, tier, dry_run, force)
+            count = process_tower_tier(tower_dir, tier, dry_run, force,
+                                       tower_name=tower_name)
             tower_count += count
 
         if tower_count > 0:

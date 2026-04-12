@@ -9,11 +9,11 @@ const GRID_LINE_COLOR := Color8(25, 28, 35)
 const TAB_COLOR := Color8(40, 45, 55)
 const TAB_HOVER := Color8(55, 62, 75)
 const TAB_ACTIVE := Color8(50, 80, 120)
-const PORTRAIT_SIZE := 48
-const PORTRAIT_GAP := 6
-const LIST_WIDTH := 380
-const HEADER_HEIGHT := 50
-const TAB_HEIGHT := 36
+const PORTRAIT_SIZE := 24
+const PORTRAIT_GAP := 3
+const LIST_WIDTH := 190
+const HEADER_HEIGHT := 25
+const TAB_HEIGHT := 18
 
 # Filter modes
 enum FilterMode { ALL, CHAPTER, BOSSES }
@@ -73,8 +73,8 @@ func _build_header() -> void:
 	_title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_title_label.add_theme_font_size_override("font_size", 24)
 	_title_label.add_theme_color_override("font_color", Color8(200, 220, 255))
-	_title_label.position = Vector2(0, 8)
-	_title_label.size = Vector2(1280, 36)
+	_title_label.position = Vector2(0, 4)
+	_title_label.size = Vector2(640, 18)
 	add_child(_title_label)
 	_back_btn = _make_button(tr("UI_BACK"), Vector2(10, 8), Vector2(100, 32))
 	_back_btn.pressed.connect(_on_back)
@@ -114,7 +114,7 @@ func _build_list_panel() -> void:
 	var list_top: float = HEADER_HEIGHT + TAB_HEIGHT + 4
 	_list_scroll = ScrollContainer.new()
 	_list_scroll.position = Vector2(10, list_top)
-	_list_scroll.size = Vector2(LIST_WIDTH, 720 - list_top - 10)
+	_list_scroll.size = Vector2(LIST_WIDTH, 360 - list_top - 5)
 	_list_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	_list_scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_AUTO
 	add_child(_list_scroll)
@@ -128,8 +128,8 @@ func _build_list_panel() -> void:
 func _build_detail_area() -> void:
 	_detail_panel = Control.new()
 	_detail_panel.position = Vector2(LIST_WIDTH + 30, HEADER_HEIGHT)
-	var pw: float = 1280.0 - LIST_WIDTH - 40.0
-	_detail_panel.size = Vector2(pw, 720.0 - HEADER_HEIGHT - 10.0)
+	var pw: float = 640.0 - LIST_WIDTH - 20.0
+	_detail_panel.size = Vector2(pw, 360.0 - HEADER_HEIGHT - 5.0)
 	add_child(_detail_panel)
 
 
@@ -197,7 +197,7 @@ func _style_portrait(btn: Button, edef: EnemyDef, seen: bool) -> void:
 	hover_sb.border_color = Color8(150, 180, 220)
 	btn.add_theme_stylebox_override("hover", hover_sb)
 	btn.add_theme_stylebox_override("pressed", hover_sb)
-	btn.add_theme_font_size_override("font_size", 12)
+	btn.add_theme_font_size_override("font_size", 24)
 	var font_col := Color8(220, 220, 240) if seen else Color8(80, 80, 100)
 	btn.add_theme_color_override("font_color", font_col)
 
@@ -231,7 +231,7 @@ func _make_button(text: String, pos: Vector2, sz: Vector2) -> Button:
 	btn.text = text
 	btn.position = pos
 	btn.size = sz
-	btn.add_theme_font_size_override("font_size", 14)
+	btn.add_theme_font_size_override("font_size", 30)
 	var sb := StyleBoxFlat.new()
 	sb.bg_color = TAB_COLOR
 	sb.border_color = Color8(60, 68, 80)
@@ -250,7 +250,7 @@ func _make_tab(text: String) -> Button:
 	var btn := Button.new()
 	btn.text = text
 	btn.custom_minimum_size = Vector2(50, TAB_HEIGHT - 4)
-	btn.add_theme_font_size_override("font_size", 12)
+	btn.add_theme_font_size_override("font_size", 24)
 	var sb := StyleBoxFlat.new()
 	sb.bg_color = TAB_COLOR
 	sb.set_corner_radius_all(2)

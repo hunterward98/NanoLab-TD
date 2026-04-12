@@ -3,12 +3,12 @@ extends Control
 ## Research scene — purchase tower unlocks, upgrades, and global bonuses.
 
 const BG_COLOR := Color8(18, 20, 28)
-const NODE_H := 60.0
-const NODE_W := 500.0
-const NODE_X := 40.0
-const NODE_GAP := 8.0
-const START_Y := 100.0
-const TAB_W := 160.0
+const NODE_H := 30.0
+const NODE_W := 250.0
+const NODE_X := 20.0
+const NODE_GAP := 4.0
+const START_Y := 50.0
+const TAB_W := 80.0
 
 var selected_category: int = 0
 var scroll_offset: float = 0.0
@@ -43,17 +43,17 @@ func _build_ui() -> void:
 	# Title
 	var title := Label.new()
 	title.text = tr("UI_RD_LABORATORY")
-	title.add_theme_font_size_override("font_size", 28)
+	title.add_theme_font_size_override("font_size", 30)
 	title.add_theme_color_override("font_color", Color8(200, 200, 220))
-	title.position = Vector2(20, 10)
+	title.position = Vector2(10, 5)
 	add_child(title)
 
 	# RP display
 	_rp_label = Label.new()
 	_rp_label.add_theme_font_size_override("font_size", 24)
 	_rp_label.add_theme_color_override("font_color", Color8(100, 200, 255))
-	_rp_label.position = Vector2(1080, 10)
-	_rp_label.size = Vector2(200, 30)
+	_rp_label.position = Vector2(540, 5)
+	_rp_label.size = Vector2(100, 15)
 	add_child(_rp_label)
 
 	# Category tabs
@@ -61,9 +61,9 @@ func _build_ui() -> void:
 	for c in cat_names.size():
 		var tab := Button.new()
 		tab.text = cat_names[c]
-		tab.custom_minimum_size = Vector2(TAB_W, 30)
-		tab.position = Vector2(20 + c * (TAB_W + 10), 50)
-		tab.add_theme_font_size_override("font_size", 14)
+		tab.custom_minimum_size = Vector2(TAB_W, 15)
+		tab.position = Vector2(10 + c * (TAB_W + 5), 25)
+		tab.add_theme_font_size_override("font_size", 12)
 		tab.pressed.connect(_on_category_selected.bind(c))
 		add_child(tab)
 		_category_tabs.append(tab)
@@ -71,7 +71,7 @@ func _build_ui() -> void:
 	# Scrollable node list (custom draw)
 	_node_list = Control.new()
 	_node_list.position = Vector2(0, 0)
-	_node_list.size = Vector2(1280, 720)
+	_node_list.size = Vector2(640, 360)
 	_node_list.clip_contents = true
 	_node_list.mouse_filter = Control.MOUSE_FILTER_STOP
 	_node_list.gui_input.connect(_on_node_input)
@@ -81,17 +81,17 @@ func _build_ui() -> void:
 	# Scroll hint
 	_scroll_hint = Label.new()
 	_scroll_hint.text = tr("UI_SCROLL_HINT")
-	_scroll_hint.add_theme_font_size_override("font_size", 14)
+	_scroll_hint.add_theme_font_size_override("font_size", 12)
 	_scroll_hint.add_theme_color_override("font_color", Color8(80, 80, 100))
-	_scroll_hint.position = Vector2(1080, 676)
+	_scroll_hint.position = Vector2(540, 338)
 	add_child(_scroll_hint)
 
 	# Back button
 	_back_button = Button.new()
 	_back_button.text = tr("UI_BACK")
-	_back_button.custom_minimum_size = Vector2(100, 35)
-	_back_button.position = Vector2(20, 670)
-	_back_button.add_theme_font_size_override("font_size", 16)
+	_back_button.custom_minimum_size = Vector2(50, 18)
+	_back_button.position = Vector2(10, 335)
+	_back_button.add_theme_font_size_override("font_size", 18)
 	_style_back_button(_back_button)
 	_back_button.pressed.connect(_on_back_pressed)
 	add_child(_back_button)
@@ -196,7 +196,7 @@ func _draw_nodes() -> void:
 		var ny := START_Y + d * (NODE_H + NODE_GAP) - scroll_offset
 
 		# Clip
-		if ny > 720 or ny + NODE_H < 50:
+		if ny > 360 or ny + NODE_H < 25:
 			continue
 
 		var purchased := _is_purchased(idx)
@@ -231,7 +231,7 @@ func _draw_nodes() -> void:
 		else:
 			name_c = Color8(80, 80, 90)
 		_node_list.draw_string(font, Vector2(NODE_X + 10, ny + 22),
-			node.node_name, HORIZONTAL_ALIGNMENT_LEFT, -1, 16, name_c)
+			node.node_name, HORIZONTAL_ALIGNMENT_LEFT, -1, 30, name_c)
 
 		# Description
 		var desc_c: Color
@@ -242,22 +242,22 @@ func _draw_nodes() -> void:
 		else:
 			desc_c = Color8(60, 60, 70)
 		_node_list.draw_string(font, Vector2(NODE_X + 10, ny + 44),
-			node.description, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, desc_c)
+			node.description, HORIZONTAL_ALIGNMENT_LEFT, -1, 30, desc_c)
 
 		# Cost or status
 		if purchased:
 			_node_list.draw_string(font, Vector2(NODE_X + NODE_W - 110, ny + 22),
-				tr("UI_PURCHASED"), HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color8(80, 180, 80))
+				tr("UI_PURCHASED"), HORIZONTAL_ALIGNMENT_LEFT, -1, 30, Color8(80, 180, 80))
 		else:
 			var cost_c := Color8(100, 200, 255) if can_buy else Color8(100, 60, 60)
 			_node_list.draw_string(font, Vector2(NODE_X + NODE_W - 70, ny + 22),
-				tr("UI_COST_RP") % node.cost_rp, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, cost_c)
+				tr("UI_COST_RP") % node.cost_rp, HORIZONTAL_ALIGNMENT_LEFT, -1, 30, cost_c)
 
 			# Prerequisite hint
 			if not can_buy and node.prerequisite >= 0 and not _is_purchased(node.prerequisite):
 				var prereq_name: String = GameData.research_nodes[node.prerequisite].node_name
 				_node_list.draw_string(font, Vector2(NODE_X + NODE_W - 200, ny + 44),
-					tr("UI_REQUIRES") % prereq_name, HORIZONTAL_ALIGNMENT_LEFT, -1, 12,
+					tr("UI_REQUIRES") % prereq_name, HORIZONTAL_ALIGNMENT_LEFT, -1, 24,
 					Color8(140, 100, 100))
 
 	_scroll_hint.visible = visible_nodes.size() > 8

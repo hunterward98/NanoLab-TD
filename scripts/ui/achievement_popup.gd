@@ -4,10 +4,10 @@ extends CanvasLayer
 ## Queues multiple popups if earned simultaneously.
 
 const POPUP_DURATION := 3.0
-const SLIDE_SPEED := 300.0
-const POPUP_WIDTH := 280
-const POPUP_HEIGHT := 60
-const POPUP_MARGIN := 10
+const SLIDE_SPEED := 150.0
+const POPUP_WIDTH := 140
+const POPUP_HEIGHT := 30
+const POPUP_MARGIN := 5
 
 var _queue: Array[String] = []  # achievement ids waiting to display
 var _panel: PanelContainer
@@ -29,8 +29,8 @@ func _build_ui() -> void:
 	_panel = PanelContainer.new()
 	_panel.custom_minimum_size = Vector2(POPUP_WIDTH, POPUP_HEIGHT)
 	_panel.size = Vector2(POPUP_WIDTH, POPUP_HEIGHT)
-	_panel.position = Vector2(1280, POPUP_MARGIN)
-	_panel_x = 1280.0
+	_panel.position = Vector2(640, POPUP_MARGIN)
+	_panel_x = 640.0
 	_style_panel()
 
 	var vbox := VBoxContainer.new()
@@ -39,13 +39,13 @@ func _build_ui() -> void:
 
 	_title_label = Label.new()
 	_title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_title_label.add_theme_font_size_override("font_size", 14)
+	_title_label.add_theme_font_size_override("font_size", 30)
 	_title_label.add_theme_color_override("font_color", Color8(255, 220, 80))
 	vbox.add_child(_title_label)
 
 	_rp_label = Label.new()
 	_rp_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_rp_label.add_theme_font_size_override("font_size", 12)
+	_rp_label.add_theme_font_size_override("font_size", 24)
 	_rp_label.add_theme_color_override("font_color", Color8(100, 200, 255))
 	vbox.add_child(_rp_label)
 
@@ -83,8 +83,8 @@ func _show_next() -> void:
 		_rp_label.visible = true
 	else:
 		_rp_label.visible = false
-	_target_x = 1280.0 - POPUP_WIDTH - POPUP_MARGIN
-	_panel_x = 1280.0
+	_target_x = 640.0 - POPUP_WIDTH - POPUP_MARGIN
+	_panel_x = 640.0
 	_state = 1
 	_timer = 0.0
 
@@ -103,7 +103,7 @@ func _process(dt: float) -> void:
 		if _timer >= POPUP_DURATION:
 			_state = 3
 	elif _state == 3:  # sliding out
-		_panel_x = move_toward(_panel_x, 1280.0, SLIDE_SPEED * dt)
-		if _panel_x >= 1280.0:
+		_panel_x = move_toward(_panel_x, 640.0, SLIDE_SPEED * dt)
+		if _panel_x >= 640.0:
 			_show_next()
 	_panel.position.x = _panel_x

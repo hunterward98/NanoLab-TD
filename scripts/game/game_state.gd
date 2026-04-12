@@ -2,15 +2,15 @@ class_name GameState
 extends RefCounted
 
 ## Grid and layout constants
-const CELL_SIZE := 40
+const CELL_SIZE := 20
 const GRID_COLS := 26
 const GRID_ROWS := 17
-const HUD_HEIGHT := 40
-const PANEL_WIDTH := 240
+const HUD_HEIGHT := 20
+const PANEL_WIDTH := 120
 const GAME_OFFSET_X := 0
 const GAME_OFFSET_Y := HUD_HEIGHT
-const TOWER_VISUAL_SIZE := 30.0
-const ENEMY_VISUAL_SIZE := 16.0
+const TOWER_VISUAL_SIZE := 15.0
+const ENEMY_VISUAL_SIZE := 8.0
 
 ## Grid: 0=buildable, 1=path, 2=tower, 3=blocked
 var grid: Array[int] = []

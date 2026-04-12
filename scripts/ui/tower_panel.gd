@@ -38,8 +38,8 @@ func _draw() -> void:
 	var hud_h := float(GameState.HUD_HEIGHT)
 
 	# Panel background
-	draw_rect(Rect2(panel_x, 0, panel_w, 720), Color(0.06, 0.07, 0.11))
-	draw_line(Vector2(panel_x, 0), Vector2(panel_x, 720), Color(0.2, 0.24, 0.35), 1.0)
+	draw_rect(Rect2(panel_x, 0, panel_w, 360), Color(0.06, 0.07, 0.11))
+	draw_line(Vector2(panel_x, 0), Vector2(panel_x, 360), Color(0.2, 0.24, 0.35), 1.0)
 
 	if inspected_tower:
 		_draw_tower_info(panel_x, panel_w, hud_h)
@@ -51,7 +51,7 @@ func _draw_tower_buttons(panel_x: float, panel_w: float, hud_h: float) -> void:
 	var y := hud_h + 10.0
 
 	draw_string(font, Vector2(panel_x + 10, y + 14), tr("UI_BUILD_TOWER"),
-		HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(0.7, 0.75, 0.9))
+		HORIZONTAL_ALIGNMENT_LEFT, -1, 28, Color(0.7, 0.75, 0.9))
 	y += 30
 
 	# 2 columns of tower buttons
@@ -87,16 +87,16 @@ func _draw_tower_buttons(panel_x: float, panel_w: float, hud_h: float) -> void:
 		# Name + cost
 		var name_color := Color(0.8, 0.85, 1.0) if available else Color(0.4, 0.4, 0.45)
 		draw_string(font, Vector2(bx + 20, by + 14), tdef.tower_name,
-			HORIZONTAL_ALIGNMENT_LEFT, int(btn_w - 24), 10, name_color)
+			HORIZONTAL_ALIGNMENT_LEFT, int(btn_w - 24), 20, name_color)
 
 		var cost_color := Color(1.0, 0.86, 0.2) if can_afford else Color(0.6, 0.3, 0.2)
 		if not available:
 			cost_color = Color(0.4, 0.4, 0.45)
 			draw_string(font, Vector2(bx + 4, by + 38), tr("UI_LOCKED"),
-				HORIZONTAL_ALIGNMENT_LEFT, -1, 10, cost_color)
+				HORIZONTAL_ALIGNMENT_LEFT, -1, 20, cost_color)
 		else:
 			draw_string(font, Vector2(bx + 4, by + 38), tr("UI_GOLD_COST") % tdef.gold_cost,
-				HORIZONTAL_ALIGNMENT_LEFT, -1, 10, cost_color)
+				HORIZONTAL_ALIGNMENT_LEFT, -1, 20, cost_color)
 
 		tower_button_rects.append({"rect": rect, "type": i})
 
@@ -112,7 +112,7 @@ func _draw_tower_info(panel_x: float, panel_w: float, hud_h: float) -> void:
 
 	# Tower name
 	draw_string(font, Vector2(panel_x + 10, y + 14), tdef.tower_name,
-		HORIZONTAL_ALIGNMENT_LEFT, -1, 14, tdef.color)
+		HORIZONTAL_ALIGNMENT_LEFT, -1, 28, tdef.color)
 	y += 30
 
 	# Stats
@@ -126,7 +126,7 @@ func _draw_tower_info(panel_x: float, panel_w: float, hud_h: float) -> void:
 		if stat.is_empty():
 			continue
 		draw_string(font, Vector2(panel_x + 10, y + 12), stat,
-			HORIZONTAL_ALIGNMENT_LEFT, -1, 11, Color(0.7, 0.75, 0.85))
+			HORIZONTAL_ALIGNMENT_LEFT, -1, 22, Color(0.7, 0.75, 0.85))
 		y += 18
 
 	y += 10
@@ -150,10 +150,10 @@ func _draw_tower_info(panel_x: float, panel_w: float, hud_h: float) -> void:
 
 				var label := pdef.tower_name if researched else tr("UI_LOCKED")
 				draw_string(font, Vector2(panel_x + 16, y + 16), label,
-					HORIZONTAL_ALIGNMENT_LEFT, -1, 11, Color(0.8, 0.85, 1.0) if researched else Color(0.4, 0.4, 0.45))
+					HORIZONTAL_ALIGNMENT_LEFT, -1, 22, Color(0.8, 0.85, 1.0) if researched else Color(0.4, 0.4, 0.45))
 				if researched:
 					draw_string(font, Vector2(panel_x + 16, y + 32), tr("UI_GOLD_COST") % pdef.gold_cost,
-						HORIZONTAL_ALIGNMENT_LEFT, -1, 10, Color(1.0, 0.86, 0.2) if can_afford else Color(0.6, 0.3, 0.2))
+						HORIZONTAL_ALIGNMENT_LEFT, -1, 20, Color(1.0, 0.86, 0.2) if can_afford else Color(0.6, 0.3, 0.2))
 
 				if researched:
 					upgrade_rects.append({"rect": rect, "tier": ptier})
@@ -168,10 +168,10 @@ func _draw_tower_info(panel_x: float, panel_w: float, hud_h: float) -> void:
 			draw_rect(rect, Color(0.3, 0.35, 0.5), false, 1.0)
 			var label := tr("UI_UPGRADE") % udef.tower_name if researched else tr("UI_RESEARCH_NEEDED")
 			draw_string(font, Vector2(panel_x + 16, y + 16), label,
-				HORIZONTAL_ALIGNMENT_LEFT, -1, 11, Color(0.8, 0.85, 1.0) if researched else Color(0.4, 0.4, 0.45))
+				HORIZONTAL_ALIGNMENT_LEFT, -1, 22, Color(0.8, 0.85, 1.0) if researched else Color(0.4, 0.4, 0.45))
 			if researched:
 				draw_string(font, Vector2(panel_x + 16, y + 32), tr("UI_GOLD_COST") % udef.gold_cost,
-					HORIZONTAL_ALIGNMENT_LEFT, -1, 10, Color(1.0, 0.86, 0.2) if can_afford else Color(0.6, 0.3, 0.2))
+					HORIZONTAL_ALIGNMENT_LEFT, -1, 20, Color(1.0, 0.86, 0.2) if can_afford else Color(0.6, 0.3, 0.2))
 				upgrade_rects.append({"rect": rect, "tier": target_tier})
 			y += 48
 
@@ -187,7 +187,7 @@ func _draw_tower_info(panel_x: float, panel_w: float, hud_h: float) -> void:
 	if tower.tier >= Enums.UPGRADE_PATH_A:
 		total += GameData.get_tower_tier_def(tower.tower_type, tower.tier).gold_cost
 	draw_string(font, Vector2(panel_x + 16, y + 22), tr("UI_SELL_REFUND") % (total / 2),
-		HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color(1.0, 0.5, 0.5))
+		HORIZONTAL_ALIGNMENT_LEFT, -1, 24, Color(1.0, 0.5, 0.5))
 
 func _process(_dt: float) -> void:
 	queue_redraw()

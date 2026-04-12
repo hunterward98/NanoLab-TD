@@ -24,7 +24,7 @@ func _draw() -> void:
 	var y := 550.0  # Bottom of panel area
 
 	draw_string(font, Vector2(panel_x + 10, y), tr("UI_NEXT_WAVE"),
-		HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color(0.6, 0.65, 0.8))
+		HORIZONTAL_ALIGNMENT_LEFT, -1, 24, Color(0.6, 0.65, 0.8))
 	y += 20
 
 	var wave: Dictionary = gs.wave_defs[next_wave]
@@ -32,7 +32,7 @@ func _draw() -> void:
 		var edef: EnemyDef = GameData.get_enemy_def(group.type)
 		draw_rect(Rect2(panel_x + 10, y - 8, 10, 10), edef.color)
 		draw_string(font, Vector2(panel_x + 26, y), "%s x%d" % [edef.enemy_name, group.count],
-			HORIZONTAL_ALIGNMENT_LEFT, -1, 10, Color(0.7, 0.75, 0.85))
+			HORIZONTAL_ALIGNMENT_LEFT, -1, 20, Color(0.7, 0.75, 0.85))
 		y += 16
 
 func _process(_dt: float) -> void:

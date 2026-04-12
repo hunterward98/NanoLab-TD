@@ -125,14 +125,14 @@ func _draw() -> void:
 	if msg.is_empty():
 		return
 
-	var box_w := 300.0
+	var box_w := 150.0
 	var lines := msg.split("\n")
-	var line_h := 18.0
-	var box_h := lines.size() * line_h + 40.0
+	var line_h := 9.0
+	var box_h := lines.size() * line_h + 20.0
 	if not prompt.is_empty():
-		box_h += 24.0
+		box_h += 12.0
 
-	var box_pos := Vector2(640 - box_w / 2, 360 - box_h / 2)
+	var box_pos := Vector2(320 - box_w / 2, 180 - box_h / 2)
 	if state.has_spotlight:
 		box_pos.y = state.spotlight.position.y + state.spotlight.size.y + 15
 
@@ -144,15 +144,15 @@ func _draw() -> void:
 	var text_y := box_pos.y + 20
 	if font:
 		for line in lines:
-			draw_string(font, Vector2(box_pos.x + 20, text_y), line, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(0.90, 0.92, 1.0))
+			draw_string(font, Vector2(box_pos.x + 20, text_y), line, HORIZONTAL_ALIGNMENT_LEFT, -1, 28, Color(0.90, 0.92, 1.0))
 			text_y += line_h
 		if not prompt.is_empty():
 			draw_string(font, Vector2(box_pos.x + 20, box_pos.y + box_h - 18), prompt,
-				HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color(0.71, 0.78, 1.0, 0.63))
+				HORIZONTAL_ALIGNMENT_LEFT, -1, 24, Color(0.71, 0.78, 1.0, 0.63))
 
 	# Skip button
 	var skip_rect := Rect2(10, 10, 60, 24)
 	draw_rect(skip_rect, Color(0.16, 0.14, 0.14, 0.71))
 	draw_rect(skip_rect, Color(0.59, 0.39, 0.39, 0.59), false, 1.0)
 	if font:
-		draw_string(font, Vector2(24, 28), tr("UI_SKIP"), HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color(0.71, 0.55, 0.55))
+		draw_string(font, Vector2(24, 28), tr("UI_SKIP"), HORIZONTAL_ALIGNMENT_LEFT, -1, 24, Color(0.71, 0.55, 0.55))

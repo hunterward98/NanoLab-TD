@@ -20,13 +20,19 @@ AnalyticsManager="*res://scripts/autoloads/analytics_manager.gd"
 AdManager="*res://scripts/autoloads/ad_manager.gd"
 AudioManager="*res://scripts/autoloads/audio_manager.gd"
 SpriteLoader="*res://scripts/autoloads/sprite_loader.gd"
+DisplayManager="*res://scripts/autoloads/display_manager.gd"
 AchievementPopup="*res://scenes/ui/achievement_popup.tscn"
 DebugOverlay="*res://scenes/debug/debug_overlay.tscn"
 
+[gui]
+
+theme/custom_font="res://assets/fonts/m3x6.ttf"
+
 [display]
 
-window/size/viewport_width=1280
-window/size/viewport_height=720
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/size/resizable=false
 window/stretch/mode="canvas_items"
 window/stretch/aspect="keep"
 
